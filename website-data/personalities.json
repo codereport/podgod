@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T14:06:41.975Z",
+  "updatedAt": "2026-11-28T14:06:45.897Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -559,7 +559,7 @@
           "podcast_title": "Cleo Abram",
           "episode_url": "",
           "audio_url": "https://traffic.megaphone.fm/PODAGEN1347107158.mp3",
-          "pub_date": "2026-11-24T22:56:00Z",
+          "pub_date": "2026-11-27T21:36:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/05d4a9be-d3fb-11f1-9bab-57472740544b/image/50c7d45a5d185c410c246ff863f8f008.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         },
