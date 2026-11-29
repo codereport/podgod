@@ -2,10 +2,12 @@
   "version": 1,
   "updatedAt": "2026-11-29",
   "languages": [
+    "cs",
     "da",
     "de",
     "en",
     "es",
+    "et",
     "fi",
     "fr",
     "hu",
@@ -279,6 +281,17 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/jim-keller.json",
       "episode_count": 13,
       "revision": "4d51c2ae885822ecffc835641ef55ae81a3482f4c78408cb7ff99a3e1cd6fc56",
+      "handle_entity_id": null
+    },
+    {
+      "id": "john-carmack",
+      "name": "John Carmack",
+      "aliases": [],
+      "title": "Software engineer and game developer",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/john-carmack.png?v=bb8b5faa",
+      "feed_url": "https://podgod.ca/data/v1/personalities/john-carmack.json",
+      "episode_count": 68,
+      "revision": "79b3e664d685574aed40e76d798ba83576576763311194e6d6a6f82a68d0ccb3",
       "handle_entity_id": null
     },
     {
