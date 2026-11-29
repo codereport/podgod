@@ -53,6 +53,23 @@
       "handle_entity_id": null
     },
     {
+      "id": "blindboy-david-chambers",
+      "name": "Blindboy (David Chambers)",
+      "aliases": [],
+      "title": "Satirist and musician",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
+      "feed_url": "https://podgod.ca/data/v1/personalities/blindboy-david-chambers.json",
+      "episode_count": 100,
+      "revision": "9cd30c37aae2131e4a72166dd4770920854bd2bd2603ab410e99d7e0322e6975",
+      "handle_entity_id": null,
+      "hosted_podcasts": [
+        {
+          "id": "podcastindex-7722145",
+          "title": "The Blindboy Podcast"
+        }
+      ]
+    },
+    {
       "id": "boris-cherny",
       "name": "Boris Cherny",
       "aliases": [
