@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:27:08.954Z",
+  "updatedAt": "2026-11-29T13:30:40.450Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -51,6 +51,32 @@
           "pub_date": "2026-06-17T10:28:08Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/38/54/d5/3854d5c2-a5f4-d1c7-823c-356bfb232728/mza_3690417542808174607.jpg/600x600bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "blindboy-david-chambers",
+      "name": "Blindboy (David Chambers)",
+      "title": "Satirist and musician",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
+      "episodes": [
+        {
+          "title": "Grand Theft Auto and The Millenial Condition",
+          "podcast_title": "The Blindboy Podcast",
+          "episode_url": "https://www.spreaker.com/episode/grand-theft-auto-and-the-millenial-condition--76575840",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76575840/media.mp3",
+          "pub_date": "2026-11-25T02:18:59Z",
+          "language": "en",
+          "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
+        },
+        {
+          "title": "Convicted Criminal Russell Brand and 2nd Century Christian Demonology",
+          "podcast_title": "The Blindboy Podcast",
+          "episode_url": "https://www.spreaker.com/episode/convicted-criminal-russell-brand-and-2nd-century-christian-demonology--76433579",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76433579/media.mp3",
+          "pub_date": "2026-11-18T01:53:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
         }
       ]
     },
