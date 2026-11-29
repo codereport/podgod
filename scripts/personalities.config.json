@@ -73,6 +73,26 @@
       ]
     },
     {
+      "id": "blindboy-david-chambers",
+      "name": "Blindboy (David Chambers)",
+      "aliases": [],
+      "title": "Satirist and musician",
+      "queries": [
+        "Blindboy (David Chambers)"
+      ],
+      "review_pending": true,
+      "hosted_podcasts": [
+        {
+          "id": "podcastindex-7722145",
+          "title": "The Blindboy Podcast",
+          "feed_urls": [
+            "https://www.spreaker.com/show/6887034/episodes/feed"
+          ],
+          "artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
+        }
+      ]
+    },
+    {
       "id": "boris-cherny",
       "name": "Boris Cherny",
       "aliases": [
