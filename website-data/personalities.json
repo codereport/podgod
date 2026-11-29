@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:42:14.453Z",
+  "updatedAt": "2026-11-29T13:46:45.524Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -779,6 +779,32 @@
           "pub_date": "2026-11-19T11:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
+        }
+      ]
+    },
+    {
+      "id": "steve-yegge",
+      "name": "Steve Yegge",
+      "title": "Software engineer and technical writer",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
+      "episodes": [
+        {
+          "title": "Stanford Seminar - Google's Steve Yegge on GROK",
+          "podcast_title": "Stanford Online: University Courses & Lectures",
+          "episode_url": "",
+          "audio_url": "https://traffic.megaphone.fm/VG8894290623.mp3",
+          "pub_date": "2026-11-28T13:32:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/39f9eff2-c6e9-11f1-8e41-afbb4b8ca458/image/6343bba7b1364ccd31cfb1ec731e718b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        },
+        {
+          "title": "#57 - Steve Yegge",
+          "podcast_title": "CSI Chat",
+          "episode_url": "https://csichat.podbean.com/e/57-steve-yegge/",
+          "audio_url": "https://mcdn.podbean.com/mf/web/abkd49ufduxiq4as/Steve_Yegge_Chat_-_Finalamqek.mp3",
+          "pub_date": "2026-11-24T11:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://pbcdn1.podbean.com/imglogo/image-logo/17571052/Final.jpg"
         }
       ]
     },
