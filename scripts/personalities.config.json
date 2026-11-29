@@ -343,6 +343,25 @@
       ]
     },
     {
+      "id": "john-carmack",
+      "name": "John Carmack",
+      "aliases": [],
+      "title": "Software engineer and game developer",
+      "queries": [
+        "John Carmack"
+      ],
+      "review_pending": true,
+      "potentially_common_name": true,
+      "required_context_keywords": [
+        "Doom",
+        "Quake",
+        "VR",
+        "AI",
+        "Software",
+        "Engineer"
+      ]
+    },
+    {
       "id": "josh-kerr",
       "name": "Josh Kerr",
       "aliases": [],
