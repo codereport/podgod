@@ -432,6 +432,17 @@
       ]
     },
     {
+      "id": "steve-yegge",
+      "name": "Steve Yegge",
+      "aliases": [],
+      "title": "Software engineer and technical writer",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
+      "feed_url": "https://podgod.ca/data/v1/personalities/steve-yegge.json",
+      "episode_count": 43,
+      "revision": "80806254a3b9c7837969406dd7b45393fdb22cccdd7981aec14ae76c5aa4ed56",
+      "handle_entity_id": null
+    },
+    {
       "id": "ta-nehisi-coates",
       "name": "Ta-Nehisi Coates",
       "aliases": [],
