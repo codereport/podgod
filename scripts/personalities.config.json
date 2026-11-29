@@ -517,6 +517,16 @@
       ]
     },
     {
+      "id": "steve-yegge",
+      "name": "Steve Yegge",
+      "aliases": [],
+      "title": "Software engineer and technical writer",
+      "queries": [
+        "Steve Yegge"
+      ],
+      "review_pending": true
+    },
+    {
       "id": "ta-nehisi-coates",
       "name": "Ta-Nehisi Coates",
       "aliases": [],
