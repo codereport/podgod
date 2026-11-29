@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:01:20.560Z",
+  "updatedAt": "2026-11-29T13:03:37.425Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -493,6 +493,32 @@
           "pub_date": "2025-03-09T14:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f9/38/ef/f938efc6-7d78-da25-4689-151bfe79f76f/mza_17969916034422449447.jpg/600x600bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "john-carmack",
+      "name": "John Carmack",
+      "title": "Software engineer and game developer",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/john-carmack.png?v=bb8b5faa",
+      "episodes": [
+        {
+          "title": "Accelerating AGI with John Carmack - Episode 4",
+          "podcast_title": "Approximately Correct: An AI Podcast from Amii",
+          "episode_url": "https://podcasters.spotify.com/pod/show/amii---alberta-machine-in/episodes/Accelerating-AGI-with-John-Carmack---Episode-4-e2j5f4b",
+          "audio_url": "https://anchor.fm/s/f0a9a90c/podcast/play/86211147/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-4-2%2F9c4538ce-c5e4-7397-74f1-878b8fc40da7.mp3",
+          "pub_date": "2024-05-02T10:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40276507/40276507-1705092330492-7d0121b20bd4c.jpg"
+        },
+        {
+          "title": "The Future According to John Carmack",
+          "podcast_title": "Boz To The Future",
+          "episode_url": "",
+          "audio_url": "https://www.buzzsprout.com/1801980/episodes/12581455-the-future-according-to-john-carmack.mp3",
+          "pub_date": "2023-04-04T05:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://storage.buzzsprout.com/isfpuj5urpppzr66j446nvwfhmhz?.jpg"
         }
       ]
     },
