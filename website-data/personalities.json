@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T03:03:36.251Z",
+  "updatedAt": "2026-11-29T12:57:07.608Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -25,6 +25,32 @@
           "pub_date": "2026-11-13T19:30:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        }
+      ]
+    },
+    {
+      "id": "bernard-jackman",
+      "name": "Bernard Jackman",
+      "title": "Rugby analyst and former player",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/bernard-jackman.png?v=4e4f5b3c",
+      "episodes": [
+        {
+          "title": "What French Rugby Is Getting So Right ft. Bernard Jackman",
+          "podcast_title": "HG Rugby",
+          "episode_url": "https://podcasts.apple.com/us/podcast/what-french-rugby-is-getting-so-right-ft-bernard-jackman/id1700489042?i=1000788286715&uo=4",
+          "audio_url": "https://afp-961247-injected.calisto.simplecastaudio.com/e1663d3f-2378-4cf6-b858-9af5fc63da44/episodes/e384e0d6-7d17-4560-8b0d-c865a5f003ea/audio/128/default.mp3?aid=rss_feed&awCollectionId=e1663d3f-2378-4cf6-b858-9af5fc63da44&awEpisodeId=e384e0d6-7d17-4560-8b0d-c865a5f003ea&feed=o_FYGa4K",
+          "pub_date": "2026-09-03T05:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/28/dc/77/28dc779d-09af-90ba-c3a0-ce28b24f1f29/mza_2350009265607980146.jpg/600x600bb.jpg"
+        },
+        {
+          "title": "URC Grand Final special with Jake White and Bernard Jackman",
+          "podcast_title": "RTÉ Rugby Podcast",
+          "episode_url": "https://podcasts.apple.com/us/podcast/urc-grand-final-special-with-jake-white-and-bernard-jackman/id778518589?i=1000773105373&uo=4",
+          "audio_url": "https://traffic.omny.fm/d/clips/c7d3b33c-f943-4afb-8665-b0b200e579f7/45acf1ed-2ab6-46ab-864b-b2ac011fec93/f15b72b1-68d7-4b94-a42b-b46c00ac86ab/audio.mp3?utm_source=Podcast&in_playlist=28ae5eb2-77d4-4bd2-a4fb-b2ac011fecb3",
+          "pub_date": "2026-06-17T10:28:08Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/38/54/d5/3854d5c2-a5f4-d1c7-823c-356bfb232728/mza_3690417542808174607.jpg/600x600bb.jpg"
         }
       ]
     },
