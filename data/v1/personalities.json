@@ -40,6 +40,17 @@
       "handle_entity_id": null
     },
     {
+      "id": "bernard-jackman",
+      "name": "Bernard Jackman",
+      "aliases": [],
+      "title": "Rugby analyst and former player",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/bernard-jackman.png?v=4e4f5b3c",
+      "feed_url": "https://podgod.ca/data/v1/personalities/bernard-jackman.json",
+      "episode_count": 31,
+      "revision": "31d79a94502ecb250691997d408dc2dc0cbd5868cae7a4ac73ce2516221cd24c",
+      "handle_entity_id": null
+    },
+    {
       "id": "boris-cherny",
       "name": "Boris Cherny",
       "aliases": [
