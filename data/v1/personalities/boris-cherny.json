@@ -4,8 +4,25 @@
   "name": "Boris Cherny",
   "title": "Creator of Claude Code",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "episodes": [
+    {
+      "guid": "4a4eec18-cc4d-11f1-96a5-93bc9e9fad78",
+      "title": "AGENT THREADS. How to SHIP like Boris Cherny. Ralph Wiggum in Claude Code.",
+      "podcast_title": "IndyDevDan",
+      "description": null,
+      "feed_url": "https://feeds.megaphone.fm/indydevdan",
+      "audio_url": "https://traffic.megaphone.fm/HD1194455283.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ec/16/1c/ec161cf9-f5fc-8fd2-c9a1-a8b551b1eea5/mza_12096087285781750402.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/02/c9/f2/02c9f21d-3a5b-31e6-04ce-9e1434057515/mza_8005243559396660476.jpg/600x600bb.jpg",
+      "collection_id": 6826126224,
+      "duration": 2325,
+      "pub_date": "2026-11-29T22:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/agent-threads-how-to-ship-like-boris-cherny-ralph-wiggum/id6826126224?i=1000804065019&uo=4",
+      "language": "en",
+      "itunes_id": 1000804065019,
+      "added_at": "2026-11-30T14:00:44.177415Z"
+    },
     {
       "guid": "547f566b-7cff-459d-b490-a3afaa4c57df",
       "title": "In Conversation with Boris Cherny, Creator of Claude Code",
@@ -937,5 +954,5 @@
       "language": "en"
     }
   ],
-  "revision": "0cbb61a789ec4e7794f8dd046d2da9a2f06fce4354fb73501aebd43256ff1cbc"
+  "revision": "90e23c087f192e8ccaa1539abcbfe27e8e6977ffd9d1bcbf22fecc2503ce1c9d"
 }

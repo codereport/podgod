@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "languages": [
     "cs",
     "da",
@@ -78,8 +78,8 @@
       "title": "Creator of Claude Code",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
-      "episode_count": 56,
-      "revision": "0cbb61a789ec4e7794f8dd046d2da9a2f06fce4354fb73501aebd43256ff1cbc",
+      "episode_count": 57,
+      "revision": "90e23c087f192e8ccaa1539abcbfe27e8e6977ffd9d1bcbf22fecc2503ce1c9d",
       "handle_entity_id": null
     },
     {
@@ -148,7 +148,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "revision": "c4c05392d411c57270169781a12493ce1cec6dc207f5f9c3861daf5abba1c708",
+      "revision": "d901bb99b39e3fe950c2b69211dc08db44976ee7dfc980e84531a2b286c291e6",
       "handle_entity_id": null
     },
     {
@@ -195,7 +195,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
       "feed_url": "https://podgod.ca/data/v1/personalities/geoffrey-hinton.json",
       "episode_count": 47,
-      "revision": "51939a5b75c52faefdffe08a54af90037e46f0f6d6d494486ed2bdfd6afb242f",
+      "revision": "20085c586515c22bea675b1268917026687c0ecc1cf7ed7751c07c669b335af8",
       "handle_entity_id": "geoffrey-hinton"
     },
     {
@@ -250,7 +250,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
       "episode_count": 39,
-      "revision": "1ad018280d9d10a96bbe4f7a22aee4bdfaf6a103d4dcbb94354a8a64bedfa530",
+      "revision": "4adc46a979cb3821dc37f6cbbe782aaa5b11f8ff7343178eaa3fe48426a72a6e",
       "handle_entity_id": null
     },
     {
@@ -286,7 +286,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "3d329082f9ff3c2e665ea983f03a5254ae03d1f7dbbacd4ca5fc27965224cdc0",
+      "revision": "79fc61457f0479bb0168d0e8e7c329c86939f097958ce55f182f1bce05d6ec78",
       "handle_entity_id": null
     },
     {
@@ -307,8 +307,8 @@
       "title": "Software engineer and game developer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/john-carmack.png?v=bb8b5faa",
       "feed_url": "https://podgod.ca/data/v1/personalities/john-carmack.json",
-      "episode_count": 68,
-      "revision": "79b3e664d685574aed40e76d798ba83576576763311194e6d6a6f82a68d0ccb3",
+      "episode_count": 69,
+      "revision": "2831e5d67677a4a59ba49ff4f96c4f9ddbcee2a2da2ca0cbf7db7eababeb8e18",
       "handle_entity_id": null
     },
     {
@@ -355,7 +355,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
       "episode_count": 46,
-      "revision": "d20de70c7d63bb653f056ef87f5264cdeecb4c4ecb520cfcc0a541f01c7bad82",
+      "revision": "e88b75c988a505191c325098f4264d674f28bf422c01c371ab994b6335a437c7",
       "handle_entity_id": null
     },
     {
@@ -370,7 +370,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
       "feed_url": "https://podgod.ca/data/v1/personalities/palmer-luckey.json",
       "episode_count": 64,
-      "revision": "6984f8230146f8d0808ba330e8a44fea48f00302edf57f98fed9708a79dba35b",
+      "revision": "8f4ec100aaa5ea20f9a12b00f9015a78afafe4c91f7e40aaab075059166369ef",
       "handle_entity_id": null
     },
     {
@@ -420,8 +420,8 @@
       "title": "Stand-up comedian and podcaster",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "feed_url": "https://podgod.ca/data/v1/personalities/stavros-halkias.json",
-      "episode_count": 241,
-      "revision": "1a6861fb48523bd5d3c45b2361ac7ac4c0829c8ecf566eaed60e13340c7e9383",
+      "episode_count": 242,
+      "revision": "42a2f380e9db781a4d7aae74013d3ec2becec900ba113ad17b1e62a3f873d263",
       "handle_entity_id": null,
       "nickname": "Stavvy",
       "hosted_podcasts": [

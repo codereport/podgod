@@ -4,8 +4,24 @@
   "name": "Stavros Halkias",
   "title": "Stand-up comedian and podcaster",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "episodes": [
+    {
+      "guid": "fbbadf4e-bd80-498a-b50c-0df241c9c6e6",
+      "title": "#209 - Bobby Lee",
+      "podcast_title": "Stavvy's World",
+      "description": "<p>Bobby Lee joins the pod to discuss his debut special \"Finally\" (out now on Hulu), the FAA shutdown, getting dubbed when he tried to do a spot at a club, getting offered to take over Ms. Swan when he joined Mad TV, being accepted by the youth, coping with insecurity, and much more. Bobby and Stav help callers including a guy who regrets opening up his marriage with his beautiful wife, and a man whose homeless brother completely trashed his home while housesitting.</p><p>Watch Bobby Lee: Finally on Hulu: https://www.hulu.com/movie/bobby-lee-finally-60fd7130-dca6-4d2f-99a2-bdfa0accbf81</p><p>Follow Bobby Lee:</p><p>https://www.badfriendspod.com/<br>https://www.instagram.com/bobbyleelive/<br>https://x.com/bobbyleelive</p><p>😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/</p><p>☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!</p><p>🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929</p><p>‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld</p><p>🎟️ See Stavvy live!! https://stavvy.biz/ for tickets</p><br/> <p>Hosted by Simplecast, an AdsWizz company. See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for advertising.</p>",
+      "feed_url": "https://feeds.simplecast.com/Fa0PP4fl",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/e84ea93e-ca45-470b-9c9b-a8fc97fac22b/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=e84ea93e-ca45-470b-9c9b-a8fc97fac22b&feed=Fa0PP4fl",
+      "artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed",
+      "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed",
+      "duration": 6762,
+      "pub_date": "2026-11-30T11:00:00Z",
+      "episode_url": "https://siriusxm.com",
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-5874430",
+      "added_at": "2026-11-30T14:00:44.177415Z"
+    },
     {
       "guid": "eb06ff7f-8269-438f-aa81-28b8caf4f3c3",
       "title": "Thanksgiving Bonus Drop: Friends, Family, and Feasts feat. Stavros Halkias, Connie Chung, Nick Cannon & More",
@@ -3928,5 +3944,5 @@
       "title": "Stavvy's World"
     }
   ],
-  "revision": "1a6861fb48523bd5d3c45b2361ac7ac4c0829c8ecf566eaed60e13340c7e9383"
+  "revision": "42a2f380e9db781a4d7aae74013d3ec2becec900ba113ad17b1e62a3f873d263"
 }

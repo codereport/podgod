@@ -4,8 +4,25 @@
   "name": "John Carmack",
   "title": "Software engineer and game developer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/john-carmack.png?v=bb8b5faa",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "episodes": [
+    {
+      "guid": "4216f38a-190a-4c9b-8f66-e367ebe0bac7",
+      "title": "#17 Masters of Doom: John Carmack & John Romero",
+      "podcast_title": "Oratory",
+      "description": "Book - Masters of Doom: How Two Guys Created an Empire and Transformed Pop Culture",
+      "feed_url": "https://anchor.fm/s/f8c50028/podcast/rss",
+      "audio_url": "https://anchor.fm/s/f8c50028/podcast/play/130342964/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F437947593-44100-2-ebffc35f3f9d5.m4a",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/09/d7/21/09d72133-5304-47ae-3497-c13d1e0b2c46/mza_8966867511483015316.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/09/d7/21/09d72133-5304-47ae-3497-c13d1e0b2c46/mza_8966867511483015316.jpg/600x600bb.jpg",
+      "collection_id": 1757516764,
+      "duration": 1450,
+      "pub_date": "2026-11-30T02:14:06Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/17-masters-of-doom-john-carmack-john-romero/id1757516764?i=1000804761598&uo=4",
+      "language": "en",
+      "itunes_id": 1000804761598,
+      "added_at": "2026-11-30T14:00:44.177415Z"
+    },
     {
       "guid": "653bd8e6-a485-11f1-9854-e3052ff66497",
       "title": "John Carmack | AGI by 2030 | Will John Carmack's AI company be the one to make it?",
@@ -1108,5 +1125,5 @@
       "added_at": "2026-11-29T02:22:06.676595Z"
     }
   ],
-  "revision": "79b3e664d685574aed40e76d798ba83576576763311194e6d6a6f82a68d0ccb3"
+  "revision": "2831e5d67677a4a59ba49ff4f96c4f9ddbcee2a2da2ca0cbf7db7eababeb8e18"
 }

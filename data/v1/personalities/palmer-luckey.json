@@ -4,7 +4,7 @@
   "name": "Palmer Luckey",
   "title": "Founder of Anduril & Oculus",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "episodes": [
     {
       "guid": "b4fd2d7c-e44e-11f1-861a-5b048cae50d6",
@@ -16,8 +16,8 @@
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ef/3b/4f/ef3b4f2f-d094-b4fc-4470-3be510c66280/mza_13411234852252014755.jpg/600x600bb.jpg",
       "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/de/db/57dedbf6-3df7-e618-aed9-b630dc2fe65c/mza_11470894333246340198.jpg/600x600bb.jpg",
       "collection_id": 6837325032,
-      "duration": 3483,
-      "pub_date": "2026-11-26T05:20:00Z",
+      "duration": 3513,
+      "pub_date": "2026-11-29T22:24:00Z",
       "episode_url": "https://podcasts.apple.com/us/podcast/palmer-luckey-on-war-2-0/id6837325032?i=1000803138852&uo=4",
       "language": "en",
       "itunes_id": 1000803138852,
@@ -1099,5 +1099,5 @@
       "language": "en"
     }
   ],
-  "revision": "6984f8230146f8d0808ba330e8a44fea48f00302edf57f98fed9708a79dba35b"
+  "revision": "8f4ec100aaa5ea20f9a12b00f9015a78afafe4c91f7e40aaab075059166369ef"
 }
