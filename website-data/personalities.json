@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T14:03:56.868Z",
+  "updatedAt": "2026-11-30T14:08:00.952Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -637,7 +637,7 @@
           "podcast_title": "Cleo Abram",
           "episode_url": "",
           "audio_url": "https://traffic.megaphone.fm/PODAGEN1347107158.mp3",
-          "pub_date": "2026-11-27T21:36:00Z",
+          "pub_date": "2026-11-30T06:25:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/05d4a9be-d3fb-11f1-9bab-57472740544b/image/50c7d45a5d185c410c246ff863f8f008.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         },
@@ -663,7 +663,7 @@
           "podcast_title": "New York Times Events: Conversations Shaping Markets",
           "episode_url": "https://podcasts.apple.com/us/podcast/palmer-luckey-on-war-2-0/id6837325032?i=1000803138852&uo=4",
           "audio_url": "https://traffic.megaphone.fm/VG7831578365.mp3",
-          "pub_date": "2026-11-26T05:20:00Z",
+          "pub_date": "2026-11-29T22:24:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/de/db/57dedbf6-3df7-e618-aed9-b630dc2fe65c/mza_11470894333246340198.jpg/600x600bb.jpg"
         },
@@ -763,20 +763,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "episodes": [
         {
+          "title": "#209 - Bobby Lee",
+          "podcast_title": "Stavvy's World",
+          "episode_url": "https://siriusxm.com",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/e84ea93e-ca45-470b-9c9b-a8fc97fac22b/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=e84ea93e-ca45-470b-9c9b-a8fc97fac22b&feed=Fa0PP4fl",
+          "pub_date": "2026-11-30T11:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
+        },
+        {
           "title": "#208 - Carl Tart and Mandal",
           "podcast_title": "Stavvy's World",
           "episode_url": "https://siriusxm.com",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/40de7631-83e4-408a-bf6e-7ab4b5196c79/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=40de7631-83e4-408a-bf6e-7ab4b5196c79&feed=Fa0PP4fl",
           "pub_date": "2026-11-23T11:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
-        },
-        {
-          "title": "Bonus #207 - Django Gold and JP McDade [PATREON PREVIEW]",
-          "podcast_title": "Stavvy's World",
-          "episode_url": "https://siriusxm.com",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/15a3907e-1113-4ce8-a517-08a52addc33d/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=15a3907e-1113-4ce8-a517-08a52addc33d&feed=Fa0PP4fl",
-          "pub_date": "2026-11-19T11:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
         }
