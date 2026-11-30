@@ -48,6 +48,16 @@
   },
   "personalities": [
     {
+      "id": "alexander-stepanov",
+      "name": "Alexander Stepanov",
+      "aliases": [],
+      "title": "Computer scientist and programmer",
+      "queries": [
+        "Alexander Stepanov"
+      ],
+      "review_pending": true
+    },
+    {
       "id": "andrej-karpathy",
       "name": "Andrej Karpathy",
       "aliases": [
