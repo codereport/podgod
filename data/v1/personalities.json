@@ -20,6 +20,7 @@
     "no",
     "pl",
     "pt",
+    "ru",
     "sv",
     "th",
     "tl",
@@ -438,6 +439,17 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/sean-parent.json",
       "episode_count": 20,
       "revision": "5470c0bbd7bdd0612354a0f949fb05d3b2258622e3f4896d7f74ca52b444face",
+      "handle_entity_id": null
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "aliases": [],
+      "title": "Software engineer and data journalist",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
+      "feed_url": "https://podgod.ca/data/v1/personalities/simon-willison.json",
+      "episode_count": 41,
+      "revision": "6da9f569fc9f21bdac4cb6b4aaf91c343829d8ff27cbdba08a4db276e7c5e05f",
       "handle_entity_id": null
     },
     {
