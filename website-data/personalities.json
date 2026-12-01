@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T14:14:10.379Z",
+  "updatedAt": "2026-12-01T20:57:43.454Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -244,21 +244,21 @@
       "episodes": [
         {
           "title": "NEW FROM THE BUILDERS: Elon Musk: \"Humans Won't Be in Control\" When AI Becomes Smarter Than Us",
-          "podcast_title": "kill switch",
-          "episode_url": "https://podcasts.apple.com/us/podcast/new-from-the-builders-elon-musk-humans-wont-be-in/id1449757372?i=1000798662278&uo=4",
-          "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/DfXIxNL4FlhsFXtrke08/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8adeeef5-b6c0-4cfa-b6cc-b4c0011490b1/831281a8-5137-4558-bea8-b4e30172c72f/audio.mp3?utm_source=Podcast&in_playlist=e3ded945-4db8-41cd-aeda-ae2e01547197",
+          "podcast_title": "Mind Games",
+          "episode_url": "https://podcasts.apple.com/us/podcast/new-from-the-builders-elon-musk-humans-wont-be-in/id1869037215?i=1000798665102&uo=4",
+          "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/DfXIxNL4FlhsFXtrke08/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8adeeef5-b6c0-4cfa-b6cc-b4c0011490b1/831281a8-5137-4558-bea8-b4e30172c72f/audio.mp3?utm_source=Podcast&in_playlist=faac7073-e699-453c-abcc-b3cb01175507",
           "pub_date": "2026-10-29T07:01:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/65/05/3f/65053f48-2a2c-4be9-6907-c3cbfb751a08/mza_7992774544986006970.jpg/600x600bb.jpg"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/59/43/83/594383f4-02e0-871f-8660-17f5ab5a2489/mza_5516423827733320501.jpg/600x600bb.jpg"
         },
         {
-          "title": "NEW FROM THE BUILDERS: Elon Musk: \"Humans Won't Be in Control\" When AI Becomes Smarter Than Us",
-          "podcast_title": "ON CRISPR: The Story of Jennifer Doudna with Walter Isaacson",
-          "episode_url": "https://podcasts.apple.com/us/podcast/new-from-the-builders-elon-musk-humans-wont-be-in/id1719795462?i=1000798664542&uo=4",
-          "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/DfXIxNL4FlhsFXtrke08/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8adeeef5-b6c0-4cfa-b6cc-b4c0011490b1/831281a8-5137-4558-bea8-b4e30172c72f/audio.mp3?utm_source=Podcast&in_playlist=4d90b67e-d3df-40c7-adf7-b0b50167906d",
-          "pub_date": "2026-10-29T07:01:00Z",
+          "title": "Elon Musk: \"Humans Won't Be in Control\" When AI Becomes Smarter Than Us",
+          "podcast_title": "TechStuff",
+          "episode_url": "https://podcasts.apple.com/us/podcast/elon-musk-humans-wont-be-in-control-when-ai-becomes/id282795787?i=1000797413519&uo=4",
+          "audio_url": "https://prefix.up.audio/s/podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/DfXIxNL4FlhsFXtrke08/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8adeeef5-b6c0-4cfa-b6cc-b4c0011490b1/831281a8-5137-4558-bea8-b4e30172c72f/audio.mp3?utm_source=Podcast&in_playlist=659ad4ad-c26b-48a7-bb34-ae2b00350f07",
+          "pub_date": "2026-10-21T09:00:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8c/18/cd/8c18cd25-ea49-ce40-8fc3-f403db71c595/mza_17878952654286606129.jpg/600x600bb.jpg"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f5/b0/c3/f5b0c38e-77dd-af43-9592-92cad79d83c8/mza_1313272657195752278.jpg/600x600bb.jpg"
         }
       ]
     },
