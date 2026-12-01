@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T04:03:28.429Z",
+  "updatedAt": "2026-12-01T04:16:43.412Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -857,6 +857,32 @@
           "pub_date": "2026-11-24T11:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://pbcdn1.podbean.com/imglogo/image-logo/17571052/Final.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sundar-pichai",
+      "name": "Sundar Pichai",
+      "title": "Google and Alphabet CEO",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
+      "episodes": [
+        {
+          "title": "Building the Future: Sundar Pichai on A.I., Regulation and What’s Next for Google",
+          "podcast_title": "New York Times Events: Conversations Shaping Markets",
+          "episode_url": "",
+          "audio_url": "https://traffic.megaphone.fm/VG5660013751.mp3",
+          "pub_date": "2026-11-27T20:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/1e8aee6c-e447-11f1-a785-7fa01e9639f0/image/55e44e9ed8252f47b9250da7ecdc9eb4.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        },
+        {
+          "title": "Sundar Pichai on what's next for Google Gemini, Waymo, and data centers in space",
+          "podcast_title": "Sources with Alex Heath",
+          "episode_url": "https://sources.news/p/sundar-pichai-gemini-4-google-other-bets",
+          "audio_url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/api.substack.com/feed/podcast/221202060/8fb0d27babc6faa5e1872f813a15532a.mp3",
+          "pub_date": "2026-10-21T15:13:50Z",
+          "language": "en",
+          "podcast_artwork_url": "https://substackcdn.com/feed/podcast/3525780/78fe03419583b3376865cdce9621c080.jpg"
         }
       ]
     },
