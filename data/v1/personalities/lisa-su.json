@@ -4,8 +4,25 @@
   "name": "Lisa Su",
   "title": "AMD CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "episodes": [
+    {
+      "guid": "ad842032-fd32-46cf-916d-e8aa9d6f6dea",
+      "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+      "podcast_title": "Sozzi Unleashed",
+      "description": "Sozzi Unleashed host Brian Sozzi kicks off the last trading day of a brutal November, with the Nasdaq on pace for its worst November since 2008, and lays out what to watch as Jensen Huang testifies before lawmakers this week, from the stock's reaction to Huang taking it on the chin to whether his famously fiery temper holds.",
+      "feed_url": "https://feeds.simplecast.com/xfTkdFnP",
+      "audio_url": "https://injector.simplecastaudio.com/dd6c3f79-181b-4d87-83b8-ac28cb86da45/episodes/6e0902ab-e21e-4af9-bb77-a35b39bfba6a/audio/128/default.mp3?aid=rss_feed&awCollectionId=dd6c3f79-181b-4d87-83b8-ac28cb86da45&awEpisodeId=6e0902ab-e21e-4af9-bb77-a35b39bfba6a&feed=xfTkdFnP",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/98/26/639826fd-bbef-6e87-d849-2c9e8edc1eef/mza_1396953059010015211.jpeg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/63/98/26/639826fd-bbef-6e87-d849-2c9e8edc1eef/mza_1396953059010015211.jpeg/600x600bb.jpg",
+      "collection_id": 6813509360,
+      "duration": 1453,
+      "pub_date": "2026-11-30T15:25:20Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/jensen-huang-heads-to-capitol-hill-as-lisa-su-stacks-wins/id6813509360?i=1000804878589&uo=4",
+      "language": "en",
+      "itunes_id": 1000804878589,
+      "added_at": "2026-12-01T14:00:47.925339Z"
+    },
     {
       "guid": "9134c4c7-6b8d-4992-af37-0b414988849f",
       "title": "Huang Le Case Reaches Lisa Su; AMD–Nvidia “Smuggling Link”? Trump-Xi Chip Talks",
@@ -483,5 +500,5 @@
       "language": "en"
     }
   ],
-  "revision": "519ff0d6fe36f3bf55b358e0870af17a97851bd3ef15b4e5367d6bf70e7d6f71"
+  "revision": "335b805b1aacff7a4b7a4d090fca5640f1ca2e861ccc2545b34bcabedc74628a"
 }

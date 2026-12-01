@@ -4,8 +4,25 @@
   "name": "Elon Musk",
   "title": "Tesla & SpaceX CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "episodes": [
+    {
+      "guid": "6b5063e2-eaac-11f1-9f8c-bb779d6a863e",
+      "title": "INSANE Marketing Strategies Used by Elon Musk",
+      "podcast_title": "Marketing School - Digital Marketing and Online Marketing Tips",
+      "description": "Growth Newsletter: https://levelingup.beehiiv.com/subscribe\nNeed marketing help? Visit: https://www.singlegrain.com/ and https://npdigital.com/Want to recruit great marketers? Find them here: https://marketingschool.io/hire\nEric and Neil start with a compilation of Elon Musk's marketing lessons, then move to how AI agents choose and buy, drawing on an Andreessen Horowitz study where price led at 43 percent and Canva won 78 percent of general design runs. Eric shares a Stripe chart showing agentic commerce up 7,982 percent since 1 September, plus agent stories about tennis. They look at why running 98 percent busy means a 49x delay, why the 110 percent effort idea is a myth, and how services firms adapt to AI with the right people in the right seat. The last section covers business moats, a HubSpot leader's view of marketing, incrementality testing where 16.6 percent of ad signups happened anyway, and a viral Instagram ad. A grounded look at how AI is changing products, shopping, work and marketing.\nKey takeaways◾Agents weigh price first, then reviews and stock◾Stay under 80% busy to avoid the 49x delay◾Test incrementality before crediting ads for signups\nChapters00:00 Elon Musk's marketing lessons on X00:48 Neil's Tesla self-driving near miss01:39 Tesla does not buy ads or endorsements01:59 Make it heart stopping, and the OpenClaw lesson03:06 Neil: winners are rarely the first movers05:43 Skip market research? Eric and Neil react07:20 Wynn, Encore or Four Seasons in Las Vegas09:39 Optimize for unregretted minutes10:34 Andreessen Horowitz study on how agents choose11:52 Neil: people want it in stock and now16:23 Canva wins 78% of general design requests17:41 Quince cashmere sweater: $50 and 43,000 reviews19:15 Agentic commerce up 7,982% since September 121:50 Using an AI agent to fix a customer service issue24:16 An agent books a tennis pro via a hotel27:15 Neil sends a bot after an iPhone29:24 Eric uses agents for B2B and reservations30:54 Agents now outuse people on OpenRouter31:56 Muse pricing and Eric's trial reels35:40 How busy is too busy? Eric's question38:04 Post says run below 80% capacity39:36 80% busy means 4x delay, 98% means 49x42:39 Fixing churn by joining sales and account teams44:04 Theory of constraints and The Goal46:44 Neil: the 110% effort myth49:05 Ethan Mollick on small AI teams in big firms51:41 Big companies are blocked by people problems53:49 Eric's weekly founder update to his team55:32 Which business moats still hold up in AI56:04 Brand scores 55 out of 100 as a moat56:34 Neil: regulation is a stronger moat than brand59:07 The Seven Powers and 16 moats1:01:32 TSMC and NVIDIA on the moat chart1:04:13 State of marketing: shipping is nearly free1:05:15 Neil: mediocre AI content and channel control1:06:19 Quality over quantity in the age of AI1:07:04 Native content: carousels from X to Instagram1:09:00 Incrementality testing and ad cannibalization1:09:40 16.6% of ad signups would happen anyway1:10:33 ClickUp CEO: software is converging1:11:57 Neil: data moats and AI-level aggregation1:14:15 A viral Instagram ad with 284,000 likes1:15:46 The follow-up video hits 16 million views\n𝗔𝗕𝗢𝗨𝗧 𝗧𝗛𝗘 𝗖𝗛𝗔𝗡𝗡𝗘𝗟Welcome to Marketing School, one of the top business podcasts with over 61 million downloads. Each episode delivers actionable marketing tips and strategies from two entrepreneurs who truly practice what they preach. The show is hosted by Eric Siu, founder of Leveling Up and Single Grain, and Neil Patel, co-founder of Neil Patel Digital and recognized by Forbes as a Top 10 Marketer.\n🎙️ Learn More About the Hosts Eric Siu – Leveling Up: https://www.youtube.com/@LevelingUpOfficial Neil Patel: https://www.youtube.com/@neilpatel\n📩 Free Resources Ubersuggest: https://www.ubersuggest.com/ Answer The Public: https://www.answerthepublic.com/\n✅ Subscribe for Daily Marketing Insights!",
+      "feed_url": "https://feeds.megaphone.fm/ESHO5419936864",
+      "audio_url": "https://traffic.megaphone.fm/ESHO4598704837.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8e/07/93/8e079362-34c2-d2bd-6944-0b2ca35e470f/mza_17827701165108339903.jpeg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8e/07/93/8e079362-34c2-d2bd-6944-0b2ca35e470f/mza_17827701165108339903.jpeg/600x600bb.jpg",
+      "collection_id": 1138869817,
+      "duration": 4841,
+      "pub_date": "2026-11-30T14:18:46Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/insane-marketing-strategies-used-by-elon-musk/id1138869817?i=1000804870463&uo=4",
+      "language": "en",
+      "itunes_id": 1000804870463,
+      "added_at": "2026-12-01T14:00:47.925339Z"
+    },
     {
       "guid": "2a77f398-212b-489b-88f9-d13525e7dad7",
       "title": "LEMON DROP: Elon Musk's Stunning U-Turn: Betrays MAGA & Dumps Trump - Don Exposes Him!",
@@ -1686,24 +1703,7 @@
       "language": "en",
       "itunes_id": 1000793537945,
       "added_at": "2026-10-07T19:39:37.784637Z"
-    },
-    {
-      "guid": "48a2019c-c0ff-11f1-a8d4-b3940f3e9831",
-      "title": "From Fair Game: Sam Altman Talks Elon Musk, ‘Artificial,’ and the Future of Humanity (Part 1 of 2)",
-      "podcast_title": "Inside the Hive",
-      "description": "Every day a new scientific breakthrough or existential threat seems to make the world more aware and more distrusting of an AI future that we’re told is rapidly approaching—whether we like it or not. And nobody is more recognized as the face of artificial intelligence—as a technology, an industry, and a civilizational shift—than Open AI founder and CEO Sam Altman. Long before he became a household name, Altman established a towering reputation in Silicon Valley: persuasive prodigy, visionary futurist, relentless CEO. But as OpenAI’s influence broke out of tech’s insular bubble, some of the very same traits that served him well in Northern California have become his greatest liabilities. In a far-ranging conversation taped in San Francisco on September 11th – the first of two sitdowns with Vanity Fair’s Mark Guiducci –  Altman discusses his views on ChatGPT and suicide prevention, safety breaches, and the film ‘Artificial,’ in which Andrew Garfield plays him—along with much more.  “I understand the instinct to say, ‘I don't want the change, I don't want the risk. Just stop it,’” Altman says. “I really hope that hundreds of years from now people look back at our lives and just can't believe how bad we had it.”\n\n\n\nThis is the first installment of a two-part interview with Altman. You can find the second installment on YouTube and podcast apps now. \n\n\n\nListen to and follow Fair Game from Vanity Fair on YouTube or wherever you get your podcasts.\nLearn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/CNE5928274446",
-      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/uJwtcKQUPuqBQPfusm59/traffic.megaphone.fm/CNE7142007105.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/90/82/ca/9082ca99-20e6-6300-3862-2e1d3ed402fc/mza_750830428788664400.jpeg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/50/cc/84/50cc84bc-b022-611f-4531-9eef5fbab0bf/mza_527863939602490887.jpeg/600x600bb.jpg",
-      "collection_id": 1232383877,
-      "duration": 3310,
-      "pub_date": "2026-10-06T09:01:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/from-fair-game-sam-altman-talks-elon-musk-artificial/id1232383877?i=1000793413563&uo=4",
-      "language": "en",
-      "itunes_id": 1000793413563,
-      "added_at": "2026-10-06T19:15:39.539364Z"
     }
   ],
-  "revision": "d901bb99b39e3fe950c2b69211dc08db44976ee7dfc980e84531a2b286c291e6"
+  "revision": "eccf347ef671b750082a22d004f83bf9d17728b311ca11ba2747ee5c80fafec7"
 }

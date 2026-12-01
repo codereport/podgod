@@ -4,8 +4,42 @@
   "name": "Geoffrey Hinton",
   "title": "Godfather of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "episodes": [
+    {
+      "guid": "https://lithuanian.9natree.com/read/B0C47PN5KY/",
+      "title": "[Apžvalga] The Dark Side of AI: Geoffrey Hinton's Warning (Alex Grant) Apibendrinta.",
+      "podcast_title": "9Natree Lithuanian",
+      "description": null,
+      "feed_url": "https://feed.9natree.com/public/18/feed.xml",
+      "audio_url": "https://stream.9natree.com/request/?lang=Lithuania&voice=B0C47PN5KY.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/80/27/9e/80279e03-4de0-c6eb-6ceb-95849da00901/mza_3805219492344428263.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/03/14/11/03141158-9035-7715-583c-9f566f451961/mza_7770537848867516759.png/600x600bb.jpg",
+      "collection_id": 6817016024,
+      "duration": null,
+      "pub_date": "2026-12-01T13:21:37Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/ap%C5%BEvalga-the-dark-side-of-ai-geoffrey-hintons/id6817016024?i=1000805059229&uo=4",
+      "language": "en",
+      "itunes_id": 1000805059229,
+      "added_at": "2026-12-01T14:00:47.925339Z"
+    },
+    {
+      "guid": "https://bulgarian.9natree.com/read/B0C47PN5KY/",
+      "title": "[Рецензия] The Dark Side of AI: Geoffrey Hinton's Warning (Alex Grant) Обобщено.",
+      "podcast_title": "9Natree Bulgarian",
+      "description": null,
+      "feed_url": "https://feed.9natree.com/public/19/feed.xml",
+      "audio_url": "https://stream.9natree.com/request/?lang=Bulgaria&voice=B0C47PN5KY.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e0/6a/68/e06a6814-8d2d-f407-9182-a0537ee25d56/mza_7487401359502439948.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d7/87/76/d78776dc-ed32-4c59-7a33-092bb88fbe1c/mza_10967490488716133420.png/600x600bb.jpg",
+      "collection_id": 6817016975,
+      "duration": null,
+      "pub_date": "2026-12-01T09:40:47Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/%D1%80%D0%B5%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-the-dark-side-of-ai-geoffrey-hintons/id6817016975?i=1000805024717&uo=4",
+      "language": "en",
+      "itunes_id": 1000805024717,
+      "added_at": "2026-12-01T14:00:47.925339Z"
+    },
     {
       "guid": "03b06b8e-a4a6-11f1-8eb6-435fc18ed9d9",
       "title": "Proof that AI Understands? 👀 Andrew Ng on LLMs building mental models, Othello GPT,  Geoffrey Hinton",
@@ -821,5 +855,5 @@
       "language": "en"
     }
   ],
-  "revision": "20085c586515c22bea675b1268917026687c0ecc1cf7ed7751c07c669b335af8"
+  "revision": "bf9c5eccf77b24710437f80b0d1e8bb3123b0cc8913e4ec2fcfda621d616a463"
 }

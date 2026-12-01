@@ -39,8 +39,8 @@
       "title": "AI researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
-      "episode_count": 59,
-      "revision": "d2d4b2787a65b6665e49f4e276439bf399383c01aa81317dd7b492a1532e0100",
+      "episode_count": 60,
+      "revision": "34a80152b8075310c598ab18001a7d29ea4dd3feafa09fb1935b501d044350cc",
       "handle_entity_id": null
     },
     {
@@ -91,8 +91,8 @@
       "title": "Oxide CTO and software engineer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/bryan-cantrill.png?v=a8355a27",
       "feed_url": "https://podgod.ca/data/v1/personalities/bryan-cantrill.json",
-      "episode_count": 76,
-      "revision": "e9a65fcff3b02e29414a72391100aa0a14f0b234ac48f56f37aa054daa89e48a",
+      "episode_count": 69,
+      "revision": "67896c940bedfb7cc7189207ccd7923df4ad4fc623f586aac3821c0fab4ab7e1",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -112,7 +112,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/cole-hocker.png?v=b835672c",
       "feed_url": "https://podgod.ca/data/v1/personalities/cole-hocker.json",
       "episode_count": 26,
-      "revision": "5583eff2c708f8782a4e4c4139492c69e25a4ae8a318350ef2ec817f291f879d",
+      "revision": "061e13f5291711659c37298391af3e47572823cf9a86596375d48d954364a6c9",
       "handle_entity_id": null
     },
     {
@@ -152,8 +152,8 @@
       "title": "DeepMind CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
       "feed_url": "https://podgod.ca/data/v1/personalities/demis-hassabis.json",
-      "episode_count": 94,
-      "revision": "3263e28422398e20dd0bd28d7029ce989bcbda655bdb320b6e3b276ba147337a",
+      "episode_count": 95,
+      "revision": "aab6274910b5e11e6e5e120402a06f83b55a6844c7ce39eb420465267261e511",
       "handle_entity_id": null
     },
     {
@@ -167,7 +167,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "revision": "d901bb99b39e3fe950c2b69211dc08db44976ee7dfc980e84531a2b286c291e6",
+      "revision": "eccf347ef671b750082a22d004f83bf9d17728b311ca11ba2747ee5c80fafec7",
       "handle_entity_id": null
     },
     {
@@ -178,7 +178,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
       "feed_url": "https://podgod.ca/data/v1/personalities/ezra-klein.json",
       "episode_count": 100,
-      "revision": "364bf52920dd048700337674ce36bbcf83fd597b3a96eefee9becdb36415e901",
+      "revision": "3394bea09845dec39ef624820fbbdd48318bd6883c16583dc85b7f81202d3a03",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -199,8 +199,8 @@
       "title": "Godmother of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/fei-fei-li.png?v=cff843d0",
       "feed_url": "https://podgod.ca/data/v1/personalities/fei-fei-li.json",
-      "episode_count": 34,
-      "revision": "75d6405b19ec2ffeb8b1da3e3f7bef6e70f33522cb0df901a9564b4b22de1c4e",
+      "episode_count": 35,
+      "revision": "d1fca87f6b92c1098f6c9c6f3520601ed00c2e830c755a84f92cb9b979a92d19",
       "handle_entity_id": null
     },
     {
@@ -213,8 +213,8 @@
       "title": "Godfather of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
       "feed_url": "https://podgod.ca/data/v1/personalities/geoffrey-hinton.json",
-      "episode_count": 47,
-      "revision": "20085c586515c22bea675b1268917026687c0ecc1cf7ed7751c07c669b335af8",
+      "episode_count": 49,
+      "revision": "bf9c5eccf77b24710437f80b0d1e8bb3123b0cc8913e4ec2fcfda621d616a463",
       "handle_entity_id": "geoffrey-hinton"
     },
     {
@@ -225,7 +225,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/george-hotz.png?v=f93a4e6c",
       "feed_url": "https://podgod.ca/data/v1/personalities/george-hotz.json",
       "episode_count": 64,
-      "revision": "774c6a7f20ae848e86b3ab4b1823e3407caae9cfd8f615fc312108f9900eac83",
+      "revision": "47556a121ffdc1f838692e03429b3bcf04bcb77f7ae440569240fb4d7ed3f8af",
       "handle_entity_id": null
     },
     {
@@ -238,7 +238,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/grant-fisher.png?v=6f8afe5e",
       "feed_url": "https://podgod.ca/data/v1/personalities/grant-fisher.json",
       "episode_count": 24,
-      "revision": "3c18b85ee3ff9b65fb3ce3ba181e18dce4dd8fa54d43c4465e061f46be50ae46",
+      "revision": "204815a010189d7bd43aecc9ec62415d1f826fa3ce2a3537ad614902b035e521",
       "handle_entity_id": null
     },
     {
@@ -249,7 +249,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "feed_url": "https://podgod.ca/data/v1/personalities/hasan-piker.json",
       "episode_count": 100,
-      "revision": "a873c6ca1559a1e32644cfdd4eb14a7f6727640b2210dd1c9d3f65cc6d42fa59",
+      "revision": "0ba787176bd854ce0a4ec56a8ec50e74ce3c0a07fb776fd8a500aae1249ddc57",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -269,7 +269,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
       "episode_count": 39,
-      "revision": "4adc46a979cb3821dc37f6cbbe782aaa5b11f8ff7343178eaa3fe48426a72a6e",
+      "revision": "5ae3615925de3ca7b7ee05d39d0676bc647312a76e23f54e8f103efe0a2dabaa",
       "handle_entity_id": null
     },
     {
@@ -280,7 +280,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jakob-ingebrigtsen.png?v=a5020ba0",
       "feed_url": "https://podgod.ca/data/v1/personalities/jakob-ingebrigtsen.json",
       "episode_count": 30,
-      "revision": "d3ffec9af381119d7691c758ce9bc76392b816b6868ef687b7881212a4a630e0",
+      "revision": "bd1a1585037f44b574869a4e4e35f9bdd6b4f1d9880d5f2129208b5d3cf66bcf",
       "handle_entity_id": null
     },
     {
@@ -305,7 +305,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "79fc61457f0479bb0168d0e8e7c329c86939f097958ce55f182f1bce05d6ec78",
+      "revision": "fb280c9f969a0f9dd31529258fad1924f5faf76cb2790aeac26a6745a547d981",
       "handle_entity_id": null
     },
     {
@@ -338,7 +338,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/josh-kerr.png?v=ec4a2138",
       "feed_url": "https://podgod.ca/data/v1/personalities/josh-kerr.json",
       "episode_count": 61,
-      "revision": "3662dafc4081abbfc3476664e6cd0ac8859b718837648809104fc6a616fd69d2",
+      "revision": "064a630e446c1ec92c5053d0ec01ae846a5a4e235bd2c21fe3f77247b4e859f0",
       "handle_entity_id": null
     },
     {
@@ -362,8 +362,8 @@
       "title": "AMD CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "feed_url": "https://podgod.ca/data/v1/personalities/lisa-su.json",
-      "episode_count": 28,
-      "revision": "519ff0d6fe36f3bf55b358e0870af17a97851bd3ef15b4e5367d6bf70e7d6f71",
+      "episode_count": 29,
+      "revision": "335b805b1aacff7a4b7a4d090fca5640f1ca2e861ccc2545b34bcabedc74628a",
       "handle_entity_id": null
     },
     {
@@ -374,7 +374,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
       "episode_count": 46,
-      "revision": "e88b75c988a505191c325098f4264d674f28bf422c01c371ab994b6335a437c7",
+      "revision": "094601d9ba8fec2edf942e742610ecfc42949034173c602c57c20c5dee29b30a",
       "handle_entity_id": null
     },
     {
@@ -491,7 +491,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
       "feed_url": "https://podgod.ca/data/v1/personalities/sundar-pichai.json",
       "episode_count": 44,
-      "revision": "338c329baa67dee5ba3bc7843b0659f222346159fc094848abae32f3844c63a9",
+      "revision": "07445da820593834e14966e9237b4252bfad4ba4c96b370ad753326ec5a55450",
       "handle_entity_id": null
     },
     {

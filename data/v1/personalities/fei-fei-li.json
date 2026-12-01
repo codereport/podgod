@@ -4,8 +4,25 @@
   "name": "Fei-Fei Li",
   "title": "Godmother of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/fei-fei-li.png?v=cff843d0",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "episodes": [
+    {
+      "guid": "68d34f4e-7c2b-46d7-972d-b506013672d6",
+      "title": "Fei-Fei Li Taught AI to See. Now She Wants It to Understand the World",
+      "podcast_title": "The Builders",
+      "description": "Fei-Fei Li helped teach machines to see. An immigrant who worked in her family’s dry cleaning business while pursuing her education, she went on to create ImageNet, the landmark dataset that helped ignite the AI revolution. Now, the scientist known as the “Godmother of AI” is building World Labs to give machines spatial intelligence: the ability to understand, create and interact with three-dimensional worlds.\n Walter and Li discuss the curiosity that shaped her career, why intelligence requires more than language, and what becomes possible when machines act in the physical world. From robots that accelerate scientific discovery to the dangers of surveillance and autonomous weapons, Fei-Fei tells Walter why she believes we can expand AI’s capabilities while keeping humanity at its center.\n Interview taped March 10, 2026.\n And be sure to pick up Walter Isaacson’s The Innovators: How a Group of Hackers, Geniuses, and Geeks Created the Digital Revolution, wherever fine books are sold.\n ABOUT THE HOSTWalter Isaacson is the bestselling author of biographies of Elon Musk, Jennifer Doudna, Leonardo da Vinci, Steve Jobs, Benjamin Franklin, and Albert Einstein. He is a professor of history at Tulane University and previously served as CEO of the Aspen Institute, chair and CEO of CNN, and editor of Time. He was awarded the National Humanities Medal in 2023.\n ABOUT FEI-FEI LIDr. Fei-Fei Li is the co-founder/CEO of World Labs, an AI company focusing on Spatial Intelligence and generative AI. She is the inaugural Sequoia Professor in the Computer Science Department at Stanford University, and a Founding Co-Director of Stanford’s Human-Centered AI Institute. Dr. Li is widely recognized as a pioneer of modern AI. She is the inventor of ImageNet and the ImageNet Challenge, a critical large-scale dataset and benchmarking effort that has been widely regarded as one of the three driving forces of the birth of modern AI and deep learning revolution. Dr. Li previously served as a Vice President at Google and Chief Scientist of AI/ML at Google Cloud (2017-2018).\n IN THIS SEASONElon Musk (Tesla, SpaceX, xAI)Peter Thiel (Founders Fund, PayPal, Palantir)Mustafa Suleyman (Microsoft AI, DeepMind)Dario Amodei and Daniela Amodei (Anthropic)and more!\nSee omnystudio.com/listener for privacy information.",
+      "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8adeeef5-b6c0-4cfa-b6cc-b4c0011490b1/51d9281c-e886-4139-b940-b4c0011494bc/podcast.rss",
+      "audio_url": "https://tracking.swap.fm/track/DfXIxNL4FlhsFXtrke08/podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8adeeef5-b6c0-4cfa-b6cc-b4c0011490b1/68d34f4e-7c2b-46d7-972d-b506013672d6/audio.mp3?utm_source=Podcast&in_playlist=51d9281c-e886-4139-b940-b4c0011494bc",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1a/70/d0/1a70d01c-8ae5-7b91-b190-adde4b63ee16/mza_18203793906595418478.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1a/2e/de/1a2ede66-1775-0875-c938-7f77c0e2ea85/mza_10281795707287482764.jpg/600x600bb.jpg",
+      "collection_id": 6820674378,
+      "duration": 2402,
+      "pub_date": "2026-12-01T08:01:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/fei-fei-li-taught-ai-to-see-now-she-wants-it-to-understand/id6820674378?i=1000805011504&uo=4",
+      "language": "en",
+      "itunes_id": 1000805011504,
+      "added_at": "2026-12-01T14:00:47.925339Z"
+    },
     {
       "guid": "389ff5ff-28a0-46b5-a14d-33cbcddc4e29",
       "title": "Fei-Fei Li, Human-Centered Intelligence at Real-World Scale: The Minds That Bend the Machine, Chapter 5",
@@ -585,5 +602,5 @@
       "language": "en"
     }
   ],
-  "revision": "75d6405b19ec2ffeb8b1da3e3f7bef6e70f33522cb0df901a9564b4b22de1c4e"
+  "revision": "d1fca87f6b92c1098f6c9c6f3520601ed00c2e830c755a84f92cb9b979a92d19"
 }

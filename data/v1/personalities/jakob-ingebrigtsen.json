@@ -4,7 +4,7 @@
   "name": "Jakob Ingebrigtsen",
   "title": "Olympic 1500m & 5000m champion",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/jakob-ingebrigtsen.png?v=a5020ba0",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "episodes": [
     {
       "guid": "6abcbc78f560f37dfc6909e6",
@@ -82,7 +82,7 @@
       "feed_url": "https://anchor.fm/s/9085ecc/podcast/rss",
       "audio_url": "https://traffic.megaphone.fm/APO4458828341.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fa/ff/7a/faff7a7c-bd80-27f9-c935-dd0a8d94f757/mza_18148652838423843347.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c7/35/e8/c735e839-4a16-6510-b087-68aa0028787b/mza_6118144524725175300.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b6/40/17/b6401734-1cf9-f00d-ef98-813af2dbebe4/mza_11237166512202573842.jpg/600x600bb.jpg",
       "collection_id": 1204506559,
       "duration": 3344,
       "pub_date": "2026-09-12T01:01:55Z",
@@ -116,7 +116,7 @@
       "feed_url": "https://anchor.fm/s/9085ecc/podcast/rss",
       "audio_url": "https://traffic.megaphone.fm/APO6174050268.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/60/91/b2/6091b27d-27f2-321b-5ed8-06179d15904e/mza_8074225171152751496.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c7/35/e8/c735e839-4a16-6510-b087-68aa0028787b/mza_6118144524725175300.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b6/40/17/b6401734-1cf9-f00d-ef98-813af2dbebe4/mza_11237166512202573842.jpg/600x600bb.jpg",
       "collection_id": 1204506559,
       "duration": 5018,
       "pub_date": "2026-08-18T21:31:13Z",
@@ -503,5 +503,5 @@
       "added_at": "2026-08-07T19:57:47.676600Z"
     }
   ],
-  "revision": "d3ffec9af381119d7691c758ce9bc76392b816b6868ef687b7881212a4a630e0"
+  "revision": "bd1a1585037f44b574869a4e4e35f9bdd6b4f1d9880d5f2129208b5d3cf66bcf"
 }

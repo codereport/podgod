@@ -4,7 +4,7 @@
   "name": "Demis Hassabis",
   "title": "DeepMind CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "episodes": [
     {
       "guid": "03c7c056-ce8e-11f1-9f56-2b710a8985af",
@@ -16,11 +16,27 @@
       "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/03c7c056-ce8e-11f1-9f56-2b710a8985af/image/90ff3b8f4000da553279ace37810930c.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ededf7a4-cdb7-11f1-8fdd-3fa6bf980c48/image/9d8e4fb84aa09c3b4660290dcf1db089.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "duration": 5231,
-      "pub_date": "2026-11-28T21:54:00Z",
+      "pub_date": "2026-11-30T22:24:00Z",
       "episode_url": "",
       "language": "en",
-      "podcastindex_id": 63892595872,
+      "podcastindex_id": 63980520824,
       "added_at": "2026-11-07T14:00:41.116406Z"
+    },
+    {
+      "guid": "3e236a2c-2831-47c5-8f7a-520b9f2ad787",
+      "title": "The Man Who Knew Too Much: Sebastian Mallaby on Demis Hassabis and His Infinity Machine",
+      "podcast_title": "Keen On America",
+      "description": "<p><em>“If anything, we underestimate the importance of AI. We don’t overestimate it.”</em> — Sebastian Mallaby</p><p><strong><br>INTRO<br></strong><br></p><p>Yesterday, in our series with the <a href=\"https://www.ft.com/content/d0b2bf57-56c9-4d49-b721-611fc11df7a4\">shortlisted</a> authors of the FT Business Book of the Year, we <a href=\"https://keenon.substack.com/p/off-the-scales-da5?r=ktr9\">talked</a> about Ozempic, perhaps the most consequential drug of our age. Today, we talk about today’s most consequential technology. No prizes for guessing that one.</p><p><a href=\"https://en.wikipedia.org/wiki/Sebastian_Mallaby\">Sebastian Mallaby</a> won the FT prize in 2016 with <em>The Man Who Knew</em>, his biography of central banker Alan Greenspan. It was Greenspan, Mallaby reminds us, who spent his life studying economic bubbles, yet still couldn’t prevent either the dot-com stock market bubble of the late 1990s or the US housing bubble of the mid-2000s.</p><p>Mallaby’s latest book, <a href=\"https://www.penguin.co.uk/books/461432/the-infinity-machine-by-mallaby-sebastian/9780241703564\"><em>The Infinity Machine</em></a>, is about another all-too-knowing man. Demis Hassabis has been worrying about AI risk since he founded DeepMind in 2010. And yet, as Mallaby puts it, even a Nobel laureate like Hassabis might not be able to avoid the disaster he’s been fretting about. If Hitchcock had made the movie, he might have called it <em>The Man Who Knew Too Much</em>.</p><p>A lot has happened since Mallaby was <a href=\"https://keenon.substack.com/p/the-many-faces-of-ai?r=ktr9\">last on the show</a> in April. Hassabis has stepped down as CEO of Google DeepMind to focus on his AI drug discovery startup Isomorphic Labs. Mallaby, who spent 30 hours with him in a room above a North London pub talking about everything from existential AI risk to Liverpool Football Club, reveals the real story of Hassabis’s DeepMind retreat. According to Mallaby, it’s mostly about his feud with Sergey Brin, who now fancies himself as Google’s AI supremo.</p><p>Nobody has won the prize twice. But, in our age of AI and GLP-1s, stranger things have happened. And tomorrow, more AI. This time with Katrina Manson, author of <em>Project Maven</em>, about the Pentagon’s quest to bring AI to war. A mashup of <em>Dr. Strangelove</em> and <em>The Man Who Knew Too Much</em>.</p><p><strong><br>THE SHORTLIST ON KEEN ON AMERICA<br></strong><br></p><p>•   Friday, November 27: Alex Perry, <em>Blood Will Flow: The Murderous Business of Oil and Gas<br></em><br></p><p>•   Saturday, November 28: Liaquat Ahamed, <em>1873: The Rothschilds, the First Great Depression, and the Making of the Modern World<br></em><br></p><p>•   Sunday, November 29: Aimee Donnellan, <em>Off the Scales: The Inside Story of Ozempic and the Race to Cure Obesity<br></em><br></p><p>•   Monday, November 30: Sebastian Mallaby, <em>The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence<br></em><br></p><p>•   Tuesday, December 1: Katrina Manson, <em>Project Maven: A Marine Colonel, His Team, and the Dawn of AI Warfare<br></em><br></p><p>•   Wednesday, December 2: Carissa Véliz, <em>Prophecy: Prediction, Power, and the Fight for the Future, from Ancient Oracles to AI</em>. The winner is announced in London the same day.</p><p><strong><br>FURTHER READING<br></strong><br></p><p>•   <a href=\"https://www.penguin.co.uk/books/461432/the-infinity-machine-by-mallaby-sebastian/9780241703564\"><em>The Infinity Machine: Demis Hassabis, DeepMind, and the Quest for Superintelligence</em></a> (Penguin, 2026), by Sebastian Mallaby.</p><p>•   <a href=\"https://www.sc.com/en/campaigns/business-book-of-the-year-award/\">FT and Standard Chartered Business Book of the Year</a>. The winner is announced on December 2.</p><p>•   KEEN ON AMERICA episode cited: Sebastian Mallaby on <a href=\"https://keenon.substack.com/p/the-many-faces-of-ai?r=ktr9\"><em>The Infinity Machine</em></a> in April.</p><p><strong><br>ABOUT TH",
+      "feed_url": "https://feeds.transistor.fm/keen-on-america",
+      "audio_url": "https://op3.dev/e/media.transistor.fm/e4c28183/ad7f04ab.mp3",
+      "artwork_url": "https://img.transistorcdn.com/WmqFLZQyFL7mZR3qEsAdGcr_C9rhGFoC9lNGD02nqco/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9kMzhh/Y2Q1ZDY4N2VmYTRl/MzQ0YzQ2OTE4MDVh/YTNlNC5wbmc.jpg",
+      "podcast_artwork_url": "https://img.transistorcdn.com/MP08sJcbr6B0xfmrMSrJXDuJ_C3D6Nh-_6AfqxjpHjY/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83NDM2/MGJjOTYyNjBkYzJi/ZDVhMTUwZDgwMWE3/ZDk3OS5wbmc.jpg",
+      "duration": 2786,
+      "pub_date": "2026-11-30T15:59:55Z",
+      "episode_url": "https://keenon.tv",
+      "language": "en",
+      "podcastindex_id": 63956141581,
+      "added_at": "2026-12-01T14:00:47.925339Z"
     },
     {
       "guid": "8dfeba9c-b767-11f1-8fb9-436ad529e9a8",
@@ -1597,5 +1613,5 @@
       "language": "pt"
     }
   ],
-  "revision": "3263e28422398e20dd0bd28d7029ce989bcbda655bdb320b6e3b276ba147337a"
+  "revision": "aab6274910b5e11e6e5e120402a06f83b55a6844c7ce39eb420465267261e511"
 }

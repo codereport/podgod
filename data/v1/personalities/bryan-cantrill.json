@@ -87,22 +87,6 @@
       "added_at": "2026-12-01T03:02:51.663252Z"
     },
     {
-      "guid": "d2a2e3f8-36a8-4d52-bce0-77e326c5e114",
-      "title": "Working on Wicked Problems",
-      "podcast_title": "Oxide and Friends",
-      "description": "<p>Wicked problems defy simple solutions. Even as we describe the problem, we may be presupposing particular solutions and narrowing scope. Our greatest, most persistent societal problems fit this model. Wicked problems may not be solvable, but progress can be made. Noah Harlan joins us to describe his technical entrepreneurship battling wicked problems.</p><p>In addition to <a href=\"https://bsky.app/profile/bcantrill.bsky.social\">Bryan Cantrill</a> and <a href=\"https://bsky.app/profile/ahl.bsky.social\">Adam Leventhal</a>, our special guest was <a href=\"https://bsky.app/profile/noahharlan.bsky.social\">Noah Harlan</a>.</p><p>Some of the topics we hit on, in the order that we hit them:</p><ul><li><a href=\"https://urbanpolicy.net/wp-content/uploads/2015/06/Rittel-Webber_1973_DilemmasInAGeneralTheoryOfPlanning.pdf\">Rittel and Webber, <em>Dilemmas in a General Theory of Planning</em> (1973)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Cynefin_framework\">Wikipedia: Cynefin framework</a></li><li><a href=\"https://www.hopics.org/\">HOPICS</a></li><li><a href=\"https://www.kiip.co/\">Kiip</a></li><li><a href=\"https://medium.com/kiipco/why-we-started-kiip-88499ede4224\">Noah Harlan: \"Why We Started Kiip\"</a></li><li><a href=\"https://company.findhelp.com/blog/2025/06/03/transforming-cbo-case-management-with-kiip/\">Findhelp: \"Transforming CBO Case Management with Kiip\"</a></li><li><a href=\"https://alleycorp.com/\">AlleyCorp</a></li><li><a href=\"https://findhelp.org/\">findhelp.org</a></li><li><a href=\"https://www.youtube.com/watch?v=QVbAFGakkY4\">MTS: \"AI Doomsday Predictions Lack Real-World Reality\" with Bryan Cantrill</a></li><li><a href=\"https://www.simonandschuster.com/books/Incorruptible/Eric-Ries/9798893311860\">Eric Ries, <em>Incorruptible</em></a></li></ul><p>If we got something wrong or missed something, please file a PR! Our next show will likely be on Monday at 5p Pacific Time on our Discord server; stay tuned to our Mastodon feeds for details, or <a href=\"https://calendar.google.com/calendar/ical/c_318925f4185aa71c4524d0d6127f31058c9e21f29f017d48a0fca6f564969cd0%40group.calendar.google.com/public/basic.ics\">subscribe to this calendar</a>. We'd love to have you join us, as we always love to hear from new speakers!</p>",
-      "feed_url": "https://feeds.transistor.fm/oxide-and-friends",
-      "audio_url": "https://media.transistor.fm/de6986c8/a7db2fe1.mp3",
-      "artwork_url": "https://img.transistorcdn.com/bsjhOasr5spVZrFZLy_mQi011IUF2UQkK2dzb2dRohM/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8xMTFi/YmJiYTU0Y2UyNTU3/N2EwYzNlZWI4YmRk/N2QxNC5wbmc.jpg",
-      "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg",
-      "duration": 5176,
-      "pub_date": "2026-10-16T14:00:00Z",
-      "episode_url": "https://share.transistor.fm/s/de6986c8",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-5250129",
-      "added_at": "2026-12-01T03:23:50.702646Z"
-    },
-    {
       "guid": "b3a3398d-8731-4b2b-a3a1-07d39930517a",
       "title": "SELL EVERYTHING (Including Your Dollars), Tesla Roadster Hype, Valar Atomics VC Feud | Reed Albergotti, Bryan Cantrill, Daniel Kimminau",
       "podcast_title": "TBPN",
@@ -232,22 +216,6 @@
       "language": "en",
       "hosted_podcast_id": "podcastindex-5250129",
       "added_at": "2026-12-01T03:02:51.663252Z"
-    },
-    {
-      "guid": "0a2ef0a1-2792-4353-bb4f-08f65f48be25",
-      "title": "The Past, Present, and Future of Digital Storytelling with Ramy Katrib",
-      "podcast_title": "Oxide and Friends",
-      "description": "<p>Ramy Katrib has been at the forefront of digital storytelling for over 25 years, with his post-production company, DigitalFilm Tree, earning a reputation as one of Hollywood's most technically adventurous post-production houses. He joined Bryan and Adam to explore the past, present, and future of digital storytelling.</p><p>In addition to <a href=\"https://bsky.app/profile/bcantrill.bsky.social\">Bryan Cantrill</a> and <a href=\"https://bsky.app/profile/ahl.bsky.social\">Adam Leventhal</a>, our special guest was Ramy Katrib.</p><p>If we got something wrong or missed something, please file a PR! Our next show will likely be on Monday at 5p Pacific Time on our Discord server; stay tuned to our Mastodon feeds for details, or <a href=\"https://calendar.google.com/calendar/ical/c_318925f4185aa71c4524d0d6127f31058c9e21f29f017d48a0fca6f564969cd0%40group.calendar.google.com/public/basic.ics\">subscribe to this calendar</a>. We'd love to have you join us, as we always love to hear from new speakers!</p><p><br></p>",
-      "feed_url": "https://feeds.transistor.fm/oxide-and-friends",
-      "audio_url": "https://media.transistor.fm/73d466bc/9e154f39.mp3",
-      "artwork_url": "https://img.transistorcdn.com/mTgVvYbSq2t5O1AsT876fNp7ZeteFnxa27RN_Wc5-e8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wYzgw/Y2YxZWQyYTU0Yzk2/YTYyYjAzMzk2Y2I3/M2ViMS5wbmc.jpg",
-      "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg",
-      "duration": 3897,
-      "pub_date": "2026-07-23T13:58:49Z",
-      "episode_url": "https://share.transistor.fm/s/73d466bc",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-5250129",
-      "added_at": "2026-12-01T03:23:50.702646Z"
     },
     {
       "guid": "247596c6-1ea6-4e07-a408-b4b0446cc455",
@@ -491,22 +459,6 @@
       "language": "en",
       "itunes_id": 1000751799450,
       "added_at": "2026-12-01T03:02:51.663252Z"
-    },
-    {
-      "guid": "73b4725e-05fd-42d9-a9b4-50cace0b58be",
-      "title": "Shell Game with Evan Ratliff",
-      "podcast_title": "Oxide and Friends",
-      "description": "<p>Evan Ratliff, journalist and podcaster, joined Bryan and Adam to talk about his extraordinary podcast, Shell Game, in which he started a company staffed exclusively by agentic AI.</p><p>In addition to <a href=\"https://bsky.app/profile/bcantrill.bsky.social\">Bryan Cantrill</a> and <a href=\"https://bsky.app/profile/ahl.bsky.social\">Adam Leventhal</a>, our special guest was <a href=\"https://bsky.app/profile/did:plc:azdxooyhowgbpgtjbfakofzg\">Evan Ratliff</a>.</p><p>Some of the topics we hit on, in the order that we hit them:</p><ul><li><a href=\"https://www.iheart.com/podcast/1119-shell-game-196754557/\">Shell Game</a></li><li><a href=\"https://www.thisamericanlife.org/870/my-other-self/act-one-1\">Evan on This American Life</a></li><li><a href=\"https://www.technologyreview.com/2026/02/06/1132448/moltbook-was-peak-ai-theater/\">MIT Review: Moltbook was peak AI theater</a></li><li><a href=\"https://www.youtube.com/watch?v=-d4NMUnY85c\">\"Vancouver! Vancouver! This is it!\"</a></li><li><a href=\"https://podcasts.apple.com/us/podcast/the-startup-chronicles/id1834043360\">The Startup Chronicles - HurumoAI</a></li><li>PRs needed!</li></ul><p>If we got something wrong or missed something, please file a PR! Our next show will likely be on Monday at 5p Pacific Time on our Discord server; stay tuned to our Mastodon feeds for details, or <a href=\"https://calendar.google.com/calendar/ical/c_318925f4185aa71c4524d0d6127f31058c9e21f29f017d48a0fca6f564969cd0%40group.calendar.google.com/public/basic.ics\">subscribe to this calendar</a>. We'd love to have you join us, as we always love to hear from new speakers!</p>",
-      "feed_url": "https://feeds.transistor.fm/oxide-and-friends",
-      "audio_url": "https://media.transistor.fm/b45ed844/2a897f2c.mp3",
-      "artwork_url": "https://img.transistorcdn.com/nbAO4QhwdHrnA1gv8akqM_f9wC8430bQ_WiI8Tl6W4M/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83NTA2/OTQyMjUyMzc1NmIy/OGFlMmJlN2MyZTNl/YTQxOC5wbmc.jpg",
-      "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg",
-      "duration": 5003,
-      "pub_date": "2026-02-12T15:00:00Z",
-      "episode_url": "https://share.transistor.fm/s/b45ed844",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-5250129",
-      "added_at": "2026-12-01T03:23:50.702646Z"
     },
     {
       "guid": "71f6398f-5fbc-4450-805d-f71c3efd6dca",
@@ -909,22 +861,6 @@
       "added_at": "2026-12-01T03:02:51.663252Z"
     },
     {
-      "guid": "111fd0cb-4f54-4abe-913d-10c677b4e571",
-      "title": "Shootout at the CNCF Corral",
-      "podcast_title": "Oxide and Friends",
-      "description": "<p>Last week the kerfuffle between Synadia and CNCF, tussling over the ownership and futures of NATS, bled into the public. The outcome may cast a long shadow for open source and for the CNCF. Bryan and Adam were joined by Rachel Stephens and Adam Jacob to discuss how we got here and possible outcomes.</p><p>In addition to <a href=\"https://bsky.app/profile/bcantrill.bsky.social\">Bryan Cantrill</a> and <a href=\"https://bsky.app/profile/ahl.bsky.social\">Adam Leventhal</a>, we were joined by <a href=\"https://bsky.app/profile/rstephens.me\">Rachel Stephens</a> <a href=\"https://bsky.app/profile/adamhjk.me\">Adam Jacob</a>, and <a href=\"https://bsky.app/profile/elizas.website\">Eliza Weisman</a>.</p><p>Some of the topics we hit on, in the order that we hit them:</p><ul><li><a href=\"https://www.youtube.com/watch?v=dtzUyqksdDQ\">Goats in sweaters</a></li><li><a href=\"https://bsky.app/profile/bcantrill.bsky.social/post/3lnu45yrbv224\">CNCF Slide: Why You Should Host Your Project at CNCF</a></li><li><a href=\"https://github.com/cncf/foundation/tree/main/documents/nats\">CNCF NATS documents</a></li><li><a href=\"https://github.com/nats-io/nats-server/issues/6832\">NATS GitHub discussion</a><ul><li><a href=\"https://github.com/nats-io/nats-server/issues/6832#issuecomment-2832452286\">The uncashed $10k check</a></li></ul></li><li><a href=\"https://landscape.cncf.io/hhyuj\">CNCF landscape</a></li><li><a href=\"https://www.cncf.io/blog/2025/04/24/protecting-nats-and-the-integrity-of-open-source-cncfs-commitment-to-the-community/\">CNCF blog on NATS / Synadia</a></li><li><a href=\"https://www.synadia.com/blog/synadia-response-to-cncf\">Synadia response to the CNCF</a></li></ul><p><strong>Postscript:</strong></p><p>The CNCF updated its blog with <strong>proof</strong> that the ACH transfer of $10,000 was completed [still very funny! -ahl].</p><p>Derek Collison--as reported by <a href=\"https://www.runtime.news/synadia-backs-down-from-cncf-trademark-dispute/\">Runtime News</a>--has agreed to transfer the NATS trademark to the CNCF \"because we just feel that the damage to the ecosystem and the ugliness is not worth it for anyone.\"</p><p>If we got something wrong or missed something, please file a PR! Our next show will likely be on Monday at 5p Pacific Time on our Discord server; stay tuned to our Mastodon feeds for details, or <a href=\"https://calendar.google.com/calendar/ical/c_318925f4185aa71c4524d0d6127f31058c9e21f29f017d48a0fca6f564969cd0%40group.calendar.google.com/public/basic.ics\">subscribe to this calendar</a>. We'd love to have you join us, as we always love to hear from new speakers!</p><p><br></p>",
-      "feed_url": "https://feeds.transistor.fm/oxide-and-friends",
-      "audio_url": "https://media.transistor.fm/ad15c2a2/6c46339f.mp3",
-      "artwork_url": "https://img.transistorcdn.com/YG0ERfT3DOFpXVHj_aUTWzvCgJW2ECVRdd2GqmWFjcU/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iZDhi/NjI2NDk1YzlmYTY3/MWFkM2JmZWU1NGE4/ZDdhYS5wbmc.jpg",
-      "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg",
-      "duration": 4999,
-      "pub_date": "2025-05-01T14:00:00Z",
-      "episode_url": "https://share.transistor.fm/s/ad15c2a2",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-5250129",
-      "added_at": "2026-12-01T03:23:50.702646Z"
-    },
-    {
       "guid": "972b7206-fdd0-48de-a2a8-969ac3709fd1",
       "title": "Bringing up Cosmo",
       "podcast_title": "Oxide and Friends",
@@ -939,22 +875,6 @@
       "language": "en",
       "hosted_podcast_id": "podcastindex-5250129",
       "added_at": "2026-12-01T03:02:51.663252Z"
-    },
-    {
-      "guid": "1e0b3fbc-66c4-40ec-b1cd-43599da5625c",
-      "title": "Character Limit with Kate Conger and Ryan Mac",
-      "podcast_title": "Oxide and Friends",
-      "description": "<p>Bryan and Adam have been gushing for months over Character Limit, the fantastic book by Kate Conger and Ryan Mac about Elon Musk's haphazard and disastrous takeover of Twitter. They're joined by the authors themselves to discuss the book, Musk, DOGE, and some of the Character Limit unreleased B-sides.</p><p><br>In addition to <a href=\"https://bsky.app/profile/bcantrill.bsky.social\">Bryan Cantrill</a> and <a href=\"https://bsky.app/profile/ahl.bsky.social\">Adam Leventhal</a>, our guests were <a href=\"https://bsky.app/profile/rmac.bsky.social\">Ryan Mac</a> and <a href=\"https://bsky.app/profile/kateconger.com\">Kate Conger</a>.</p><p><br></p><p>If we got something wrong or missed something, please file a PR! Our next show will likely be on Monday at 5p Pacific Time on our Discord server; stay tuned to our Mastodon feeds for details, or <a href=\"https://calendar.google.com/calendar/ical/c_318925f4185aa71c4524d0d6127f31058c9e21f29f017d48a0fca6f564969cd0%40group.calendar.google.com/public/basic.ics\">subscribe to this calendar</a>. We'd love to have you join us, as we always love to hear from new speakers!</p>",
-      "feed_url": "https://feeds.transistor.fm/oxide-and-friends",
-      "audio_url": "https://media.transistor.fm/f6d5681a/103648b8.mp3",
-      "artwork_url": "https://img.transistorcdn.com/POCwOFcYN7hcUac9iaE-NkUuO34oKI6f2FW0JuCAyco/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83NTIy/ZWZkMGI5ZGE1ZTMz/NmMwYjU1OTE3YzQ0/NDJiOC5wbmc.jpg",
-      "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg",
-      "duration": 5229,
-      "pub_date": "2025-04-17T14:00:00Z",
-      "episode_url": "https://share.transistor.fm/s/f6d5681a",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-5250129",
-      "added_at": "2026-12-01T03:23:50.702646Z"
     },
     {
       "guid": "edcc4676-31fa-473e-9c1d-59f8e2300464",
@@ -1003,22 +923,6 @@
       "language": "en",
       "hosted_podcast_id": "podcastindex-5250129",
       "added_at": "2026-12-01T03:02:51.663252Z"
-    },
-    {
-      "guid": "711d1490-b766-4840-b753-671aa21dad58",
-      "title": "A Happy Day For Rust",
-      "podcast_title": "Oxide and Friends",
-      "description": "<p>Recently, a change to a utility in the Rust toolchain changed behavior in a way that impacted users. Rather than being a story of frustration and aspersions, it was a story of a community working... and working well together! Bryan and Adam were joined by Dirkjan Ochtman (of the rustup team) and Steve Klabnik to discuss.</p><p>In addition to <a href=\"https://bsky.app/profile/bcantrill.bsky.social\">Bryan Cantrill</a> and <a href=\"https://bsky.app/profile/ahl.bsky.social\">Adam Leventhal</a>, we were joined by special guest, <a href=\"https://bsky.app/profile/did:plc:htsnmeozwqcgo3ar7z65azjr\">Dirkjan Ochtman</a>, and treasured colleague, <a href=\"https://bsky.app/profile/steveklabnik.com\">Steve Klabnik</a>.</p><p>Some of the topics we hit on, in the order that we hit them:</p><ul><li>Steve: <a href=\"https://steveklabnik.com/writing/a-happy-day-for-rust/\">A Happy Day For Rust</a></li><li>PRs needed!</li></ul><p>If we got something wrong or missed something, please file a PR! Our next show will likely be on Monday at 5p Pacific Time on our Discord server; stay tuned to our Mastodon feeds for details, or <a href=\"https://calendar.google.com/calendar/ical/c_318925f4185aa71c4524d0d6127f31058c9e21f29f017d48a0fca6f564969cd0%40group.calendar.google.com/public/basic.ics\">subscribe to this calendar</a>. We'd love to have you join us, as we always love to hear from new speakers!</p>",
-      "feed_url": "https://feeds.transistor.fm/oxide-and-friends",
-      "audio_url": "https://media.transistor.fm/a0ad89f2/461bd7a7.mp3",
-      "artwork_url": "https://img.transistorcdn.com/D-bTrarKJp5AARDT6qn1Osj35v_FcEjFpPJgoDJHcGc/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS85ZGE5/MmM0ZGVhMTA5M2Y3/MWI5MzE5ZThkYWYy/YjkxZS5wbmc.jpg",
-      "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg",
-      "duration": 4821,
-      "pub_date": "2025-03-15T14:00:52Z",
-      "episode_url": "https://share.transistor.fm/s/a0ad89f2",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-5250129",
-      "added_at": "2026-12-01T03:23:50.702646Z"
     },
     {
       "guid": "e8315b7b-c091-4701-ae03-6d91c815e209",
@@ -1211,22 +1115,6 @@
       "language": "en",
       "hosted_podcast_id": "podcastindex-5250129",
       "added_at": "2026-12-01T03:02:51.663252Z"
-    },
-    {
-      "guid": "ebe9c82d-4f11-4cfa-b058-e46887eb8d9d",
-      "title": "Intel after Gelsinger",
-      "podcast_title": "Oxide and Friends",
-      "description": "<p>Holy Sh**! Pat Gelsinger announced his \"retirement\" leaving a rudderless Intel without a captain. How did Intel get here? Some of the cultural problems may be deep in the DNA. Bryan and Adam have some ideas for what happens next, and who might be the next CEO.</p><p>In addition to <a href=\"https://mastodon.social/@bcantrill\">Bryan Cantrill</a> and <a href=\"https://mastodon.social/@ahl\">Adam Leventhal</a>, speakers included <a href=\"https://hachyderm.io/@iangrunert\">Ian Grunert</a>.</p><p>Some of the topics we hit on, in the order that we hit them:</p><ul><li><a href=\"https://www.intel.com/content/www/us/en/newsroom/news/intel-ceo-news-dec-2024.html\">Intel announces the retirement of Pat Gelsinger</a></li><li><a href=\"https://www.youtube.com/watch?v=RWHocP0AzMc\">Andy Jassy/Pat Gelsinger re:Invent 2018 premises/premise supercut</a></li><li><a href=\"https://www.acquired.fm/episodes/adapting-episode-3-intel\">Acquired: Adapting Episode 3: Intel</a></li><li><a href=\"https://www.youtube.com/watch?v=JTKkY2kZuEw\">CHM: Pat Gelsinger Oral History</a></li><li><a href=\"https://library.fangraphs.com/misc/war/\">Wins Above Replacement (WAR)</a></li><li><a href=\"https://www.amazon.com/Only-Paranoid-Survive-Exploit-Challenge/dp/0385483821\">Only the Paranoid Survive by Andy Grove</a></li><li><a href=\"https://en.wikipedia.org/wiki/Larrabee_(microarchitecture)\">Larrabee</a></li><li><a href=\"https://en.wikipedia.org/wiki/Cannon_Lake_(microprocessor)\">Cannon Lake</a></li><li><a href=\"https://share.transistor.fm/s/f2c3465b\">OxF: RIP Optane</a></li><li><a href=\"https://www.businesswire.com/news/home/20241014894143/en/Xsight-Labs-Announces-X2-Programmable-SDN-Ethernet-Switches-for-Hyperscale-and-Edge-Data-Centers-Optimized-for-the-AI-Factory-Era\">Xsight's X2</a></li><li><a href=\"https://en.wikipedia.org/wiki/Nervana_Systems\">Nervana</a></li><li><a href=\"https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi-overview.html\">Intel Gaudi</a></li><li><a href=\"https://en.wikichip.org/wiki/intel/microarchitectures/spring_hill\">Spring Hill</a></li><li><a href=\"https://open.spotify.com/episode/5ctkLhOFff6G8qZ0FNb9VF\">Invest Like the Best: Redefining Semi-conductor Progress</a></li></ul><p>If we got something wrong or missed something, please file a PR! Our next show will likely be on Monday at 5p Pacific Time on our Discord server; stay tuned to our Mastodon feeds for details, or <a href=\"https://calendar.google.com/calendar/ical/c_318925f4185aa71c4524d0d6127f31058c9e21f29f017d48a0fca6f564969cd0%40group.calendar.google.com/public/basic.ics\">subscribe to this calendar</a>. We'd love to have you join us, as we always love to hear from new speakers!</p>",
-      "feed_url": "https://feeds.transistor.fm/oxide-and-friends",
-      "audio_url": "https://media.transistor.fm/a686cfe0/53fff67f.mp3",
-      "artwork_url": "https://img.transistorcdn.com/EbhUnDe8Y-rTSBVABvO1ToT7MvvzYYGpELRhIoYiL3c/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iOGZh/M2IxM2M2NmM0Y2U2/ZjUzMjc0ZDhlZWU4/NmQzNC5wbmc.jpg",
-      "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg",
-      "duration": 6643,
-      "pub_date": "2024-12-05T15:00:00Z",
-      "episode_url": "https://share.transistor.fm/s/a686cfe0",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-5250129",
-      "added_at": "2026-12-01T03:23:50.702646Z"
     }
   ],
   "hosted_podcasts": [
@@ -1235,5 +1123,5 @@
       "title": "Oxide and Friends"
     }
   ],
-  "revision": "e9a65fcff3b02e29414a72391100aa0a14f0b234ac48f56f37aa054daa89e48a"
+  "revision": "67896c940bedfb7cc7189207ccd7923df4ad4fc623f586aac3821c0fab4ab7e1"
 }

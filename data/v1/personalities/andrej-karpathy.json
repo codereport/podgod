@@ -4,8 +4,24 @@
   "name": "Andrej Karpathy",
   "title": "AI researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "episodes": [
+    {
+      "guid": "07def732-cc4e-11f1-9489-735b938fd15c",
+      "title": "Building makemore Part 2: MLP",
+      "podcast_title": "Andrej Karpathy",
+      "description": null,
+      "feed_url": "https://feeds.megaphone.fm/andrej-karpathy",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN1875375747.mp3",
+      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/07def732-cc4e-11f1-9489-735b938fd15c/image/5275dae718817430354c858a83cc886c.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "duration": 5004,
+      "pub_date": "2026-11-30T21:00:00Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 63800430300,
+      "added_at": "2026-12-01T14:00:47.925339Z"
+    },
     {
       "guid": "5d341524-a498-11f1-8c46-e744a5422d49",
       "title": "The REAL Reason Andrej Karpathy Joined Anthropic",
@@ -981,5 +997,5 @@
       "language": "zh"
     }
   ],
-  "revision": "d2d4b2787a65b6665e49f4e276439bf399383c01aa81317dd7b492a1532e0100"
+  "revision": "34a80152b8075310c598ab18001a7d29ea4dd3feafa09fb1935b501d044350cc"
 }
