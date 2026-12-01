@@ -359,6 +359,17 @@
       "handle_entity_id": null
     },
     {
+      "id": "noam-shazeer",
+      "name": "Noam Shazeer",
+      "aliases": [],
+      "title": "Artificial intelligence researcher",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/noam-shazeer.png?v=4c337aa8",
+      "feed_url": "https://podgod.ca/data/v1/personalities/noam-shazeer.json",
+      "episode_count": 51,
+      "revision": "5a8a49c685f5d9e2db48d85c9995f7dc8a148172910297bf9fccea7c8492287a",
+      "handle_entity_id": null
+    },
+    {
       "id": "palmer-luckey",
       "name": "Palmer Luckey",
       "aliases": [
