@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T01:46:01.347Z",
+  "updatedAt": "2026-12-01T01:49:30.902Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -649,6 +649,32 @@
           "pub_date": "2026-09-24T22:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cb/1b/55/cb1b55bc-52ac-b336-bf56-2614e1b77698/mza_15275800531392240202.jpg/600x600bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "noam-shazeer",
+      "name": "Noam Shazeer",
+      "title": "Artificial intelligence researcher",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/noam-shazeer.png?v=4c337aa8",
+      "episodes": [
+        {
+          "title": "Gemini co-leads on project origins and what's next",
+          "podcast_title": "Google AI: Release Notes",
+          "episode_url": "https://google-ai-release-notes.podigee.io/29-gemini-co-leads-on-project-origins-and-what-s-next",
+          "audio_url": "https://audio.podigee-cdn.net/2562029-m-78c9f0289a4e02cfcd442f83995d4497.mp3?source=feed",
+          "pub_date": "2026-06-22T16:42:51Z",
+          "language": "en",
+          "podcast_artwork_url": "https://images.podigee-cdn.net/0x,slNYWMYY9-rHxOd0he6BPiOdNONPWKaB0tlUiU9aJ_bg=/https://main.podigee-cdn.net/uploads/u91026/e09acd7e-b88b-405c-ba99-7b63f08d7403.jpg"
+        },
+        {
+          "title": "Ep 58: Google Researchers Noam Shazeer and Jack Rae on Scaling Test-time Compute, Reactions to Ilya & AGI",
+          "podcast_title": "Unsupervised Learning with Jacob Effron",
+          "episode_url": "https://unsupervised-learning.simplecast.com/episodes/ep-58-google-researchers-noam-shazeer-and-jack-rae-on-scaling-test-time-compute-reactions-to-ilya-agi-xxqHoqkX",
+          "audio_url": "https://cdn.simplecast.com/audio/2c08ad29-5b79-42c0-a40a-6c1af4327f2f/episodes/44b59c5c-fcc0-4bc0-b768-12b258d29e79/audio/d91cc671-8f8c-46d6-9eda-a6f915ad729b/default_tc.mp3?aid=rss_feed&feed=dOSE_bdP",
+          "pub_date": "2025-03-17T15:25:21Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/ff0dbf2f-5711-4964-9172-807c39ca4824/95db0590-1cde-42cc-9025-33a9f27442dc/3000x3000/cropped_1790001693024.jpg?aid=rss_feed"
         }
       ]
     },
