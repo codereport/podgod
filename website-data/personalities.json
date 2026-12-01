@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:14:27.419Z",
+  "updatedAt": "2026-12-01T13:17:48.225Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -805,6 +805,32 @@
           "pub_date": "2025-12-05T13:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ff/20/90/ff20903c-a341-8111-6ee9-e75793f10ebe/mza_9720895112286812421.jpg/600x600bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "title": "Software engineer and data journalist",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
+      "episodes": [
+        {
+          "title": "2026 in LLMs (So Far) - Simon Willison",
+          "podcast_title": "Coffee with Developers",
+          "episode_url": "",
+          "audio_url": "https://www.buzzsprout.com/1863461/episodes/20200637-2026-in-llms-so-far-simon-willison.mp3",
+          "pub_date": "2026-11-30T14:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://storage.buzzsprout.com/km6q4y7f4ommt8195jn70g9964i6?.jpg"
+        },
+        {
+          "title": "Coding is solved—now what do we do? | Simon Willison",
+          "podcast_title": "Lenny's Podcast: Product | Career | Growth",
+          "episode_url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "audio_url": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/225548309/dc87929fba18aa633872ebd6fd0aa58a.mp3",
+          "pub_date": "2026-11-29T13:31:32Z",
+          "language": "en",
+          "podcast_artwork_url": "https://substackcdn.com/feed/podcast/10845/6f98962f26f1b886bac3a845bb7ee00b.jpg"
         }
       ]
     },
