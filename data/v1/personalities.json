@@ -2,6 +2,7 @@
   "version": 1,
   "updatedAt": "2026-12-01",
   "languages": [
+    "ca",
     "cs",
     "da",
     "de",
@@ -468,6 +469,17 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/steve-yegge.json",
       "episode_count": 43,
       "revision": "80806254a3b9c7837969406dd7b45393fdb22cccdd7981aec14ae76c5aa4ed56",
+      "handle_entity_id": null
+    },
+    {
+      "id": "sundar-pichai",
+      "name": "Sundar Pichai",
+      "aliases": [],
+      "title": "Google and Alphabet CEO",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
+      "feed_url": "https://podgod.ca/data/v1/personalities/sundar-pichai.json",
+      "episode_count": 44,
+      "revision": "338c329baa67dee5ba3bc7843b0659f222346159fc094848abae32f3844c63a9",
       "handle_entity_id": null
     },
     {
