@@ -83,6 +83,23 @@
       "handle_entity_id": null
     },
     {
+      "id": "bryan-cantrill",
+      "name": "Bryan Cantrill",
+      "aliases": [],
+      "title": "Oxide CTO and software engineer",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/bryan-cantrill.png?v=a8355a27",
+      "feed_url": "https://podgod.ca/data/v1/personalities/bryan-cantrill.json",
+      "episode_count": 76,
+      "revision": "e9a65fcff3b02e29414a72391100aa0a14f0b234ac48f56f37aa054daa89e48a",
+      "handle_entity_id": null,
+      "hosted_podcasts": [
+        {
+          "id": "podcastindex-5250129",
+          "title": "Oxide and Friends"
+        }
+      ]
+    },
+    {
       "id": "cole-hocker",
       "name": "Cole Hocker",
       "aliases": [
