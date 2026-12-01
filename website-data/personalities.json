@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:17:48.225Z",
+  "updatedAt": "2026-12-01T14:14:10.379Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -221,7 +221,7 @@
           "podcast_title": "The Royal Society: Questions That Shape Our Future",
           "episode_url": "",
           "audio_url": "https://traffic.megaphone.fm/VG1853474890.mp3",
-          "pub_date": "2026-11-28T21:54:00Z",
+          "pub_date": "2026-11-30T22:24:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ededf7a4-cdb7-11f1-8fdd-3fa6bf980c48/image/9d8e4fb84aa09c3b4660290dcf1db089.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         },
@@ -269,20 +269,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
       "episodes": [
         {
+          "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
+          "podcast_title": "The Ezra Klein Show",
+          "episode_url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/12dc2262-a68d-4f82-a0bd-9c9a8da1db9f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=12dc2262-a68d-4f82-a0bd-9c9a8da1db9f&feed=82FI35Px",
+          "pub_date": "2026-12-01T10:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+        },
+        {
           "title": "The ‘Everywhere, All at Once’ Cybersecurity Crisis",
           "podcast_title": "The Ezra Klein Show",
           "episode_url": "https://www.nytimes.com/2026/11/24/opinion/ezra-klein-podcast-nicole-perlroth.html",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/eac3bd0c-a507-497b-b76a-66b39eb39e43/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=eac3bd0c-a507-497b-b76a-66b39eb39e43&feed=82FI35Px",
           "pub_date": "2026-11-24T10:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-        },
-        {
-          "title": "The Democrats’ Plan for Investigating Trump",
-          "podcast_title": "The Ezra Klein Show",
-          "episode_url": "https://www.nytimes.com/2026/11/20/opinion/ezra-klein-podcast-robert-garcia.html",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/556bc9c6-8fc0-4eb1-9861-0ed5ae969c64/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=556bc9c6-8fc0-4eb1-9861-0ed5ae969c64&feed=82FI35Px",
-          "pub_date": "2026-11-20T10:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
         }
@@ -295,6 +295,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/fei-fei-li.png?v=cff843d0",
       "episodes": [
         {
+          "title": "Fei-Fei Li Taught AI to See. Now She Wants It to Understand the World",
+          "podcast_title": "The Builders",
+          "episode_url": "https://podcasts.apple.com/us/podcast/fei-fei-li-taught-ai-to-see-now-she-wants-it-to-understand/id6820674378?i=1000805011504&uo=4",
+          "audio_url": "https://tracking.swap.fm/track/DfXIxNL4FlhsFXtrke08/podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8adeeef5-b6c0-4cfa-b6cc-b4c0011490b1/68d34f4e-7c2b-46d7-972d-b506013672d6/audio.mp3?utm_source=Podcast&in_playlist=51d9281c-e886-4139-b940-b4c0011494bc",
+          "pub_date": "2026-12-01T08:01:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1a/2e/de/1a2ede66-1775-0875-c938-7f77c0e2ea85/mza_10281795707287482764.jpg/600x600bb.jpg"
+        },
+        {
           "title": "AI Pioneer Fei-Fei Li Talks AI Safety, Competition with China",
           "podcast_title": "Bloomberg Talks",
           "episode_url": "https://podcasts.apple.com/us/podcast/ai-pioneer-fei-fei-li-talks-ai-safety-competition-with-china/id1690236827?i=1000791143508&uo=4",
@@ -302,15 +311,6 @@
           "pub_date": "2026-09-22T16:57:47Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/94/7f/57/947f5710-6890-2c0e-4555-ab63509d6176/mza_3438809990974300563.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Fei Fei Li: The Race to Build World Models For AI",
-          "podcast_title": "The a16z Show",
-          "episode_url": "https://podcasts.apple.com/us/podcast/fei-fei-li-the-race-to-build-world-models-for-ai/id842818711?i=1000787830626&uo=4",
-          "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7a8beefc-2d73-42f7-8b7a-d2f15ad0358d/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7a8beefc-2d73-42f7-8b7a-d2f15ad0358d&feed=JGE3yC0V",
-          "pub_date": "2026-09-04T10:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3e/04/91/3e049169-5b95-784c-2197-01cfff9f41eb/mza_10026788811025472218.jpg/600x600bb.jpg"
         }
       ]
     },
