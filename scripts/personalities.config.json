@@ -538,6 +538,25 @@
       "wikimedia": "Sean Parent"
     },
     {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "aliases": [],
+      "title": "Software engineer and data journalist",
+      "queries": [
+        "Simon Willison"
+      ],
+      "review_pending": true,
+      "potentially_common_name": true,
+      "required_context_keywords": [
+        "software",
+        "django",
+        "programmer",
+        "lanryd",
+        "ai",
+        "llm"
+      ]
+    },
+    {
       "id": "stavros-halkias",
       "name": "Stavros Halkias",
       "nickname": "Stavvy",
