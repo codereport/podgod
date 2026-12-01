@@ -571,6 +571,16 @@
       ]
     },
     {
+      "id": "sundar-pichai",
+      "name": "Sundar Pichai",
+      "aliases": [],
+      "title": "Google and Alphabet CEO",
+      "queries": [
+        "Sundar Pichai"
+      ],
+      "review_pending": true
+    },
+    {
       "id": "ta-nehisi-coates",
       "name": "Ta-Nehisi Coates",
       "aliases": [],
