@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T12:37:02.059Z",
+  "updatedAt": "2026-12-02T14:11:55.058Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -61,20 +61,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
       "episodes": [
         {
+          "title": "Ode to a scrapyard fire in the Limerick smog",
+          "podcast_title": "The Blindboy Podcast",
+          "episode_url": "https://www.spreaker.com/episode/ode-to-a-scrapyard-fire-in-the-limerick-smog--76752574",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76752574/media.mp3",
+          "pub_date": "2026-12-02T03:54:14Z",
+          "language": "en",
+          "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
+        },
+        {
           "title": "Grand Theft Auto and The Millenial Condition",
           "podcast_title": "The Blindboy Podcast",
           "episode_url": "https://www.spreaker.com/episode/grand-theft-auto-and-the-millenial-condition--76575840",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76575840/media.mp3",
           "pub_date": "2026-11-25T02:18:59Z",
-          "language": "en",
-          "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
-        },
-        {
-          "title": "Convicted Criminal Russell Brand and 2nd Century Christian Demonology",
-          "podcast_title": "The Blindboy Podcast",
-          "episode_url": "https://www.spreaker.com/episode/convicted-criminal-russell-brand-and-2nd-century-christian-demonology--76433579",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76433579/media.mp3",
-          "pub_date": "2026-11-18T01:53:00Z",
           "language": "en",
           "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
         }
@@ -165,6 +165,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/courtney-dauwalter.png?v=63b0eb12",
       "episodes": [
         {
+          "title": "Courtney Dauwalter and Chasing (Road) Standards",
+          "podcast_title": "Nobody Asked Us with Des & Kara",
+          "episode_url": "https://podcasts.apple.com/us/podcast/courtney-dauwalter-and-chasing-road-standards/id1664629953?i=1000805234537&uo=4",
+          "audio_url": "https://pscrb.fm/rss/p/traffic.libsyn.com/secure/59182682-80e0-43c9-81e0-0c35400a0254/Season_4_Episode_52_-_Audio.mp3?dest-id=3833748",
+          "pub_date": "2026-12-02T10:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b4/30/47/b43047d6-209a-cc41-a26f-9c56b25f1a2d/mza_9575668665558218070.png/600x600bb.jpg"
+        },
+        {
           "title": "Episode 716: Courtney Dauwalter: Chasing an Olympic Trials Qualifier at CIM",
           "podcast_title": "I'll Have Another with Lindsey Hein Podcast",
           "episode_url": "https://podcasts.apple.com/us/podcast/episode-716-courtney-dauwalter-chasing-an-olympic/id1100818156?i=1000804322707&uo=4",
@@ -172,15 +181,6 @@
           "pub_date": "2026-11-27T06:00:33Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/96/45/e0/9645e064-6ec6-95a8-3915-21dfbf86fdb3/mza_18038618384599169663.png/600x600bb.jpg"
-        },
-        {
-          "title": "#163 | Courtney Dauwalter | The Power of Belief, Finding Your Limits & More Pain Cave",
-          "podcast_title": "Choose Strong",
-          "episode_url": "https://podcasts.apple.com/us/podcast/163-courtney-dauwalter-the-power-of-belief-finding/id1591743310?i=1000803280963&uo=4",
-          "audio_url": "https://anchor.fm/s/674e5298/podcast/play/129842348/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F437269881-44100-2-e0fc361e0a3108.mp3",
-          "pub_date": "2026-11-21T11:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/41/27/35/412735c8-3358-9165-c4a9-63d303daacca/mza_7002650638943562710.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -217,6 +217,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
       "episodes": [
         {
+          "title": "Demis Hassabis On AGI, Advice For Indian Engineers, AI In Gaming and More",
+          "podcast_title": "Varun Mayya",
+          "episode_url": "",
+          "audio_url": "https://traffic.megaphone.fm/VG5277856527.mp3",
+          "pub_date": "2026-12-01T14:42:34Z",
+          "language": "en",
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/4c49a708-b6f7-11f1-ac36-7fc143fd6674/image/3d111637683f8ad4027561a4ec492412.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        },
+        {
           "title": "AI and science with Demis Hassabis | The Royal Society x Nobel Prize",
           "podcast_title": "The Royal Society: Questions That Shape Our Future",
           "episode_url": "",
@@ -224,15 +233,6 @@
           "pub_date": "2026-11-30T22:24:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ededf7a4-cdb7-11f1-8fdd-3fa6bf980c48/image/9d8e4fb84aa09c3b4660290dcf1db089.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-        },
-        {
-          "title": "Demis Hassabis On AGI, Advice For Indian Engineers, AI In Gaming and More",
-          "podcast_title": "Varun Mayya",
-          "episode_url": "",
-          "audio_url": "https://traffic.megaphone.fm/VG5277856527.mp3",
-          "pub_date": "2026-11-23T02:04:08Z",
-          "language": "en",
-          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/4c49a708-b6f7-11f1-ac36-7fc143fd6674/image/3d111637683f8ad4027561a4ec492412.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
       ]
     },
@@ -399,6 +399,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "episodes": [
         {
+          "title": "Hasan Piker",
+          "podcast_title": "One More Question with Zach Baron | GQ",
+          "episode_url": "https://podcasts.apple.com/us/podcast/hasan-piker/id6805539515?i=1000805063610&uo=4",
+          "audio_url": "https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/uJwtcKQUPuqBQPfusm59/traffic.megaphone.fm/CNE3144780149.mp3",
+          "pub_date": "2026-12-01T14:01:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0c/74/99/0c74992b-a4fc-e27a-1d8f-f9366404d5a0/mza_8709927726286773682.jpg/600x600bb.jpg"
+        },
+        {
           "title": "The Streamer Awards Are Rigged! | Fear&",
           "podcast_title": "Fear&",
           "episode_url": null,
@@ -406,15 +415,6 @@
           "pub_date": "2026-11-16T16:58:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/30ed2f4e-54dd-11ef-ba13-9fdd3ef43b1c/image/58ee851ae035103237cd3bb54b2e9464.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-        },
-        {
-          "title": "Hasan Piker Has Joined the Party",
-          "podcast_title": "The Ezra Klein Show",
-          "episode_url": "https://www.nytimes.com/2026/11/13/opinion/ezra-klein-podcast-hasan-piker.html",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/063cfbaa-9228-4fb5-a876-6dac25e308bc/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=063cfbaa-9228-4fb5-a876-6dac25e308bc&feed=82FI35Px",
-          "pub_date": "2026-11-13T10:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
         }
       ]
     },
@@ -633,6 +633,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "episodes": [
         {
+          "title": "Lisa Su Address to MIT Class of 2026",
+          "podcast_title": "Billionaire Talks",
+          "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000804682164&uo=4",
+          "audio_url": "https://traffic.megaphone.fm/PODAGEN1346448951.mp3",
+          "pub_date": "2026-12-01T14:19:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/45/4f/3a/454f3a36-2650-4940-76f8-6d6da1d66887/mza_15186216190381520201.jpg/600x600bb.jpg"
+        },
+        {
           "title": "How AMD's Lisa Su Views the Future of AI",
           "podcast_title": "Harvard Business Review",
           "episode_url": "https://podcasts.apple.com/us/podcast/how-amds-lisa-su-views-the-future-of-ai/id1886705492?i=1000756327576&uo=4",
@@ -640,15 +649,6 @@
           "pub_date": "2026-11-05T20:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/a1/c3/8ca1c339-1e99-5aa5-089a-9b1a512c3083/mza_1808301085359790020.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Lisa Su: The Personal Mission Driving the Next Era of AI",
-          "podcast_title": "A Bit Personal with Jodi Shelton",
-          "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-the-personal-mission-driving-the-next-era-of-ai/id6817404831?i=1000793164676&uo=4",
-          "audio_url": "https://api.substack.com/feed/podcast/218860179/d019824dd277abf09acf57d77845c2b1.mp3",
-          "pub_date": "2026-10-05T01:29:25Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/44/cf/09/44cf09ea-d09e-58cb-aafc-5bd7ff4ddde5/mza_10213781730174889165.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -914,7 +914,7 @@
           "podcast_title": "New York Times Events: Conversations Shaping Markets",
           "episode_url": "",
           "audio_url": "https://traffic.megaphone.fm/VG5660013751.mp3",
-          "pub_date": "2026-11-27T20:00:00Z",
+          "pub_date": "2026-12-01T18:08:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/1e8aee6c-e447-11f1-a785-7fa01e9639f0/image/55e44e9ed8252f47b9250da7ecdc9eb4.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         },
