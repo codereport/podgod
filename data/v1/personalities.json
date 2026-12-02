@@ -504,6 +504,23 @@
       "episode_count": 20,
       "revision": "3fe14f36e5e50ab20ee6953c987a82cfcbcdf213d77efce0787994d2a2d3f3d5",
       "handle_entity_id": null
+    },
+    {
+      "id": "yann-lecun",
+      "name": "Yann LeCun",
+      "aliases": [],
+      "title": "Executive Chairman of AMI Labs",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
+      "feed_url": "https://podgod.ca/data/v1/personalities/yann-lecun.json",
+      "episode_count": 67,
+      "revision": "ec708c347f037f0776d9b121a25f2221d088358dc45fd657cf91160763e03f53",
+      "handle_entity_id": null,
+      "hosted_podcasts": [
+        {
+          "id": "podcastindex-2654827",
+          "title": "Informatique et sciences numériques (2015-2016) - Yann LeCun"
+        }
+      ]
     }
   ]
 }
