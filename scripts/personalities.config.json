@@ -530,7 +530,6 @@
       "queries": [
         "Rob Pike"
       ],
-      "review_pending": true,
       "potentially_common_name": true,
       "required_context_keywords": [
         "go",

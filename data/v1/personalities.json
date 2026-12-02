@@ -429,6 +429,17 @@
       "handle_entity_id": null
     },
     {
+      "id": "rob-pike",
+      "name": "Rob Pike",
+      "aliases": [],
+      "title": "Co-creator of Go and UTF-8",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/rob-pike.png?v=467c8244",
+      "feed_url": "https://podgod.ca/data/v1/personalities/rob-pike.json",
+      "episode_count": 6,
+      "revision": "5c72630da821e52d5e02b39dd9e2be98a7d6a61f161e931a78181a961f53b7b9",
+      "handle_entity_id": null
+    },
+    {
       "id": "sean-parent",
       "name": "Sean Parent",
       "aliases": [
