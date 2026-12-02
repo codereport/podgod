@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T03:31:04.280Z",
+  "updatedAt": "2026-12-02T03:52:55.517Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -779,6 +779,23 @@
           "pub_date": "2026-09-25T15:06:41Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ec/69/cd/ec69cd14-5e5d-d17d-cce7-021d40cd0f3d/mza_18436016168235021875.jpg/600x600bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "rob-pike",
+      "name": "Rob Pike",
+      "title": "Co-creator of Go and UTF-8",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/rob-pike.png?v=467c8244",
+      "episodes": [
+        {
+          "title": "Rob Pike - Array Languages are Important",
+          "podcast_title": "ArrayCast",
+          "episode_url": "https://podcasts.apple.com/us/podcast/rob-pike-array-languages-are-important/id1568833451?i=1000624950441&uo=4",
+          "audio_url": "https://www.buzzsprout.com/2592851/episodes/18617067-rob-pike-array-languages-are-important.mp3",
+          "pub_date": "2023-08-19T05:02:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/43/10/1f/43101ff8-c74b-6e36-053d-99d2e58c2777/mza_6719572136038058397.jpg/600x600bb.jpg"
         }
       ]
     },
