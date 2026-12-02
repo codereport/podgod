@@ -605,6 +605,26 @@
       "queries": [
         "Ta-Nehisi Coates"
       ]
+    },
+    {
+      "id": "yann-lecun",
+      "name": "Yann LeCun",
+      "aliases": [],
+      "title": "Executive Chairman of AMI Labs",
+      "queries": [
+        "Yann LeCun"
+      ],
+      "review_pending": true,
+      "hosted_podcasts": [
+        {
+          "id": "podcastindex-2654827",
+          "title": "Informatique et sciences numériques (2015-2016) - Yann LeCun",
+          "feed_urls": [
+            "https://podcast.college-de-france.fr/xml2/cdf11-106.xml"
+          ],
+          "artwork_url": "https://podcast.college-de-france.fr/images/ylecun.jpg"
+        }
+      ]
     }
   ]
 }
