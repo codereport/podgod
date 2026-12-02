@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T01:26:28.708Z",
+  "updatedAt": "2026-12-02T03:25:58.406Z",
   "personalities": [
     {
       "id": "andrej-karpathy",
@@ -935,6 +935,32 @@
           "pub_date": "2026-10-15T09:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/18/be/44/18be4413-91cf-1724-5333-bc7a72b61d3b/mza_12049339815466254161.jpeg/600x600bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "yann-lecun",
+      "name": "Yann LeCun",
+      "title": "Executive Chairman of AMI Labs",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
+      "episodes": [
+        {
+          "title": "Masterclass Edition: Yann LeCun on AMI Labs and the Path Beyond LLMs",
+          "podcast_title": "Radical Talks",
+          "episode_url": "https://podcasts.apple.com/us/podcast/masterclass-edition-yann-lecun-on-ami-labs-and-the/id1524902736?i=1000802977785&uo=4",
+          "audio_url": "https://anchor.fm/s/2be67168/podcast/play/129763152/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F437160943-44100-2-c251a7eacc33c.mp3",
+          "pub_date": "2026-11-19T17:54:21Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/02/17/ce/0217ce88-7d11-0315-dd9d-d7f2a72b8837/mza_11612602393793868104.jpg/600x600bb.jpg"
+        },
+        {
+          "title": "Today's AI Is Too Dumb to Be Dangerous (with Yann LeCun and Dawn Nakagawa)",
+          "podcast_title": "Futurology",
+          "episode_url": "",
+          "audio_url": "https://traffic.megaphone.fm/BERGI3476559588.mp3",
+          "pub_date": "2026-11-17T14:44:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f028d11e-4b00-11f0-8972-579bb48ecbec/image/f0312a183475f4228d11490d5b4bbaf5.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
       ]
     }
