@@ -4,8 +4,24 @@
   "name": "Blindboy (David Chambers)",
   "title": "Satirist and musician",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "episodes": [
+    {
+      "guid": "6b0f9666fae4fdba03a0f845",
+      "title": "Ode to a scrapyard fire in the Limerick smog",
+      "podcast_title": "The Blindboy Podcast",
+      "description": "Ode to a scrapyard fire in the Limerick smog.<br /><br />Become a supporter of this podcast: <a href=\"https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support?utm_source=rss&utm_medium=rss&utm_campaign=rss\">https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support</a>.",
+      "feed_url": "https://www.spreaker.com/show/6887034/episodes/feed",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76752574/media.mp3",
+      "artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6e846e2eaab3a20e3023a5e5bcf0f1ed.jpg",
+      "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg",
+      "duration": 3906,
+      "pub_date": "2026-12-02T03:54:14Z",
+      "episode_url": "https://www.spreaker.com/episode/ode-to-a-scrapyard-fire-in-the-limerick-smog--76752574",
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-7722145",
+      "added_at": "2026-12-02T14:00:46.148426Z"
+    },
     {
       "guid": "6b0645938e063f5b51e527e4",
       "title": "Grand Theft Auto and The Millenial Condition",
@@ -1589,22 +1605,6 @@
       "language": "en",
       "hosted_podcast_id": "podcastindex-7722145",
       "added_at": "2026-11-29T13:06:38.970043Z"
-    },
-    {
-      "guid": "676243f1ad86349741a9bc99",
-      "title": "New Jersey UFO's and a Medieval monastery in Offaly",
-      "podcast_title": "The Blindboy Podcast",
-      "description": "New Jersey UFO's and a Medieval monastery in Offaly <br /><br />Become a supporter of this podcast: <a href=\"https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support?utm_source=rss&utm_medium=rss&utm_campaign=rss\">https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support</a>.",
-      "feed_url": "https://www.spreaker.com/show/6887034/episodes/feed",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75416417/media.mp3",
-      "artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6e846e2eaab3a20e3023a5e5bcf0f1ed.jpg",
-      "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg",
-      "duration": 4034,
-      "pub_date": "2024-12-18T03:39:29Z",
-      "episode_url": "https://www.spreaker.com/episode/new-jersey-ufo-s-and-a-medieval-monastery-in-offaly--75416417",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-7722145",
-      "added_at": "2026-11-29T13:06:38.970043Z"
     }
   ],
   "hosted_podcasts": [
@@ -1613,5 +1613,5 @@
       "title": "The Blindboy Podcast"
     }
   ],
-  "revision": "9cd30c37aae2131e4a72166dd4770920854bd2bd2603ab410e99d7e0322e6975"
+  "revision": "5c7aae37b1f14b9ed57d3d0dcb168deb4f9c9508cabcbe8c4756a253d6eb77e3"
 }

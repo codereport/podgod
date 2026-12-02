@@ -4,8 +4,25 @@
   "name": "Geoffrey Hinton",
   "title": "Godfather of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "episodes": [
+    {
+      "guid": "https://korean.9natree.com/read/B0C47PN5KY/",
+      "title": "[리뷰] The Dark Side of AI: Geoffrey Hinton's Warning (Alex Grant) 요약 완료.",
+      "podcast_title": "9Natree Korean",
+      "description": null,
+      "feed_url": "https://feed.9natree.com/public/24/feed.xml",
+      "audio_url": "https://stream.9natree.com/request/?lang=Korea&voice=B0C47PN5KY.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/98/6d/97/986d97c6-b8ee-3562-4a5a-ea4fe59ce280/mza_9031578746777107417.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2f/4c/54/2f4c543f-2e8a-952e-792a-f64a8d24065e/mza_12755412142182543817.png/600x600bb.jpg",
+      "collection_id": 6817017114,
+      "duration": null,
+      "pub_date": "2026-12-02T05:00:45Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/%EB%A6%AC%EB%B7%B0-the-dark-side-of-ai-geoffrey-hintons-warning/id6817017114?i=1000805190439&uo=4",
+      "language": "en",
+      "itunes_id": 1000805190439,
+      "added_at": "2026-12-02T14:00:46.148426Z"
+    },
     {
       "guid": "https://lithuanian.9natree.com/read/B0C47PN5KY/",
       "title": "[Apžvalga] The Dark Side of AI: Geoffrey Hinton's Warning (Alex Grant) Apibendrinta.",
@@ -855,5 +872,5 @@
       "language": "en"
     }
   ],
-  "revision": "bf9c5eccf77b24710437f80b0d1e8bb3123b0cc8913e4ec2fcfda621d616a463"
+  "revision": "1d451bfeab1d7775dd3187f35424810279f4e540a534b1bae44973daaa9303e2"
 }

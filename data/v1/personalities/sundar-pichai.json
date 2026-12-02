@@ -4,8 +4,24 @@
   "name": "Sundar Pichai",
   "title": "Google and Alphabet CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "episodes": [
+    {
+      "guid": "16dcaa9e-e455-11f1-adb6-1f932327f705",
+      "title": "Building the Future: Sundar Pichai on A.I., Regulation and What’s Next for Google",
+      "podcast_title": "New York Times Events: Conversations Shaping Markets",
+      "description": "<p>Google C.E.O. Sundar Pichai sits down with Andrew Ross Sorkin to discuss innovation, antitrust, A.I. and his vision for the future of the company, in a live interview from the 2024 New York Times DealBook Summit.<br><br>Uploaded 05-12-24<br><br>Interviewer: Andrew Ross Sorkin, the founder and editor at large of DealBook<br><br>Guest: Sundar Pichai, the C.E.O. of Google</p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
+      "feed_url": "https://feeds.megaphone.fm/new-york-times-events-conversations-shaping-markets",
+      "audio_url": "https://traffic.megaphone.fm/VG5660013751.mp3",
+      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/16dcaa9e-e455-11f1-adb6-1f932327f705/image/45aa7a8167f23a366d02a58711a31c56.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/1e8aee6c-e447-11f1-a785-7fa01e9639f0/image/55e44e9ed8252f47b9250da7ecdc9eb4.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "duration": 2902,
+      "pub_date": "2026-12-01T18:08:00Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 64014980268,
+      "added_at": "2026-12-01T03:56:28.904565Z"
+    },
     {
       "guid": "fb8554d0-0634-11f0-9ac0-5ffb4fae06f2",
       "title": "Why Investors Want Sundar Pichai Fired | Logically Answered",
@@ -37,22 +53,6 @@
       "episode_url": "https://podcasts.apple.com/us/podcast/sundar-pichai-tendr%C3%A1s-un-equipo-de-agentes/id6841006783?i=1000804866208&uo=4",
       "language": "es",
       "itunes_id": 1000804866208,
-      "added_at": "2026-12-01T03:56:28.904565Z"
-    },
-    {
-      "guid": "16dcaa9e-e455-11f1-adb6-1f932327f705",
-      "title": "Building the Future: Sundar Pichai on A.I., Regulation and What’s Next for Google",
-      "podcast_title": "New York Times Events: Conversations Shaping Markets",
-      "description": "<p>Google C.E.O. Sundar Pichai sits down with Andrew Ross Sorkin to discuss innovation, antitrust, A.I. and his vision for the future of the company, in a live interview from the 2024 New York Times DealBook Summit.<br><br>Uploaded 05-12-24<br><br>Interviewer: Andrew Ross Sorkin, the founder and editor at large of DealBook<br><br>Guest: Sundar Pichai, the C.E.O. of Google</p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
-      "feed_url": "https://feeds.megaphone.fm/new-york-times-events-conversations-shaping-markets",
-      "audio_url": "https://traffic.megaphone.fm/VG5660013751.mp3",
-      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/16dcaa9e-e455-11f1-adb6-1f932327f705/image/45aa7a8167f23a366d02a58711a31c56.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/1e8aee6c-e447-11f1-a785-7fa01e9639f0/image/55e44e9ed8252f47b9250da7ecdc9eb4.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "duration": 2902,
-      "pub_date": "2026-11-27T20:00:00Z",
-      "episode_url": "",
-      "language": "en",
-      "podcastindex_id": 63839874187,
       "added_at": "2026-12-01T03:56:28.904565Z"
     },
     {
@@ -728,5 +728,5 @@
       "added_at": "2026-12-01T03:56:28.904565Z"
     }
   ],
-  "revision": "07445da820593834e14966e9237b4252bfad4ba4c96b370ad753326ec5a55450"
+  "revision": "87728179e08c64e72b3986dbd459f3d76d1f08084a6df63d142e9f1875f0544a"
 }

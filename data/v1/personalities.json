@@ -51,7 +51,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/bernard-jackman.png?v=4e4f5b3c",
       "feed_url": "https://podgod.ca/data/v1/personalities/bernard-jackman.json",
       "episode_count": 31,
-      "revision": "31d79a94502ecb250691997d408dc2dc0cbd5868cae7a4ac73ce2516221cd24c",
+      "revision": "28a02348a4a9ae7fc6418e7cf384b688f72f7d8c6d52a3b0b024bcf36a5aee6f",
       "handle_entity_id": null
     },
     {
@@ -62,7 +62,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
       "feed_url": "https://podgod.ca/data/v1/personalities/blindboy-david-chambers.json",
       "episode_count": 100,
-      "revision": "9cd30c37aae2131e4a72166dd4770920854bd2bd2603ab410e99d7e0322e6975",
+      "revision": "5c7aae37b1f14b9ed57d3d0dcb168deb4f9c9508cabcbe8c4756a253d6eb77e3",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -125,8 +125,8 @@
       "title": "Ultramarathon champion",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/courtney-dauwalter.png?v=63b0eb12",
       "feed_url": "https://podgod.ca/data/v1/personalities/courtney-dauwalter.json",
-      "episode_count": 18,
-      "revision": "81c81b33ddc4c074a1dfa5a701920824909c03bf46f6a2cfdca8a579d7fa6c27",
+      "episode_count": 19,
+      "revision": "12919e8a70f343df421f2a871befa2de0d598f1c0ffcddfea32a753a93571567",
       "handle_entity_id": null
     },
     {
@@ -138,8 +138,8 @@
       "title": "Software developer and entrepreneur",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
       "feed_url": "https://podgod.ca/data/v1/personalities/david-heinemeier-hansson.json",
-      "episode_count": 35,
-      "revision": "9b1a12c1ebca457b0bab3bbc912611a4cad916aca01250ea07fee28c1bcdaddb",
+      "episode_count": 36,
+      "revision": "bec6d8c9c98974141135f02eb0958973dbef704fdc4f9bbac6ad5e826d27f990",
       "handle_entity_id": null,
       "nickname": "DHH"
     },
@@ -153,7 +153,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
       "feed_url": "https://podgod.ca/data/v1/personalities/demis-hassabis.json",
       "episode_count": 95,
-      "revision": "aab6274910b5e11e6e5e120402a06f83b55a6844c7ce39eb420465267261e511",
+      "revision": "31b822ac4d08fa181505ad2c1a418f063f3b7ddbbedc641734116c8d8993e897",
       "handle_entity_id": null
     },
     {
@@ -167,7 +167,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "revision": "eccf347ef671b750082a22d004f83bf9d17728b311ca11ba2747ee5c80fafec7",
+      "revision": "6e3762701208b0e95b82b8193da07cf862286168c3ea3367d51703b1488f7146",
       "handle_entity_id": null
     },
     {
@@ -213,8 +213,8 @@
       "title": "Godfather of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
       "feed_url": "https://podgod.ca/data/v1/personalities/geoffrey-hinton.json",
-      "episode_count": 49,
-      "revision": "bf9c5eccf77b24710437f80b0d1e8bb3123b0cc8913e4ec2fcfda621d616a463",
+      "episode_count": 50,
+      "revision": "1d451bfeab1d7775dd3187f35424810279f4e540a534b1bae44973daaa9303e2",
       "handle_entity_id": "geoffrey-hinton"
     },
     {
@@ -224,8 +224,8 @@
       "title": "Software engineer and hacker",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/george-hotz.png?v=f93a4e6c",
       "feed_url": "https://podgod.ca/data/v1/personalities/george-hotz.json",
-      "episode_count": 64,
-      "revision": "47556a121ffdc1f838692e03429b3bcf04bcb77f7ae440569240fb4d7ed3f8af",
+      "episode_count": 65,
+      "revision": "5fa63e3566ffe800d2793314e6809d62c49f51a360bf5d17aa11256c2b79448c",
       "handle_entity_id": null
     },
     {
@@ -249,7 +249,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "feed_url": "https://podgod.ca/data/v1/personalities/hasan-piker.json",
       "episode_count": 100,
-      "revision": "0ba787176bd854ce0a4ec56a8ec50e74ce3c0a07fb776fd8a500aae1249ddc57",
+      "revision": "af0a7654ed0bed744208f8d6db1c1db7abf01b9a0ea905831f440ade46dcb5e6",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -269,7 +269,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
       "episode_count": 39,
-      "revision": "5ae3615925de3ca7b7ee05d39d0676bc647312a76e23f54e8f103efe0a2dabaa",
+      "revision": "3f83156899c66f18d2c9d1ed91da5258c153945acad128759c68217d774c76ca",
       "handle_entity_id": null
     },
     {
@@ -305,7 +305,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "fb280c9f969a0f9dd31529258fad1924f5faf76cb2790aeac26a6745a547d981",
+      "revision": "f5b3de97824c7a1be7bb7a4144631122cd0ab2d8e5eb488164f9e3d181ed2d69",
       "handle_entity_id": null
     },
     {
@@ -362,8 +362,8 @@
       "title": "AMD CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "feed_url": "https://podgod.ca/data/v1/personalities/lisa-su.json",
-      "episode_count": 29,
-      "revision": "335b805b1aacff7a4b7a4d090fca5640f1ca2e861ccc2545b34bcabedc74628a",
+      "episode_count": 30,
+      "revision": "f5982981ffe5dc6b09f4835f4be7b5289f06ccb2d1596eaf08ca7306b1f042cd",
       "handle_entity_id": null
     },
     {
@@ -399,8 +399,8 @@
       "title": "Founder of Anduril & Oculus",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
       "feed_url": "https://podgod.ca/data/v1/personalities/palmer-luckey.json",
-      "episode_count": 64,
-      "revision": "8f4ec100aaa5ea20f9a12b00f9015a78afafe4c91f7e40aaab075059166369ef",
+      "episode_count": 65,
+      "revision": "0b49902a6ae02af189216e02f82ebda2b9e7b2cd89db188de8be51ffbc0aee39",
       "handle_entity_id": null
     },
     {
@@ -459,8 +459,8 @@
       "title": "Software engineer and data journalist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
       "feed_url": "https://podgod.ca/data/v1/personalities/simon-willison.json",
-      "episode_count": 41,
-      "revision": "6da9f569fc9f21bdac4cb6b4aaf91c343829d8ff27cbdba08a4db276e7c5e05f",
+      "episode_count": 42,
+      "revision": "d5e23d2f04cbcafb914677287993cb474998c87daded5eb00c12a8c856a2d180",
       "handle_entity_id": null
     },
     {
@@ -502,7 +502,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
       "feed_url": "https://podgod.ca/data/v1/personalities/sundar-pichai.json",
       "episode_count": 44,
-      "revision": "07445da820593834e14966e9237b4252bfad4ba4c96b370ad753326ec5a55450",
+      "revision": "87728179e08c64e72b3986dbd459f3d76d1f08084a6df63d142e9f1875f0544a",
       "handle_entity_id": null
     },
     {

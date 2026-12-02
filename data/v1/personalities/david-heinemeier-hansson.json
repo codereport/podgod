@@ -4,8 +4,25 @@
   "name": "David Heinemeier Hansson",
   "title": "Software developer and entrepreneur",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "episodes": [
+    {
+      "guid": "2c975f16-1122-406b-81f5-7423aaacc846",
+      "title": "DHH's 16-Hour Days: Why AI Is Erasing Software Moats",
+      "podcast_title": "Deep Values Frontier: AI Research Explained",
+      "description": "Ruby on Rails creator DHH now works 16-hour days because AI agents handle the tedious bulk of coding, leaving him the final 2% of craft. We look at why that collapses traditional software moats and how a Buffett-style investor should rethink business quality now.\n\n\n• DeepValues app, a professional research team in your pocket: intrinsic value and margin of safety for any stock, reports down to the footnotes\n iPhone\n Android\n• Is the market overvalued? The Buffett Indicator app\n   iPhone (Buffett Indicator)\n   Android (Buffett Indicator & Shiller PE)\n\n\nChapters\n(0:00) Introduction to DeepValues Monitor\n(0:21) Investor Tools and Apps\n(0:40) Source Video Information\n(3:18) Legacy vs Agent-Native Paradigm\n(4:18) Collapse of Application Moat\n(5:19) Timeline of Platform Shifts\n(5:40) Business Quality and Economic Moats\n(7:09) Capital Allocation and AI Leverage\n(7:36) Unknowns in AI Adoption\n(9:55) Investor Tools and Apps\n(10:39) Get the apps\n\n\nDeepValues toolkit\n• Run the numbers on any stock yourself\n• Margin of Safety Weekly newsletter, every Saturday (guru moves, market temperature, the week's research; no account needed)\n• Open-source research on 300+ companies\n• Deep Value Intelligence, the multi-agent AI analyst\n• Developer API and MCP server for your AI agents\n• financial.md, financial data and valuations for AI agents\n\n\nDeep Values explains AI from first principles: the research papers, models, chips and companies shaping the AI era, and what they mean for builders and investors. Understand AI from first principles.\n\n\nSubscribe on YouTube\nPodcast (Deep Values Frontier): Spotify · Apple Podcasts\n\n\nThe two hosts' voices are AI-generated from the sources discussed. Educational content only; not investment advice.\n\n\n#AI #ArtificialIntelligence #LLM\n\n\nOriginal source\n为什么 AI 让 DHH 每天工作 16 小时 | DHH | Omarchy | 智能体 | 操作系统 | Linux桌面 | AI编程 | 开放权重 | 超级智能 | Rub…",
+      "feed_url": "https://anchor.fm/s/117391698/podcast/rss",
+      "audio_url": "https://anchor.fm/s/117391698/podcast/play/130453062/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438096853-44100-2-e9d321fad54d18.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/6e/e3/736ee378-e5d9-a2a4-d34f-f100ca64c17d/mza_2739953202164448397.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/cb/83/09cb8378-1220-ae12-c84c-88998b9bcd33/mza_12912954346736034816.jpg/600x600bb.jpg",
+      "collection_id": 6826607834,
+      "duration": 665,
+      "pub_date": "2026-12-01T14:22:23Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/dhhs-16-hour-days-why-ai-is-erasing-software-moats/id6826607834?i=1000805066777&uo=4",
+      "language": "en",
+      "itunes_id": 1000805066777,
+      "added_at": "2026-12-02T14:00:46.148426Z"
+    },
     {
       "guid": "69faf8fa-0dfa-47a6-b43f-ee53f9338ddd",
       "title": "Linux加AI打破蘋果30%平台稅？DHH：最後2%品味才是護城河",
@@ -584,5 +601,5 @@
     }
   ],
   "nickname": "DHH",
-  "revision": "9b1a12c1ebca457b0bab3bbc912611a4cad916aca01250ea07fee28c1bcdaddb"
+  "revision": "bec6d8c9c98974141135f02eb0958973dbef704fdc4f9bbac6ad5e826d27f990"
 }

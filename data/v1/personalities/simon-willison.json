@@ -4,8 +4,25 @@
   "name": "Simon Willison",
   "title": "Software engineer and data journalist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "episodes": [
+    {
+      "guid": "6b0fbbb31cf81347ed7de633",
+      "title": "#851.Lenny｜Simon Willison：编程问题已解决时现在我们该做什么？",
+      "podcast_title": "跨国串门儿计划",
+      "description": "📝 本期播客简介\n本期我们克隆了：Lenny's Podcast: Product | Career | Growth · Coding is solved—now what do we do? | Simon Willison\n原内容更新时间：Sun, 29 Nov 2026\n“过去 6 个月我写的代码里，98%都是 AI 替我写的。”当代码不再是工程师工作的中心，经验和专业能力还值不值得？Simon Willison的回答是：值得，但工作已经变了。\nSimon做了27年软件工程师，和主持人Lenny Rachitsky聊AI如何改变编程、做游戏和做产品：agent能把拖了几年的难题几个小时内解开，也让工程师同时管理多个任务、面对更难的判断；产品更容易上线后，营销和分发变成新的挑战。他还谈到工程师的“深蓝焦虑”、AI带来的安全漏洞，以及自己对接下来一年模型发展的预测。\n👤 本期嘉宾\nSimon Willison：有27年专业软件工程经验的软件工程师。他用 AI agent开发软件和游戏，也写作、科普 AI；节目中分享了 AI 如何改变他的日常工作，以及他对工程师角色、网络安全和行业发展的观察。\n⏱️ 时间戳\n工程师角色被重塑\n02:20 agent能连续工作数小时甚至数天\n03:56 “98%的代码”由AI替写\nAI狂躁与游戏突破\n06:03 agent一刻不干活都像浪费\n09:55 模型一夜模拟1000场战斗\n做产品更容易也更难\n24:23 做出能上线的产品省力太多\n24:58 “我需要一个营销合伙人”\n深蓝焦虑与安全危机\n29:11 简单的活儿全被处理掉了\n35:11 数学博士生三年难题被Claude解出\n加速未来与行业预测\n47:41 最好的模型每秒吐30到60个token\n51:06 适配新硬件团队做半年，模型只用3天\n🌟 精彩内容\n💡 98%的代码由AI写，工程师仍不可少\nSimon说，自动化的主要是把代码一行行敲出来；判断什么值得做、怎么取舍、如何保证性能和安全，仍是工程师的职责。他能把AI用得这么快，靠的正是多年积累的工程功底。\n\"但我之所以能这样，正是因为我有那些工程功底，这才是我能把这些东西用得这么快的原因。\"\n💡 简单的活儿没了，工作反而更累\n过去可以花三四个小时慢慢重构的活儿，agent 30秒就能做完。留下来的全是更难的判断；他还会同时开多个 agent、盯着六个项目来回切换。\n\"简单的活儿全干完了。剩下的全是难啃的。\"\n💡 一夜之间，游戏从无聊变得好玩\nSimon让模型通宵跑了12小时、模拟1000场即时战略游戏战斗，再调整平衡、加目标和成就。第二天早上，他原本的无聊游戏变得让人一玩就是15分钟。\n\"我让模型整晚跑了 12 个小时。\"\n💡 五个麦克风，40厘米内找到嘀嘀声\n家里40个没拆的箱子中，有个烟雾报警器电池不断发出提示音。Simon用两台手机、两台笔记本和一台iPad搭起定位装置，模型帮他找到了声音，误差在40厘米以内。\n\"我大概花了一个半小时折腾这东西。\"\n💡 AI找漏洞不难，修复还要发到每一台设备\n模型能找到漏洞、想出利用方法，但修补并不等于风险消失：如果100万台冰箱都运行着不安全的固件，就得把更新真正装到这100万台设备上。\n\"你还得把补丁发出去。\"\n💡 他曾认定prompt注入无解，后来改变看法\nSimon曾认为，必须有计算机科学上的突破，才能让模型分清人类指令和邮件里的恶意内容。后来模型通过训练学会了识别这类问题；他仍特意保留限定：prompt注入“可能”被解决了。\n\"我以前就是喊这是个无解问题喊得最凶的那批人之一。\"\n🌐 播客信息补充\n本播客采用原有人声声线进行播客音频制作，也可能会有一些地方听起来怪怪的\n使用 AI 进行翻译，因此可能会有一些地方不通顺\n如果有后续想要听中文版的其他外文播客，也欢迎联系微信：iEvenight\n\n在小宇宙查看该单集文稿",
+      "feed_url": "https://feed.xyzfm.space/r8t44lmvu99m",
+      "audio_url": "https://dts-api.xiaoyuzhoufm.com/track/670f3da40d2f24f28978736f/6b0fbbb31cf81347ed7de633/media.xyzcdn.net/670f3da40d2f24f28978736f/nskiYbIDpSGk23e_QK8dAhwE9Yxd.m4a",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/90/9e/4c/909e4cb0-d57c-f14f-6cab-36a7364e6bf4/mza_5345648791325918502.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/90/9e/4c/909e4cb0-d57c-f14f-6cab-36a7364e6bf4/mza_5345648791325918502.png/600x600bb.jpg",
+      "collection_id": 1850900599,
+      "duration": 3702,
+      "pub_date": "2026-12-02T06:45:22Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/851-lenny-simon-willison-%E7%BC%96%E7%A8%8B%E9%97%AE%E9%A2%98%E5%B7%B2%E8%A7%A3%E5%86%B3%E6%97%B6%E7%8E%B0%E5%9C%A8%E6%88%91%E4%BB%AC%E8%AF%A5%E5%81%9A%E4%BB%80%E4%B9%88/id1850900599?i=1000805208584&uo=4",
+      "language": "zh",
+      "itunes_id": 1000805208584,
+      "added_at": "2026-12-02T14:00:46.148426Z"
+    },
     {
       "guid": "Buzzsprout-20200637",
       "title": "2026 in LLMs (So Far) - Simon Willison",
@@ -666,5 +683,5 @@
       "added_at": "2026-12-01T13:01:09.259657Z"
     }
   ],
-  "revision": "6da9f569fc9f21bdac4cb6b4aaf91c343829d8ff27cbdba08a4db276e7c5e05f"
+  "revision": "d5e23d2f04cbcafb914677287993cb474998c87daded5eb00c12a8c856a2d180"
 }

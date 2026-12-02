@@ -4,8 +4,24 @@
   "name": "George Hotz",
   "title": "Software engineer and hacker",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/george-hotz.png?v=f93a4e6c",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "episodes": [
+    {
+      "guid": "d8535738-dc07-44ad-9791-9e6ad6aabead",
+      "title": "EP241 | Anthropic 為何自踩煞車？OpenAI 要幫超級 AI 設上限、破解 iPhone 的傳奇駭客認了「AI 比我聰明」",
+      "podcast_title": "AI 新聞早知道",
+      "description": "<p><br />哈囉大家好，我是科技大衛曾！歡迎收聽 AI 新聞早知道第 241 集 \n<br /> <br />\n今天的 AI 大事快報： \n<br />🛑 Anthropic 下一代模型預訓練至少延後六週，還規定最前線新模型訓練完 14 天內，不得用來研發更強的 AI（安全研究除外） \n<br />📏 OpenAI 主張超級 AI 的能力應相對於人類設限，但報導指出缺少具體數字上限與執行機制 \n<br />🏳️ 傳奇駭客 George Hotz（geohot）坦言 Astra 6.2 在 micro 層級的程式能力贏過自己，他最擔心的又是什麼？ \n<br /> <br />\n新工具試玩： \n<br />本集沒有新工具試玩，改送你三個馬上能做的練習 \n<br />產品藍圖健檢：標出現有模型就能做好的功能，並準備模型延後推出的備案 \n<br />AI Agent 監控三問：有沒有紀錄可查、出錯多久會發現、能不能一鍵停掉 \n<br />工作兩欄清單：花十分鐘分出「馬上能驗收」與「很久才知道對錯」的工作 \n<br /> <br />\n--- \n<br />AI 新聞早知道｜每天 10 分鐘，跟上 AI 時代 \n<br />喜歡的話記得訂閱 + 五星好評！ \n<br /> <br />\n#AI #人工智慧 #Anthropic #OpenAI #AI安全 #AIAgent #geohot \n<br />內容參考來源： \n<ul>\n<li>OpenAI 在 11 月 30 日發表由 Sam Altman、Greg Brockman 和 OpenAI 署名的短文，主張人類必須掌握未來，超級人工智慧的能力應該相對於人類設下限制。 </li>\n<li><a href=\"https://openai.com/index/people-must-remain-in-control-of-the-future/\">https://openai.com/index/people-must-remain-in-control-of-the-future/</a> </li>\n<li>- Anthropic 執行長 Dario Amodei 發表長文，主張最頂尖的 AI 發展要控制節奏，並向立法方向提出五項原則，包括風險評估、強制測試稽核、讓評估人員進駐公司，以及幫 AI「自我進化」設速限。 </li>\n<li><a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\">https://darioamodei.com/post/we-must-pace-the-frontier-part-2</a> </li>\n<li>- George Hotz 說 Astra 6.2 是第一個讓他看到在「micro 層級」程式能力上超過自己的模型，包括 code golf 式的小題目、寫 GPU kernel、跑 server benchmark，有份課程作業還寫得比他更短、更好。 </li>\n<li><a href=\"https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html\">https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html</a> </li>\n</ul>\n<br />--<br />\nHosting provided by <a href=\"https://www.soundon.fm/\">SoundOn</a> </p>",
+      "feed_url": "https://feeds.soundon.fm/podcasts/aa8d8689-664d-492a-90c4-a8f62df9ef1e.xml",
+      "audio_url": "https://rss.soundon.fm/rssf/aa8d8689-664d-492a-90c4-a8f62df9ef1e/feedurl/d8535738-dc07-44ad-9791-9e6ad6aabead/rssFileVip.mp3?timestamp=1796163141890",
+      "artwork_url": "https://files.soundon.fm/1787244616025-39b6d1ee-986a-4fcb-90e7-104dc4a608b2.jpeg",
+      "podcast_artwork_url": "https://files.soundon.fm/1787244616025-39b6d1ee-986a-4fcb-90e7-104dc4a608b2.jpeg",
+      "duration": 637,
+      "pub_date": "2026-12-01T22:00:00Z",
+      "episode_url": "https://player.soundon.fm/p/aa8d8689-664d-492a-90c4-a8f62df9ef1e/episodes/d8535738-dc07-44ad-9791-9e6ad6aabead",
+      "language": "zh",
+      "podcastindex_id": 64024283027,
+      "added_at": "2026-12-02T14:00:46.148426Z"
+    },
     {
       "guid": "7e418b00-a454-11f1-97c6-e70cd71cc9d3",
       "title": "AI Los Alamos? + New Realistic AI Avatars",
@@ -1037,5 +1053,5 @@
       "added_at": "2026-11-18T02:38:20.739306Z"
     }
   ],
-  "revision": "47556a121ffdc1f838692e03429b3bcf04bcb77f7ae440569240fb4d7ed3f8af"
+  "revision": "5fa63e3566ffe800d2793314e6809d62c49f51a360bf5d17aa11256c2b79448c"
 }

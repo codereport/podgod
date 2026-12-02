@@ -4,8 +4,24 @@
   "name": "Palmer Luckey",
   "title": "Founder of Anduril & Oculus",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "episodes": [
+    {
+      "guid": "Buzzsprout-20211788",
+      "title": "Who Is The Most Controversial Billionaire Palmer Luckey",
+      "podcast_title": "The Real Oshow Podcast",
+      "description": "<p>Welcome to The Real Oshow,<br/><br/>0:00 Intro<br/>0:45 Who is Palmer Luckey<br/>2:25 The SLAB<br/>4:50 Why Palmer Luckey Wears Hawaiian Shirts<br/>7:10 Things Palmer Luckey Owns<br/>10:00 Closing Thoughts <br/><br/>Is Palmer Luckey the closest thing we have to a real-life Tony Stark?<br/><br/>In this episode, Zachary and I take a deep dive into the life, mind and businesses of one of the most fascinating entrepreneurs in the world.<br/><br/>From building virtual reality headsets as a teenager and selling Oculus to Facebook for $2 billion to founding Anduril Industries and challenging the traditional defense industry, Palmer Luckey’s story is unlike almost any other billionaire’s.<br/><br/>We break down his upbringing, his unconventional lifestyle, The Slab, his involvement in banking, his underground missile facility, Anduril’s military technology and his vision for the future of American defense.<br/><br/>But beyond his businesses and inventions, we also explore what makes Palmer such a fascinating individual: his ability to understand incredibly complex subjects, articulate them in ways almost anyone can understand and challenge conventional thinking across multiple industries.<br/><br/>From virtual reality and autonomous weapons to banking and national security, we explore how Palmer Luckey became one of the most interesting and potentially influential entrepreneurs of our generation.<br/><br/><br/></p>",
+      "feed_url": "https://rss.buzzsprout.com/2009483.rss",
+      "audio_url": "https://www.buzzsprout.com/2009483/episodes/20211788-who-is-the-most-controversial-billionaire-palmer-luckey.mp3",
+      "artwork_url": "https://storage.buzzsprout.com/wxzedeqrcdgq9jk16fsg3tk6lx44?.jpg",
+      "podcast_artwork_url": "https://storage.buzzsprout.com/wxzedeqrcdgq9jk16fsg3tk6lx44?.jpg",
+      "duration": 665,
+      "pub_date": "2026-12-02T04:00:00Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 64033534161,
+      "added_at": "2026-12-02T14:00:46.148426Z"
+    },
     {
       "guid": "b4fd2d7c-e44e-11f1-861a-5b048cae50d6",
       "title": "Palmer Luckey on War 2.0",
@@ -1099,5 +1115,5 @@
       "language": "en"
     }
   ],
-  "revision": "8f4ec100aaa5ea20f9a12b00f9015a78afafe4c91f7e40aaab075059166369ef"
+  "revision": "0b49902a6ae02af189216e02f82ebda2b9e7b2cd89db188de8be51ffbc0aee39"
 }

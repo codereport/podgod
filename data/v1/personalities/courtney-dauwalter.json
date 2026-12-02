@@ -4,8 +4,25 @@
   "name": "Courtney Dauwalter",
   "title": "Ultramarathon champion",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/courtney-dauwalter.png?v=63b0eb12",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "episodes": [
+    {
+      "guid": "a8e59e7a-a260-4fa5-8678-01301375627f",
+      "title": "Courtney Dauwalter and Chasing (Road) Standards",
+      "podcast_title": "Nobody Asked Us with Des & Kara",
+      "description": "This week, we finally have our most requested guest. Courtney Dauwalter - the trail G.O.A.T. - joins the show to talk about... road marathoning?!?\n Yes! She is taking on the California International Marathon (CIM) this weekend and is hoping to nab an Olympic Trials qualifying time. If it happens (and we 100% believe), then our post-show guest for the post-Trials, Freshy Fresh in St. Louis is locked in. We need everyone to track, cheer, and manifest it this weekend!\n The episode starts with a post-Thanksgiving, catch-up for Des and Kara. They talk Thanksgiving turkey, sides, unhealthy sweet-potato recipes (as they should be for a holiday meal), and disappointing sports outcomes. Sorry Lions and Cowboys fans!\n Then, Kara gives an emotional recap of Colt just missing his goal of qualifying for the Brooks XC Championship in San Diego. He finished 11th in Wisconsin, just a 1/2 second outside of the top-10 qualifying spots. As any parent would be, Kara is devastated for him and shows the emotion you would expect from someone who also knows that it is like to just miss out. Have your tissues ready because you might shed a tear or two with her.\n Then, Courtney joins to talk about her personal running and marathon journey. She started there on the roads before her trail career took off (as a recovering collegiate skier) and is now back to it after her long list of trail accolades. She ran CIM last year and just missed the standard. This time, she's given herself more time to prep after UTMB and has been specifically focused on finding her speed, while coming down from the 100-mile distance.\n It's fun listening to her get tips and tricks (and jokes) from Des and Kara. You get to be a fly on the wall as these three share war stories and intel on the marathon. It's an amazing listen...\n Courtney Dauwalter is also a proud Lagoon Sleep athlete. She loves the Otter pillow!\n Check out the latest holiday deals at our special link: https://lagoonsleep.com/pages/lagoon-the-nobody-asked-us-podcast-from-kara-goucher-and-des-linden. Black Friday deals are live through Wednesday, December 2nd, and holiday deals continue from December 3rd to December 25th. You can get:\n  $25 off any pillow $60 off any 2 pillows, and $160 off any 4 pillows $50 off any pillow + pillowcase or pillow + travel pillow   You can also still RSVP for Des and Kara's live pod in San Diego next Friday, December 11th: https://events.brooksrunning.com/nobodyaskeduswithdeskara.",
+      "feed_url": "https://rss.libsyn.com/shows/455619/destinations/3833748.xml",
+      "audio_url": "https://pscrb.fm/rss/p/traffic.libsyn.com/secure/59182682-80e0-43c9-81e0-0c35400a0254/Season_4_Episode_52_-_Audio.mp3?dest-id=3833748",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7e/d8/db/7ed8db66-6116-94da-77dd-9eca0e7d6fd4/mza_3226498352937932461.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b4/30/47/b43047d6-209a-cc41-a26f-9c56b25f1a2d/mza_9575668665558218070.png/600x600bb.jpg",
+      "collection_id": 1664629953,
+      "duration": 4924,
+      "pub_date": "2026-12-02T10:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/courtney-dauwalter-and-chasing-road-standards/id1664629953?i=1000805234537&uo=4",
+      "language": "en",
+      "itunes_id": 1000805234537,
+      "added_at": "2026-12-02T14:00:46.148426Z"
+    },
     {
       "guid": "https://sandyboyproductions.com/?p=6054",
       "title": "Episode 716: Courtney Dauwalter: Chasing an Olympic Trials Qualifier at CIM",
@@ -320,5 +337,5 @@
       "language": "en"
     }
   ],
-  "revision": "81c81b33ddc4c074a1dfa5a701920824909c03bf46f6a2cfdca8a579d7fa6c27"
+  "revision": "12919e8a70f343df421f2a871befa2de0d598f1c0ffcddfea32a753a93571567"
 }
