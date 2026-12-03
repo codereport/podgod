@@ -140,6 +140,27 @@
       ]
     },
     {
+      "id": "chris-lattner",
+      "name": "Chris Lattner",
+      "aliases": [],
+      "title": "Clang, LLVM, MLIR, Swift & Mojo creator",
+      "queries": [
+        "Chris Lattner"
+      ],
+      "review_pending": true,
+      "potentially_common_name": true,
+      "required_context_keywords": [
+        "Clang",
+        "LLVM",
+        "MLIR",
+        "Swift",
+        "Mojo",
+        "engineer",
+        "software",
+        "programmer"
+      ]
+    },
+    {
       "id": "cole-hocker",
       "name": "Cole Hocker",
       "aliases": [
