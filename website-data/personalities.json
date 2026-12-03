@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T23:04:14.450Z",
+  "updatedAt": "2026-12-03T23:15:31.798Z",
   "personalities": [
+    {
+      "id": "andrei-alexandrescu",
+      "name": "Andrei Alexandrescu",
+      "title": "Computer scientist and author",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrei-alexandrescu.png?v=e729cc5d",
+      "episodes": [
+        {
+          "title": "Episode 69: Special Guest Andrei Alexandrescu (Part 2)",
+          "podcast_title": "ADSP: Algorithms + Data Structures = Programs",
+          "episode_url": "",
+          "audio_url": "https://www.buzzsprout.com/1501960/episodes/10273415-episode-69-special-guest-andrei-alexandrescu-part-2.mp3",
+          "pub_date": "2022-03-18T13:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://storage.buzzsprout.com/69bxa002sazai6fq21aswycjmwvu?.jpg"
+        },
+        {
+          "title": "Episode 68: Special Guest Andrei Alexandrescu",
+          "podcast_title": "ADSP: Algorithms + Data Structures = Programs",
+          "episode_url": "",
+          "audio_url": "https://www.buzzsprout.com/1501960/episodes/10231968-episode-68-special-guest-andrei-alexandrescu.mp3",
+          "pub_date": "2022-03-11T14:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://storage.buzzsprout.com/69bxa002sazai6fq21aswycjmwvu?.jpg"
+        }
+      ]
+    },
     {
       "id": "andrej-karpathy",
       "name": "Andrej Karpathy",
