@@ -27,6 +27,7 @@
     .track { display: inline-block; padding: 4px 12px; border: 1px solid; border-radius: 999px; font-size: .8rem; font-weight: 700; }
     .track-open { color: #9ce8c6; background: rgba(54,179,126,.1); border-color: rgba(54,179,126,.3); }
     .track-internal { color: #e1b3f4; background: rgba(200,80,242,.1); border-color: rgba(200,80,242,.3); }
+    .track-previous { color: var(--muted); background: rgba(255,255,255,.03); border-color: rgba(255,255,255,.15); }
     .availability { margin: 10px 0 22px; font-size: .9rem; }
     .changes { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; }
     .changes li { display: flex; align-items: baseline; gap: 12px; color: var(--muted); }
@@ -57,12 +58,23 @@
         <h2 id="version-1-0-1"><a href="#v1-0-1">v1.0.1</a></h2>
         <span class="track track-open">Open testing</span>
       </header>
-      <p class="availability">Current open beta on <a href="https://play.google.com/store/apps/details?id=ca.podgod.player">Google Play</a>.</p>
+      <p class="availability">Released <time datetime="2026-12-03">December 3, 2026</time> · Current open beta on <a href="https://play.google.com/store/apps/details?id=ca.podgod.player">Google Play</a>.</p>
       <ul class="changes" role="list">
         <li><span class="gitmoji" aria-hidden="true">✨</span><span>Removing a playing episode now starts the next queued episode.</span></li>
         <li><span class="gitmoji" aria-hidden="true">🐛</span><span>Improved title and podcast name support on Bluetooth car displays.</span></li>
         <li><span class="gitmoji" aria-hidden="true">✨</span><span>Added the POD GOD icon and app version to Find Podcasts.</span></li>
         <li><span class="gitmoji" aria-hidden="true">💄</span><span>Kept branding above Android's navigation bar and hidden in search.</span></li>
+      </ul>
+    </article>
+
+    <article class="release" id="v1-0-0" aria-labelledby="version-1-0-0">
+      <header class="release-header">
+        <h2 id="version-1-0-0"><a href="#v1-0-0">v1.0.0</a></h2>
+        <span class="track track-previous">Previous open beta</span>
+      </header>
+      <p class="availability">Released <time datetime="2026-11-16">November 16, 2026</time>.</p>
+      <ul class="changes" role="list">
+        <li><span class="gitmoji" aria-hidden="true">🎉</span><span>Initial release.</span></li>
       </ul>
     </article>
 
