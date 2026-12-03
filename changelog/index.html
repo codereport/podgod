@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Changelog — POD GOD</title>
+  <meta name="description" content="What's new in POD GOD for Android. See release notes for v1.0.1 in open testing and v1.0.2 in internal testing.">
+  <link rel="canonical" href="https://podgod.ca/changelog/">
+  <link rel="icon" type="image/png" href="/player-icon-borderless.png">
+  <style>
+    :root { color-scheme: dark; --bg: #0b0e17; --panel: #141a28; --text: #f2f4f8; --muted: #a8b3c7; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--text); background: radial-gradient(circle at 10% 0, rgba(200,80,242,.12), transparent 28rem), var(--bg); font: 16px/1.65 system-ui, sans-serif; }
+    main { width: min(780px, calc(100% - 32px)); margin: 0 auto; padding: 42px 0 72px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--text); font-weight: 800; text-decoration: none; }
+    .brand img { width: 42px; height: 42px; }
+    h1 { margin: 52px 0 8px; font-size: clamp(2rem, 8vw, 3.5rem); line-height: 1.1; }
+    h2 { margin: 0; font-size: 1.6rem; }
+    p { color: var(--muted); }
+    a { color: #d68bf2; text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid #d68bf2; outline-offset: 5px; border-radius: 3px; }
+    .intro { margin-bottom: 32px; }
+    .release { margin-top: 22px; padding: clamp(20px, 4vw, 28px); border: 1px solid rgba(255,255,255,.1); border-radius: 16px; background: rgba(20,26,40,.88); scroll-margin-top: 24px; }
+    .release-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 16px; }
+    h2 a { color: var(--text); text-decoration: none; }
+    h2 a:hover { text-decoration: underline; }
+    .track { display: inline-block; padding: 4px 12px; border: 1px solid; border-radius: 999px; font-size: .8rem; font-weight: 700; }
+    .track-open { color: #9ce8c6; background: rgba(54,179,126,.1); border-color: rgba(54,179,126,.3); }
+    .track-internal { color: #e1b3f4; background: rgba(200,80,242,.1); border-color: rgba(200,80,242,.3); }
+    .availability { margin: 10px 0 22px; font-size: .9rem; }
+    .changes { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; }
+    .changes li { display: flex; align-items: baseline; gap: 12px; color: var(--muted); }
+    .gitmoji { flex: 0 0 1.5em; text-align: center; }
+    footer { margin-top: 52px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.08); color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="/"><img src="/player-icon-borderless.png" alt="" width="42" height="42">POD GOD</a>
+    <h1>Changelog</h1>
+    <p class="intro">What's new in the POD GOD Android app. Each version shows its current Google Play testing track.</p>
+
+    <article class="release" id="v1-0-2" aria-labelledby="version-1-0-2">
+      <header class="release-header">
+        <h2 id="version-1-0-2"><a href="#v1-0-2">v1.0.2</a></h2>
+        <span class="track track-internal">Internal testing</span>
+      </header>
+      <p class="availability">Available to invited internal testers.</p>
+      <ul class="changes" role="list">
+        <li><span class="gitmoji" aria-hidden="true">🐛</span><span>Fixed apostrophes, dashes and other special characters displaying incorrectly in episode and podcast titles.</span></li>
+        <li><span class="gitmoji" aria-hidden="true">🩹</span><span>Previously saved titles are corrected automatically, preserving downloads and listening progress.</span></li>
+      </ul>
+    </article>
+
+    <article class="release" id="v1-0-1" aria-labelledby="version-1-0-1">
+      <header class="release-header">
+        <h2 id="version-1-0-1"><a href="#v1-0-1">v1.0.1</a></h2>
+        <span class="track track-open">Open testing</span>
+      </header>
+      <p class="availability">Current open beta on <a href="https://play.google.com/store/apps/details?id=ca.podgod.player">Google Play</a>.</p>
+      <ul class="changes" role="list">
+        <li><span class="gitmoji" aria-hidden="true">✨</span><span>Removing the episode that is playing now starts the next episode in your queue.</span></li>
+        <li><span class="gitmoji" aria-hidden="true">🐛</span><span>Improved compatibility with Bluetooth car displays for episode titles and podcast names.</span></li>
+        <li><span class="gitmoji" aria-hidden="true">✨</span><span>Added the circular POD GOD icon and app version to the Podcast and Episode tabs in Find Podcasts.</span></li>
+        <li><span class="gitmoji" aria-hidden="true">💄</span><span>The Find Podcasts logo and version stay above Android's navigation bar and disappear while searching.</span></li>
+      </ul>
+    </article>
+
+    <footer><a href="/">Home</a> · <a href="/support/">Support</a> · <a href="/privacy/">Privacy</a> · <a href="/changelog/" aria-current="page">Changelog</a></footer>
+  </main>
+</body>
+</html>

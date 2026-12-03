@@ -1,5 +1,11 @@
 <img width="1016" height="704" alt="image" src="https://github.com/user-attachments/assets/634c8463-9354-474b-bdf7-28f40dfafd42" />
 
+## App changelog
+
+The public Android release notes live in [`changelog/index.html`](changelog/index.html)
+at `/changelog/`. Add a Gitmoji to each release item and update the testing-track
+labels when versions are promoted in Google Play Console.
+
 ## Public personality feeds
 
 The version-1 personality index and individual feeds include an optional
