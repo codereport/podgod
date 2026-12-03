@@ -102,6 +102,17 @@
       ]
     },
     {
+      "id": "chris-lattner",
+      "name": "Chris Lattner",
+      "aliases": [],
+      "title": "Clang, LLVM, MLIR, Swift & Mojo creator",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/chris-lattner.png?v=99a4b33f",
+      "feed_url": "https://podgod.ca/data/v1/personalities/chris-lattner.json",
+      "episode_count": 27,
+      "revision": "ce5403bf1c603b4b4c7ca6ee90239104fff1cfdb4445aa211c480678613552aa",
+      "handle_entity_id": null
+    },
+    {
       "id": "cole-hocker",
       "name": "Cole Hocker",
       "aliases": [
