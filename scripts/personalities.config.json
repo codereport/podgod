@@ -58,6 +58,25 @@
       "review_pending": true
     },
     {
+      "id": "andrei-alexandrescu",
+      "name": "Andrei Alexandrescu",
+      "aliases": [],
+      "title": "Computer scientist and author",
+      "queries": [
+        "Andrei Alexandrescu"
+      ],
+      "review_pending": true,
+      "potentially_common_name": true,
+      "required_context_keywords": [
+        "c++",
+        "templates",
+        "software",
+        "engineer",
+        "metaprogramming",
+        "programmer"
+      ]
+    },
+    {
       "id": "andrej-karpathy",
       "name": "Andrej Karpathy",
       "aliases": [
