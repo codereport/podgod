@@ -31,6 +31,17 @@
   ],
   "personalities": [
     {
+      "id": "andrei-alexandrescu",
+      "name": "Andrei Alexandrescu",
+      "aliases": [],
+      "title": "Computer scientist and author",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrei-alexandrescu.png?v=e729cc5d",
+      "feed_url": "https://podgod.ca/data/v1/personalities/andrei-alexandrescu.json",
+      "episode_count": 13,
+      "revision": "79886cc97f9c9f4a93dfb98130b38647f6887601711ab60f4ec6b5a2777cb3be",
+      "handle_entity_id": null
+    },
+    {
       "id": "andrej-karpathy",
       "name": "Andrej Karpathy",
       "aliases": [
