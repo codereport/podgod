@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "languages": [
     "ca",
     "cs",
@@ -81,7 +81,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
       "episode_count": 57,
-      "revision": "90e23c087f192e8ccaa1539abcbfe27e8e6977ffd9d1bcbf22fecc2503ce1c9d",
+      "revision": "0bb7cc4a87da27f54ae70235238df3a242f8080862ca683bc21858008342726f",
       "handle_entity_id": null
     },
     {
@@ -91,8 +91,8 @@
       "title": "Oxide CTO and software engineer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/bryan-cantrill.png?v=a8355a27",
       "feed_url": "https://podgod.ca/data/v1/personalities/bryan-cantrill.json",
-      "episode_count": 69,
-      "revision": "67896c940bedfb7cc7189207ccd7923df4ad4fc623f586aac3821c0fab4ab7e1",
+      "episode_count": 70,
+      "revision": "337b1217ff8967f316ba15c372b6babc2fdb18a90923c4e65e7b235d35b55f29",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -125,8 +125,8 @@
       "title": "Ultramarathon champion",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/courtney-dauwalter.png?v=63b0eb12",
       "feed_url": "https://podgod.ca/data/v1/personalities/courtney-dauwalter.json",
-      "episode_count": 19,
-      "revision": "12919e8a70f343df421f2a871befa2de0d598f1c0ffcddfea32a753a93571567",
+      "episode_count": 21,
+      "revision": "7add0d1f23932fab2698128f2303bbe23c7713265cf305c0656b75a72868961f",
       "handle_entity_id": null
     },
     {
@@ -153,7 +153,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
       "feed_url": "https://podgod.ca/data/v1/personalities/demis-hassabis.json",
       "episode_count": 95,
-      "revision": "31b822ac4d08fa181505ad2c1a418f063f3b7ddbbedc641734116c8d8993e897",
+      "revision": "9a35901c93ec63b3486ebfbafb8a0ff955949e7404507c23a0fbf52c51cd18fe",
       "handle_entity_id": null
     },
     {
@@ -199,8 +199,8 @@
       "title": "Godmother of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/fei-fei-li.png?v=cff843d0",
       "feed_url": "https://podgod.ca/data/v1/personalities/fei-fei-li.json",
-      "episode_count": 35,
-      "revision": "d1fca87f6b92c1098f6c9c6f3520601ed00c2e830c755a84f92cb9b979a92d19",
+      "episode_count": 36,
+      "revision": "5ae8abb988137d2fca41412374d90250360837ced1d21d4a62b193f9b0757d5d",
       "handle_entity_id": null
     },
     {
@@ -237,8 +237,8 @@
       "title": "Olympic distance runner",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/grant-fisher.png?v=6f8afe5e",
       "feed_url": "https://podgod.ca/data/v1/personalities/grant-fisher.json",
-      "episode_count": 24,
-      "revision": "204815a010189d7bd43aecc9ec62415d1f826fa3ce2a3537ad614902b035e521",
+      "episode_count": 25,
+      "revision": "d85754bd5493f8dedc3a2fb26b28781ecd0f4d1a26c878bc3398aec2b5f1a5ad",
       "handle_entity_id": null
     },
     {
@@ -249,7 +249,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "feed_url": "https://podgod.ca/data/v1/personalities/hasan-piker.json",
       "episode_count": 100,
-      "revision": "af0a7654ed0bed744208f8d6db1c1db7abf01b9a0ea905831f440ade46dcb5e6",
+      "revision": "9c207e4cf0b0092776f060e11152b2cb7bde78c707ca73852849444b712a27ca",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -269,7 +269,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
       "episode_count": 39,
-      "revision": "3f83156899c66f18d2c9d1ed91da5258c153945acad128759c68217d774c76ca",
+      "revision": "045629c7ccc964e781b9a400dad3bd8307c8c33091cc08736f4c5f6179dc4701",
       "handle_entity_id": null
     },
     {
@@ -290,8 +290,8 @@
       "title": "Google senior fellow and researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jeff-dean.png?v=35e65948",
       "feed_url": "https://podgod.ca/data/v1/personalities/jeff-dean.json",
-      "episode_count": 27,
-      "revision": "f387cf71fc9539398a44cb030256427a2e5261e81e1f97110af609b77f4947dc",
+      "episode_count": 30,
+      "revision": "dbcf9e78783f1023341332d385d03ddee312b4767c3e8875b49b5c3c03a89275",
       "handle_entity_id": null
     },
     {
@@ -305,7 +305,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "f5b3de97824c7a1be7bb7a4144631122cd0ab2d8e5eb488164f9e3d181ed2d69",
+      "revision": "aa9063e5102a972ef7548790bd2c077e7a5e41dc110a7a0bd13100dd238653ac",
       "handle_entity_id": null
     },
     {
@@ -327,7 +327,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/john-carmack.png?v=bb8b5faa",
       "feed_url": "https://podgod.ca/data/v1/personalities/john-carmack.json",
       "episode_count": 69,
-      "revision": "2831e5d67677a4a59ba49ff4f96c4f9ddbcee2a2da2ca0cbf7db7eababeb8e18",
+      "revision": "907925538ffb8cfe098721ca6eb6b821c7f388fcac13ea090892ab4ebf01fd7f",
       "handle_entity_id": null
     },
     {
@@ -472,8 +472,8 @@
       "title": "Stand-up comedian and podcaster",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "feed_url": "https://podgod.ca/data/v1/personalities/stavros-halkias.json",
-      "episode_count": 242,
-      "revision": "42a2f380e9db781a4d7aae74013d3ec2becec900ba113ad17b1e62a3f873d263",
+      "episode_count": 243,
+      "revision": "f3fe572393735b5e9011be762f749b06a9cedd900eeebeb2fb1276782207b8da",
       "handle_entity_id": null,
       "nickname": "Stavvy",
       "hosted_podcasts": [
@@ -524,7 +524,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
       "feed_url": "https://podgod.ca/data/v1/personalities/yann-lecun.json",
       "episode_count": 67,
-      "revision": "ec708c347f037f0776d9b121a25f2221d088358dc45fd657cf91160763e03f53",
+      "revision": "d73a7f03190b6e8b18ca4619ea3723c33d043d8fc7f07d4809a37557a2d552ba",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {

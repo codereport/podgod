@@ -4,8 +4,25 @@
   "name": "Bryan Cantrill",
   "title": "Oxide CTO and software engineer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/bryan-cantrill.png?v=a8355a27",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "episodes": [
+    {
+      "guid": "e65f9369-4f24-43ea-8254-61c350a6c5ef",
+      "title": "Why this $6B computer company pays everyone the same salary | Bryan Cantrill & Steve Tuck (Oxide)",
+      "podcast_title": "The Eric Ries Show",
+      "description": "Bryan Cantrill and Steve Tuck are the co-founders of Oxide Computer Company, which brings the capabilities of public cloud computing into customers’ own data centers. They started Oxide when many investors assumed everything would move to the public cloud. It took more than three years to ship their first rack. They also made an unusual decision about the company itself: everyone, including the founders, would earn the same base salary.\nIn this episode of The Eric Ries Show, I sit down with Bryan and Steve to discuss how they found investors willing to back a hardware startup, how they decided what their first product had to do, and what they learned from shipping it to their first customer. We also get into how publishing their salary policy helped them recruit, why job candidates get to read their interviewers’ original applications, and what Oxide gains from recording every meeting.\nWe close with how Bryan and Steve are thinking about preserving Oxide’s culture as they scale and preparing to run a public company someday. Their focus is already on what happens after the IPO, starting with the second earnings call.\n—\nBrought to you by: \n⁠⁠⁠⁠⁠⁠⁠⁠Framer⁠⁠⁠⁠⁠⁠⁠⁠: Build better sites, faster at ⁠⁠⁠⁠⁠https://www.framer.com/eric⁠⁠⁠⁠⁠ \n—\nWhere to find Bryan Cantrill:\n• LinkedIn: https://www.linkedin.com/in/bryan-cantrill-b6a1\n• Blog: The Observation Deck\n• GitHub: https://github.com/bcantrill\nWhere to find Steve Tuck:\n• LinkedIn: https://www.linkedin.com/in/steve-tuck-02b4313\n• X: https://x.com/sdtuck\n—\nWhere to find Eric:\n• Newsletter:⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://ericries.carrd.co/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ \n• Podcast:⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://ericriesshow.com/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ \n• YouTube:⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://www.youtube.com/@theericriesshow⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ \n—\nIn This Episode We Cover:\n(00:00) Intro\n(02:31) How Bryan and Steve met at Joyent\n(09:12) The bet that became Oxide: a cloud customers could own\n(13:55) Why Oxide designed its hardware and software together\n(19:15) Raising a $20M seed round for a hardware startup\n(23:10) Why Oxide wrote its own firmware\n(29:04) Why Oxide sells the cloud as a product\n(33:15) What an MVP takes when you’re building hardware\n(38:45) Why software updates had to work from day one\n(43:53) Shipping the first rack and earning the first customer’s trust\n(48:58) How Oxide built relationships with its manufacturing partners\n(52:44) Building a company around trust and written values\n(59:33) Why everyone at Oxide earns the same base salary\n(01:05:01) How publishing Oxide’s salary policy changed recruiting\n(01:08:18) What happened as uniform pay scaled\n(01:15:53) What Steve learned working the support desk\n(01:18:30) Oxide’s writing-intensive hiring process\n(01:24:19) Why Oxide records every meeting and publishes its RFDs\n(01:26:24) Choosing investors and building a company for the long term\n(01:32:00) Preparing for life as a public company\n(01:37:07) Why Incorruptible resonated with Oxide\n—\nProduction and marketing by ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Pen Name⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.\nEric may be an investor in the companies discussed.",
+      "feed_url": "https://anchor.fm/s/f51132a8/podcast/rss",
+      "audio_url": "https://anchor.fm/s/f51132a8/podcast/play/130407775/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F438035686-44100-2-0bf39900d484d.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/34/92/6f/34926f65-78b4-b213-6ef2-ff7a05be3b94/mza_7032561233851771078.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/48/fa/f6/48faf60f-012d-1f14-3439-c28e21d15d58/mza_7114072606405145321.jpg/600x600bb.jpg",
+      "collection_id": 1744818044,
+      "duration": 5992,
+      "pub_date": "2026-12-03T13:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/why-this-%246b-computer-company-pays-everyone-the-same/id1744818044?i=1000805474948&uo=4",
+      "language": "en",
+      "itunes_id": 1000805474948,
+      "added_at": "2026-12-03T14:00:54.341982Z"
+    },
     {
       "guid": "1a224090-de43-47f4-8a6f-f999850d28df",
       "title": "The Power of the Purse with Libby Cantrill",
@@ -1123,5 +1140,5 @@
       "title": "Oxide and Friends"
     }
   ],
-  "revision": "67896c940bedfb7cc7189207ccd7923df4ad4fc623f586aac3821c0fab4ab7e1"
+  "revision": "337b1217ff8967f316ba15c372b6babc2fdb18a90923c4e65e7b235d35b55f29"
 }

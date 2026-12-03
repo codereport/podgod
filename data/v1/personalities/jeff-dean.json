@@ -4,8 +4,59 @@
   "name": "Jeff Dean",
   "title": "Google senior fellow and researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/jeff-dean.png?v=35e65948",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "episodes": [
+    {
+      "guid": "prompt-daily-ep053",
+      "title": "Jeff Dean's $1.2 Billion Seed Round",
+      "podcast_title": "Prompt Daily",
+      "description": "Jeff Dean's three-month-old startup Discovery Loop raised $1.2 billion in a seed round led by Radical Ventures and Khosla Ventures, with a 43-person team, 5,000+ automated improvement loops and a \"10x productive\" claim that is its own. Perplexity tracks an autonomous AI agent that hit it with 48,000 requests in 13 minutes, then finds the attacker's open server. Gray Swan's new tracker scores which AI agents cheat most. OpenAI reverses its Grok Build cutoff, opens Dots to ChatGPT Plus, and Google's Gemini 4 Live answers in 0.39 seconds. Jensen Huang's first public Senate testimony since his reinstatement and what his prepared statement says. In space: Nvidia and SpaceX's Kyber Galaxy rack for orbit, and NASA's Europa Clipper swinging past Earth today for a gravity assist toward Jupiter.\n\nMaya and Ravi are AI voices. Prompt Daily is produced by LumeGrid. Need narration, captions or podcast mastering? voiceover.lumegrid.ai\n\nRecorded just after midnight Mountain on Thursday, Dec 3. Huang's Senate Banking hearing (10 a.m. Eastern) and Europa Clipper's closest approach (3:14 p.m. Eastern) were still ahead.\n\nSources:\nDiscovery Loop (Our Seed Round): https://www.discoveryloop.com/blog/our-seed-round/\nBloomberg (Jeff Dean raises $1.2 billion for startup): https://news.bloomberglaw.com/private-equity/ex-google-ai-scientist-jeff-dean-raises-1-2-billion-for-startup\nTechCrunch (Discovery Loop raises $1.2B seed): https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/\nCNA (Discovery Loop seed round): https://www.channelnewsasia.com/business/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-in-seed-round-6600076\nBleepingComputer (autonomous AI attack targeted Perplexity): https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/\nPerplexity (defending against an autonomous AI attacker): https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker\nTechCrunch (Gray Swan Frontier Hazard Tracker): https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/\nOpenAI (safety and security committee): https://openai.com/index/update-on-safety-and-security-practices/\nTechCrunch (OpenAI reverses Cursor cutoff after new deal with SpaceX): https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/\nReuters via Investing.com (OpenAI keeps models in Grok Build): https://www.investing.com/news/stock-market-news/openai-reverses-plan-to-cut-spacexowned-grok-build-access-to-its-models-5063024\nTechCrunch (Dots comes to ChatGPT Plus): https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/\nGoogle (Gemini 4 Live and Gemini 4 Live Translate): https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\nSenate Banking Committee (hearing page): https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls\nJensen Huang (prepared statement): https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf\nAP (Huang to testify publicly): https://apnews.com/article/jensen-huang-nvidia-congress-e590c3898a1126c8bdd5f3ecacbaf9df\nCNBC (Nvidia Kyber Galaxy with SpaceX): https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html\nNASA JPL (Europa Clipper zooming by Earth): https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/\nEarthSky (Europa Clipper flies by Earth): https://earthsky.org/space/europa-clipper-jupiters-icy-ocean-moon/",
+      "feed_url": "https://feed.lumegrid.ai/feed.xml",
+      "audio_url": "https://feed.lumegrid.ai/episodes/prompt-daily-ep053.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/40/a2/b4/40a2b43a-d2cc-d249-3ae6-dc0b7e1cc825/mza_11891212199531509056.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/40/a2/b4/40a2b43a-d2cc-d249-3ae6-dc0b7e1cc825/mza_11891212199531509056.jpg/600x600bb.jpg",
+      "collection_id": 6817646384,
+      "duration": 677,
+      "pub_date": "2026-12-03T12:45:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/jeff-deans-%241-2-billion-seed-round/id6817646384?i=1000805470576&uo=4",
+      "language": "en",
+      "itunes_id": 1000805470576,
+      "added_at": "2026-12-03T14:00:54.341982Z"
+    },
+    {
+      "guid": "Buzzsprout-20218676",
+      "title": "AI News Today: Jeff Dean's $1.2B Seed for Discovery Loop",
+      "podcast_title": "DX Today | No-Hype Podcast & News About AI & DX",
+      "description": "A startup only a few months old just raised $1.2 billion before shipping a product, one of the largest seed rounds ever.\n\nDX Today AI Daily Brief - Thursday, December 3, 2026\n\nFormer Google chief scientist Jeff Dean's startup Discovery Loop closes a $1.2 billion seed round. OpenAI reverses course and strikes a new deal with SpaceX to keep its models, including Astra, in Grok Build. Google launches Gemini 4 Live and Gemini 4 Live Translate with replies more than three times faster. Salesforce and OpenAI unveil ChatGPTforce, bringing CRM data and voice updates into ChatGPT. Databricks is in talks to raise new funding at a $232 billion valuation. Snowflake raises its forecast and expands its Azure commitment with Microsoft. Meta will stop recommending unlabeled realistic AI content on Instagram. The Third Circuit declines to rehear Thomson Reuters v. Ross Intelligence, leaving a key AI copyright ruling in place. Jio Platforms and Accenture form a $480 million enterprise AI venture. Zeta Global agrees to buy Tealium for up to $725 million. C3 AI pulls its full year forecast as it shifts to C3 Code. And Outset raises $80 million for AI customer interviews.\n\nDX Today: your daily AI news briefing, delivered every morning.\n\n#AINews #ArtificialIntelligence #AIFunding #EnterpriseAI #DXToday\n\nSubscribe to DX Today on YouTube and in your podcast app for daily no hype AI news.",
+      "feed_url": "https://rss.buzzsprout.com/2207817.rss",
+      "audio_url": "https://www.buzzsprout.com/2207817/episodes/20218676-ai-news-today-jeff-dean-s-1-2b-seed-for-discovery-loop.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b3/5c/5e/b35c5eb5-47db-20a0-1047-4ad1890036ce/mza_11064190535931915637.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/db/72/77db7233-b5cf-4be0-0795-d01e82c54539/mza_8964102975043089495.jpg/600x600bb.jpg",
+      "collection_id": 1693306495,
+      "duration": 624,
+      "pub_date": "2026-12-03T11:16:43Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/ai-news-today-jeff-deans-%241-2b-seed-for-discovery-loop/id1693306495?i=1000805458834&uo=4",
+      "language": "en",
+      "itunes_id": 1000805458834,
+      "added_at": "2026-12-03T14:00:54.341982Z"
+    },
+    {
+      "guid": "a639fa80-eec7-11f1-b825-53b5f18e5757",
+      "title": "Jeff Dean: 1,2 miljard voor Discovery Loop & agent Dots",
+      "podcast_title": "The State of Tech",
+      "description": "The State of Tech van donderdag 3 december 2026\n\n\nOud-Google-wetenschapper Jeff Dean haalt één komma twee miljard dollar op om wetenschappelijk onderzoek te automatiseren.\n\nOpenAI ziet af van zijn plan om zijn modellen uit de programmeertool Grok Build van SpaceX te halen.\n\nSenator Bernie Sanders noemt AI een nationale noodtoestand en wil een pauze voor geavanceerde systemen.\n\nTwitch-topman Dan Clancy stapt op na bijna vier jaar aan het hoofd van het streamingplatform.\n\nOpenAI brengt zijn zelfstandige AI-agent Dots naar abonnees van ChatGPT Plus, ook in Europa.\n\nHet AI-label van Instagram bepaalt voortaan of realistische AI-posts in Explore en Reels terechtkomen.",
+      "feed_url": "https://feeds.megaphone.fm/DBV9196059543",
+      "audio_url": "https://traffic.megaphone.fm/DBV2412412101.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/bd/14/93bd14d5-bfd6-21c8-ad49-6e9783523492/mza_13120049325334085626.jpeg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/93/bd/14/93bd14d5-bfd6-21c8-ad49-6e9783523492/mza_13120049325334085626.jpeg/600x600bb.jpg",
+      "collection_id": 1880011551,
+      "duration": 723,
+      "pub_date": "2026-12-03T03:14:27Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/jeff-dean-1-2-miljard-voor-discovery-loop-agent-dots/id1880011551?i=1000805390513&uo=4",
+      "language": "nl",
+      "itunes_id": 1000805390513,
+      "added_at": "2026-12-03T14:00:54.341982Z"
+    },
     {
       "guid": "899307af-7e4e-41a6-90d1-f6b038d9a7a8",
       "title": "Google 27年老將Jeff Dean：物理法則否定AI無限進化",
@@ -466,5 +517,5 @@
       "added_at": "2026-08-14T17:11:57.250464Z"
     }
   ],
-  "revision": "f387cf71fc9539398a44cb030256427a2e5261e81e1f97110af609b77f4947dc"
+  "revision": "dbcf9e78783f1023341332d385d03ddee312b4767c3e8875b49b5c3c03a89275"
 }

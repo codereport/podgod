@@ -4,8 +4,25 @@
   "name": "John Carmack",
   "title": "Software engineer and game developer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/john-carmack.png?v=bb8b5faa",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "episodes": [
+    {
+      "guid": "653bd8e6-a485-11f1-9854-e3052ff66497",
+      "title": "John Carmack | AGI by 2030 | Will John Carmack's AI company be the one to make it?",
+      "podcast_title": "Wes Roth",
+      "description": "🔥 Get my A.I. + Business Newsletter (free):https://natural20.com/AI Playlist:https://www.youtube.com/playlist?list=PLb1th0f6y4XROkUAwkYhcHb7OY9yoGGZH#ai #doom #agi\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/wes-roth",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN9214247526.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/01/27/4c/01274cee-f05e-c247-10c0-1c41527b5b58/mza_16264838603756357452.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/33/32/a533321e-3da2-7668-11a6-df02fa3ec885/mza_17236256653718592941.jpg/600x600bb.jpg",
+      "collection_id": 6806726491,
+      "duration": 603,
+      "pub_date": "2026-12-02T15:37:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/john-carmack-agi-by-2030-will-john-carmacks-ai-company/id6806726491?i=1000786831485&uo=4",
+      "language": "en",
+      "itunes_id": 1000786831485,
+      "added_at": "2026-11-29T02:22:06.676595Z"
+    },
     {
       "guid": "4216f38a-190a-4c9b-8f66-e367ebe0bac7",
       "title": "#17 Masters of Doom: John Carmack & John Romero",
@@ -22,23 +39,6 @@
       "language": "en",
       "itunes_id": 1000804761598,
       "added_at": "2026-11-30T14:00:44.177415Z"
-    },
-    {
-      "guid": "653bd8e6-a485-11f1-9854-e3052ff66497",
-      "title": "John Carmack | AGI by 2030 | Will John Carmack's AI company be the one to make it?",
-      "podcast_title": "Wes Roth",
-      "description": "🔥 Get my A.I. + Business Newsletter (free):https://natural20.com/AI Playlist:https://www.youtube.com/playlist?list=PLb1th0f6y4XROkUAwkYhcHb7OY9yoGGZH#ai #doom #agi\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/wes-roth",
-      "audio_url": "https://traffic.megaphone.fm/PODAGEN9214247526.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/01/27/4c/01274cee-f05e-c247-10c0-1c41527b5b58/mza_16264838603756357452.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/33/32/a533321e-3da2-7668-11a6-df02fa3ec885/mza_17236256653718592941.jpg/600x600bb.jpg",
-      "collection_id": 6806726491,
-      "duration": 603,
-      "pub_date": "2026-11-26T05:30:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/john-carmack-agi-by-2030-will-john-carmacks-ai-company/id6806726491?i=1000786831485&uo=4",
-      "language": "en",
-      "itunes_id": 1000786831485,
-      "added_at": "2026-11-29T02:22:06.676595Z"
     },
     {
       "guid": "https://www.ivoox.com/179633960",
@@ -1125,5 +1125,5 @@
       "added_at": "2026-11-29T02:22:06.676595Z"
     }
   ],
-  "revision": "2831e5d67677a4a59ba49ff4f96c4f9ddbcee2a2da2ca0cbf7db7eababeb8e18"
+  "revision": "907925538ffb8cfe098721ca6eb6b821c7f388fcac13ea090892ab4ebf01fd7f"
 }

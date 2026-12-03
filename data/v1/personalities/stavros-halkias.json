@@ -4,8 +4,24 @@
   "name": "Stavros Halkias",
   "title": "Stand-up comedian and podcaster",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "episodes": [
+    {
+      "guid": "170c2797-204e-488c-855d-8263b3258140",
+      "title": "Bonus #209 - Live Call Show Vol. 47 [PATREON PREVIEW]",
+      "podcast_title": "Stavvy's World",
+      "description": "<p>Patreon preview. Unlock full episode at https://www.patreon.com/stavvysworld</p><p>Stavvy and Eldy are back talking directly to the fans in a new live call ep!! The boys court questions from the beautiful Patreon members seeking advice on Discord, including a guy who’s dying to give his girlfriend skincare tips, a woman whose grief-stricken friend is oversharing about her sexual awakening, and a man whose wife is jealous of his female best friend.</p><p>If you'd like to be a part of future live call episodes, subscribe at www.patreon.com/stavvysworld to get access to the Stavvy's World Discord channel where these live calls are taken.</p><p>😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/</p><p>☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!</p><p>🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929</p><p>‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld</p><p>🎟️ See Stavvy live!! https://stavvy.biz/ for tickets</p><br/> <p>Hosted by Simplecast, an AdsWizz company. See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for advertising.</p>",
+      "feed_url": "https://feeds.simplecast.com/Fa0PP4fl",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/fbdf19aa-492f-4d45-bc0e-5fa9a010d39b/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=fbdf19aa-492f-4d45-bc0e-5fa9a010d39b&feed=Fa0PP4fl",
+      "artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed",
+      "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed",
+      "duration": 1330,
+      "pub_date": "2026-12-03T11:00:00Z",
+      "episode_url": "https://siriusxm.com",
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-5874430",
+      "added_at": "2026-12-03T14:00:54.341982Z"
+    },
     {
       "guid": "fbbadf4e-bd80-498a-b50c-0df241c9c6e6",
       "title": "#209 - Bobby Lee",
@@ -3944,5 +3960,5 @@
       "title": "Stavvy's World"
     }
   ],
-  "revision": "42a2f380e9db781a4d7aae74013d3ec2becec900ba113ad17b1e62a3f873d263"
+  "revision": "f3fe572393735b5e9011be762f749b06a9cedd900eeebeb2fb1276782207b8da"
 }

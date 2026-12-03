@@ -4,8 +4,25 @@
   "name": "Fei-Fei Li",
   "title": "Godmother of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/fei-fei-li.png?v=cff843d0",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "episodes": [
+    {
+      "guid": "34826d0e-938f-426d-8be5-b51500127760",
+      "title": "The Builders: Fei-Fei Li",
+      "podcast_title": "TechStuff",
+      "description": "We're excited to share the eighth episode of The Builders. \n In this series, bestselling biographer Walter Isaacson sits down with the most consequential names in AI and tech to understand the futures they're racing to build. \n Fei-Fei Li helped teach machines to see. An immigrant who worked in her family’s dry cleaning business while pursuing her education, she went on to create ImageNet, the landmark dataset that helped ignite the AI revolution. Now, the scientist known as the “Godmother of AI” is building World Labs to give machines spatial intelligence: the ability to understand, create and interact with three-dimensional worlds.\n Walter and Li discuss the curiosity that shaped her career, why intelligence requires more than language, and what becomes possible when machines act in the physical world. From robots that accelerate scientific discovery to the dangers of surveillance and autonomous weapons, Fei-Fei tells Walter why she believes we can expand AI’s capabilities while keeping humanity at its center.\n Interview taped March 10, 2026.\n And be sure to pick up Walter Isaacson’s The Innovators: How a Group of Hackers, Geniuses, and Geeks Created the Digital Revolution, wherever fine books are sold.\n ABOUT THE HOSTWalter Isaacson is the bestselling author of biographies of Elon Musk, Jennifer Doudna, Leonardo da Vinci, Steve Jobs, Benjamin Franklin, and Albert Einstein. He is a professor of history at Tulane University and previously served as CEO of the Aspen Institute, chair and CEO of CNN, and editor of Time. He was awarded the National Humanities Medal in 2023.\n ABOUT FEI-FEI LIDr. Fei-Fei Li is the co-founder/CEO of World Labs, an AI company focusing on Spatial Intelligence and generative AI. She is the inaugural Sequoia Professor in the Computer Science Department at Stanford University, and a Founding Co-Director of Stanford’s Human-Centered AI Institute. Dr. Li is widely recognized as a pioneer of modern AI. She is the inventor of ImageNet and the ImageNet Challenge, a critical large-scale dataset and benchmarking effort that has been widely regarded as one of the three driving forces of the birth of modern AI and deep learning revolution. Dr. Li previously served as a Vice President at Google and Chief Scientist of AI/ML at Google Cloud (2017-2018).\n IN THIS SEASONElon Musk (Tesla, SpaceX, xAI)Peter Thiel (Founders Fund, PayPal, Palantir)Mustafa Suleyman (Microsoft AI, DeepMind)Dario Amodei and Daniela Amodei (Anthropic)and more!\nSee omnystudio.com/listener for privacy information.",
+      "feed_url": "https://rss.introcast.io/282795787/www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/d02e7811-037c-4b4c-ba2d-ae2b00350ef0/659ad4ad-c26b-48a7-bb34-ae2b00350f07/podcast.rss",
+      "audio_url": "https://prefix.up.audio/s/podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/DfXIxNL4FlhsFXtrke08/mgln.ai/e/p457950/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8adeeef5-b6c0-4cfa-b6cc-b4c0011490b1/68d34f4e-7c2b-46d7-972d-b506013672d6/audio.mp3?utm_source=Podcast&in_playlist=659ad4ad-c26b-48a7-bb34-ae2b00350f07",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4d/a7/de/4da7de77-9c52-c30c-ee08-0d7049a0e90b/mza_15230232636308604990.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f5/b0/c3/f5b0c38e-77dd-af43-9592-92cad79d83c8/mza_1313272657195752278.jpg/600x600bb.jpg",
+      "collection_id": 282795787,
+      "duration": 2402,
+      "pub_date": "2026-12-03T08:05:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/the-builders-fei-fei-li/id282795787?i=1000805432711&uo=4",
+      "language": "en",
+      "itunes_id": 1000805432711,
+      "added_at": "2026-12-03T14:00:54.341982Z"
+    },
     {
       "guid": "68d34f4e-7c2b-46d7-972d-b506013672d6",
       "title": "Fei-Fei Li Taught AI to See. Now She Wants It to Understand the World",
@@ -602,5 +619,5 @@
       "language": "en"
     }
   ],
-  "revision": "d1fca87f6b92c1098f6c9c6f3520601ed00c2e830c755a84f92cb9b979a92d19"
+  "revision": "5ae8abb988137d2fca41412374d90250360837ced1d21d4a62b193f9b0757d5d"
 }

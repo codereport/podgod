@@ -4,8 +4,25 @@
   "name": "Grant Fisher",
   "title": "Olympic distance runner",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/grant-fisher.png?v=6f8afe5e",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "episodes": [
+    {
+      "guid": "https://pinecast.com/guid/7ea4a342-f0ff-46c6-9176-cc1c26681824",
+      "title": "Grant Fisher: The Road to LA 2028, the Millrose 2 Mile & a Look Back at 2026",
+      "podcast_title": "LetsRun.com's Track Talk: The Home of Running and Track and Field",
+      "description": "Grant Fisher's  2026 season was far from orthodox. He got his first Diamond League victory, but also suffered from pneumonia and his half marathon debut didn't go that well. Grant now is eyeing the LA 2028 Olympics. Does he stick to the track or is the marathon really a possibility?\n\nHow 2027 goes will influence that decision and Grant will be back at the Millrose Games to race the 2 mile on February 13th. 2 years ago he broke the 3000m world record at Millrose.\n\nGrant opens up about track's behind-the-scenes business: appearance fees, athletes vetoing rivals, agents pulling strings, and why he now negotiates his own race deals. He also weighs in on the Cole Hocke - Jakob Ingebrigtsen pacing controversy, explains why indoor ranking points remain a qualifying \"cheat code\", and what does Andreas Almgren's success on the roads mean for him?\n\nCould Grant go sub 8 at Millrose? Why does he do 75% of his threshold training on a treadmill?\n\n🏃 Try FivePointFive the breathwork app for athlete free for 2 weeks FivePointFive is a breathwork app built for athletes that syncs with your wearable and offers personalized breathing exercises in as little as five minutes a day. Breathwork may help you performm better by helping with endurance, staying calm during races, and recovery. LetsRun listeners can try it free for two weeks with offer code LETSRUN14.\n\n\nTry FivePointFive For Two Weeks\n\nJoin our club and get a bonus podcast every week\n\n🎁 🎧 Get a 2nd LetsRun podcast every week + bonus content: Join the Supporters Club — https://www.letsrun.com/subscribe\n\nLINKS\n\n\n2027 Millrose Games Tickets\nhttps://www.millrosegames.org/FivePointFive: Two-Week Trial (sponsor)https://www.millrosegames.org/\nGrant Fisher Edges Cole Hocker And Breaks The Millrose 3000 World Record In 2025\nGrant Fisher wins Paris Diamond League 5000\n\nTIMESTAMPS\n\n\n00:00 Intro And Grant Fisher Interview Preview\n01:45 Fisher's 2026: Pneumonia, Injuries And A Diamond League Breakthrough\n08:03 Why The USA 10,000 Has Been So Difficult\n11:07 Andreas Almgren's Remarkable Track-To-Marathon Season\n16:48 Fisher's Half-Marathon Lessons And Road Racing Ambitions\n22:25 Millrose Two Mile: Targeting Eight Minutes\n27:23 Indoor Ranking Points: A Qualifying Cheat Code?\n29:51 LA 2028: Track Or Marathon?\n33:28 The TEN, Olympic Standards And The 2027 Schedule\n37:22 Mike Scannell, Coaching Changes And Avoiding Stagnation\n40:44 Training Solo, Training Partners And Bike Pacers\n44:05 Why Fisher Does 75% Of His Threshold Training On A Treadmill\n51:24 22-Mile Long Runs And High-Carb Fueling\n54:37 Going Without A Track Agent: Negotiating His Own Deals\n59:34 Hocker, Ingebrigtsen And Pacing Etiquette\n61:50 Athlete Vetoes, Agent Leverage And Race Entry Politics\n66:23 Appearance Fees And Track's Top-Heavy Economics\n69:56 A May Wedding And Life Beyond Running\n72:13 FivePointFive Breathwork And Supporters Club\n\nContact us:\n\nEmail: podcast@letsrun.com\nCall or text: 1-844-LETSRUN (1-844-538-7786)\n\nABOUT THE LETSRUN.COM PODCAST\n\nSince 2000, LetsRun.com has been the independent home of elite running. Described by the New York Times as the \"influential website that serves as something of a superego for American running,\" the podcast is the weekly deep dive into the world of track and field and elite distance running.\n\nThe show is hosted by LetsRun.com co-founders Weldon Johnson, a 2-time Team USA member, and Robert Johnson, a former Cornell coach who helped pace the marathon world record, along with award-winning senior writer Jonathan Gault. Together they move beyond PR headlines to provide insider reporting and unfiltered debate serious fans rely on.",
+      "feed_url": "https://pinecast.com/feed/letsrun",
+      "audio_url": "https://pinecast.com/listen/7ea4a342-f0ff-46c6-9176-cc1c26681824.mp3?source=rss&ext=asset.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/04/ae/39/04ae3929-fafb-8fe9-0140-138b464853f8/mza_12101465190060070197.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/01/63/ac016393-7f8d-f3c8-6977-bd880b72dd79/mza_1543335414568191678.jpg/600x600bb.jpg",
+      "collection_id": 383631335,
+      "duration": 4431,
+      "pub_date": "2026-12-02T15:43:04Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/grant-fisher-the-road-to-la-2028-the-millrose-2-mile/id383631335?i=1000805289143&uo=4",
+      "language": "en",
+      "itunes_id": 1000805289143,
+      "added_at": "2026-12-03T14:00:54.341982Z"
+    },
     {
       "guid": "fa7cba1b-fff4-4310-8f37-f9b1152c1767",
       "title": "USATF OUTDOOR CHAMPIONSHIPS 2026: DAY 1 REACTIONS | WOODY KINCAID SHOCKS GRANT FISHER FOR 10K TITLE + MORE",
@@ -415,5 +432,5 @@
       "language": "en"
     }
   ],
-  "revision": "204815a010189d7bd43aecc9ec62415d1f826fa3ce2a3537ad614902b035e521"
+  "revision": "d85754bd5493f8dedc3a2fb26b28781ecd0f4d1a26c878bc3398aec2b5f1a5ad"
 }
