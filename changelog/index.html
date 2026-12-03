@@ -11,7 +11,7 @@
     :root { color-scheme: dark; --bg: #0b0e17; --panel: #141a28; --text: #f2f4f8; --muted: #a8b3c7; }
     * { box-sizing: border-box; }
     body { margin: 0; color: var(--text); background: radial-gradient(circle at 10% 0, rgba(200,80,242,.12), transparent 28rem), var(--bg); font: 16px/1.65 system-ui, sans-serif; }
-    main { width: min(780px, calc(100% - 32px)); margin: 0 auto; padding: 42px 0 72px; }
+    main { width: min(1040px, calc(100% - 32px)); margin: 0 auto; padding: 42px 0 72px; }
     .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--text); font-weight: 800; text-decoration: none; }
     .brand img { width: 42px; height: 42px; }
     h1 { margin: 52px 0 8px; font-size: clamp(2rem, 8vw, 3.5rem); line-height: 1.1; }
@@ -47,8 +47,8 @@
       </header>
       <p class="availability">Available to invited internal testers.</p>
       <ul class="changes" role="list">
-        <li><span class="gitmoji" aria-hidden="true">🐛</span><span>Fixed apostrophes, dashes and other special characters displaying incorrectly in episode and podcast titles.</span></li>
-        <li><span class="gitmoji" aria-hidden="true">🩹</span><span>Previously saved titles are corrected automatically, preserving downloads and listening progress.</span></li>
+        <li><span class="gitmoji" aria-hidden="true">🐛</span><span>Fixed escaped apostrophes, dashes and other characters in titles.</span></li>
+        <li><span class="gitmoji" aria-hidden="true">🩹</span><span>Corrected saved titles, preserving downloads and listening progress.</span></li>
       </ul>
     </article>
 
@@ -59,10 +59,10 @@
       </header>
       <p class="availability">Current open beta on <a href="https://play.google.com/store/apps/details?id=ca.podgod.player">Google Play</a>.</p>
       <ul class="changes" role="list">
-        <li><span class="gitmoji" aria-hidden="true">✨</span><span>Removing the episode that is playing now starts the next episode in your queue.</span></li>
-        <li><span class="gitmoji" aria-hidden="true">🐛</span><span>Improved compatibility with Bluetooth car displays for episode titles and podcast names.</span></li>
-        <li><span class="gitmoji" aria-hidden="true">✨</span><span>Added the circular POD GOD icon and app version to the Podcast and Episode tabs in Find Podcasts.</span></li>
-        <li><span class="gitmoji" aria-hidden="true">💄</span><span>The Find Podcasts logo and version stay above Android's navigation bar and disappear while searching.</span></li>
+        <li><span class="gitmoji" aria-hidden="true">✨</span><span>Removing a playing episode now starts the next queued episode.</span></li>
+        <li><span class="gitmoji" aria-hidden="true">🐛</span><span>Improved title and podcast name support on Bluetooth car displays.</span></li>
+        <li><span class="gitmoji" aria-hidden="true">✨</span><span>Added the POD GOD icon and app version to Find Podcasts.</span></li>
+        <li><span class="gitmoji" aria-hidden="true">💄</span><span>Kept branding above Android's navigation bar and hidden in search.</span></li>
       </ul>
     </article>
 
