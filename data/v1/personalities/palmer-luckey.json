@@ -4,8 +4,25 @@
   "name": "Palmer Luckey",
   "title": "Founder of Anduril & Oculus",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "episodes": [
+    {
+      "guid": "b4fd2d7c-e44e-11f1-861a-5b048cae50d6",
+      "title": "Palmer Luckey on War 2.0",
+      "podcast_title": "New York Times Events: Conversations Shaping Markets",
+      "description": "Discover the journalism Times subscribers get daily, free for your first month in The New York Times app.Uploaded 19-11-26Download app: https://nytimes.onelink.me/Xpht/a6wzplraMore from The New York Times Video: http://nytimes.com/video--------Guests: Palmer Luckey; founder of Anduril IndustriesInterviewer: Andrew Ross Sorkin, founder and editor at large of DealBookFilmed live in 2026 at The New York Times DealBook Summit\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/new-york-times-events-conversations-shaping-markets",
+      "audio_url": "https://traffic.megaphone.fm/VG7831578365.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ef/3b/4f/ef3b4f2f-d094-b4fc-4470-3be510c66280/mza_13411234852252014755.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/de/db/57dedbf6-3df7-e618-aed9-b630dc2fe65c/mza_11470894333246340198.jpg/600x600bb.jpg",
+      "collection_id": 6837325032,
+      "duration": 3513,
+      "pub_date": "2026-12-04T03:12:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/palmer-luckey-on-war-2-0/id6837325032?i=1000803138852&uo=4",
+      "language": "en",
+      "itunes_id": 1000803138852,
+      "added_at": "2026-11-23T14:00:41.215717Z"
+    },
     {
       "guid": "Buzzsprout-20211788",
       "title": "Who Is The Most Controversial Billionaire Palmer Luckey",
@@ -21,23 +38,6 @@
       "language": "en",
       "podcastindex_id": 64033534161,
       "added_at": "2026-12-02T14:00:46.148426Z"
-    },
-    {
-      "guid": "b4fd2d7c-e44e-11f1-861a-5b048cae50d6",
-      "title": "Palmer Luckey on War 2.0",
-      "podcast_title": "New York Times Events: Conversations Shaping Markets",
-      "description": "Discover the journalism Times subscribers get daily, free for your first month in The New York Times app.Uploaded 19-11-26Download app: https://nytimes.onelink.me/Xpht/a6wzplraMore from The New York Times Video: http://nytimes.com/video--------Guests: Palmer Luckey; founder of Anduril IndustriesInterviewer: Andrew Ross Sorkin, founder and editor at large of DealBookFilmed live in 2026 at The New York Times DealBook Summit\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/new-york-times-events-conversations-shaping-markets",
-      "audio_url": "https://traffic.megaphone.fm/VG7831578365.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ef/3b/4f/ef3b4f2f-d094-b4fc-4470-3be510c66280/mza_13411234852252014755.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/de/db/57dedbf6-3df7-e618-aed9-b630dc2fe65c/mza_11470894333246340198.jpg/600x600bb.jpg",
-      "collection_id": 6837325032,
-      "duration": 3513,
-      "pub_date": "2026-11-29T22:24:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/palmer-luckey-on-war-2-0/id6837325032?i=1000803138852&uo=4",
-      "language": "en",
-      "itunes_id": 1000803138852,
-      "added_at": "2026-11-23T14:00:41.215717Z"
     },
     {
       "guid": "853efc19-6bf7-40ab-9178-1318727b73b5",
@@ -1115,5 +1115,5 @@
       "language": "en"
     }
   ],
-  "revision": "0b49902a6ae02af189216e02f82ebda2b9e7b2cd89db188de8be51ffbc0aee39"
+  "revision": "c69ff3f88b726dc43ce40ca0e494781c4e744c577b3911940422c15b77e581ce"
 }

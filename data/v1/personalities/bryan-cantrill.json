@@ -4,8 +4,24 @@
   "name": "Bryan Cantrill",
   "title": "Oxide CTO and software engineer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/bryan-cantrill.png?v=a8355a27",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "episodes": [
+    {
+      "guid": "62b1ce29-bcc1-4622-9a86-ce1839f7a918",
+      "title": "People Who Are Really Serious About Packets Should Make Their Own NICs",
+      "podcast_title": "Oxide and Friends",
+      "description": "<p>Alan Kay's famous quip that \"people who are serious about software should make their own hardware\" embodies our disposition toward system design at Oxide -- and now that disposition has led us to develop our own FPGA-based NIC. Oxide engineers Ryan and Katie joined Bryan and Adam to talk about why (and how!) we are building our own NIC -- and the challenges we hit en route to that first glorious ping.</p><p>In addition to <a href=\"https://bsky.app/profile/bcantrill.bsky.social\">Bryan Cantrill</a> and <a href=\"https://bsky.app/profile/ahl.bsky.social\">Adam Leventhal</a>, we were joined by Oxide engineers, Ryan Goodfellow and Katie Lim.</p><p>Previously, on Oxide and Friends:</p><ul><li><a href=\"https://oxide-and-friends.transistor.fm/episodes/flying-blind-with-peter-robison-2022-01-10\">OxF s02e02 - Flying Blind with Peter Robison</a></li><li><a href=\"https://oxide-and-friends.transistor.fm/episodes/transparency-in-hardware-software-interfaces\">OxF s05e07 - Transparency in Hardware/Software Interfaces</a></li></ul><p>Some of the topics we hit on, in the order that we hit them:</p><ul><li><a href=\"https://www.nytimes.com/1996/12/10/science/with-major-math-proof-brute-computers-show-flash-of-reasoning-power.html?unlocked_article_code=1.U1E.QjMY.0ewsnoEN4DTd\">With Major Math Proof, Brute Computers Show Flash of Reasoning Power</a></li><li><a href=\"https://www.npr.org/sections/krulwich/2014/05/08/310818693/did-homer-simpson-actually-solve-fermat-s-last-theorem-take-a-look\">Did Homer Simpson Actually Solve Fermat's Last Theorem?</a></li><li><a href=\"https://youtu.be/cE_EFvZ23EI?t=565\">@9:25</a> <a href=\"https://wearethemutants.com/2017/01/04/the-vietnam-experience-television-commercial-1985/\">Time-Life's \"The Vietnam Experience\" ad</a></li><li>The four NICs of the apocalypse: <a href=\"https://en.wikipedia.org/wiki/Mellanox_Technologies\">Mellanox</a>, <a href=\"https://en.wikipedia.org/wiki/Broadcom\">Broadcom</a>, <a href=\"https://en.wikipedia.org/wiki/Chelsio_Communications\">Chelsio</a>, and <a href=\"https://en.wikipedia.org/wiki/Intel\">Intel</a></li><li><a href=\"https://rfd.shared.oxide.computer/rfd/0068\">RFD 68: Partnership as Shared Values</a></li><li>Chelsio <a href=\"https://www.chelsio.com/terminator-6-asic/\">T6</a> and <a href=\"https://www.chelsio.com/terminator-7-asic/\">T7</a></li><li><a href=\"https://www.amd.com/en/products/data-processing-units/pensando.html\">AMD Pensando</a></li><li><a href=\"https://github.com/oxidecomputer/vw\">oxidecomputer/vw</a>: VHDL workspace tool<ul><li><a href=\"https://github.com/oxidecomputer/vw/blob/main/docs/htcl.md\">vw HTCL docs</a></li></ul></li><li><a href=\"https://github.com/B-Lang-org/bsc\">Bluespec</a></li><li><a href=\"https://github.com/oxidecomputer/quartz\">oxidecomputer/quartz</a></li><li><a href=\"https://github.com/oxidecomputer/progenitor\">Progenitor</a></li><li><a href=\"https://github.com/ahl/codegen-template\">ahl/codegen-template</a>: template for dumping lots of generated code into a single proc macro call</li><li><a href=\"https://www.youtube.com/watch?v=3GZQSwZyoOs\">dtrace.conf(24): Ryan Goodfellow — DTrace + P4</a></li><li><a href=\"https://oxide.computer/careers/fpga-engineer\">Oxide is hiring an FPGA engineer!</a></li></ul><p>If we got something wrong or missed something, please file a PR! Our next show will likely be on Monday at 5p Pacific Time on our Discord server; stay tuned to our Mastodon feeds for details, or <a href=\"https://calendar.google.com/calendar/ical/c_318925f4185aa71c4524d0d6127f31058c9e21f29f017d48a0fca6f564969cd0%40group.calendar.google.com/public/basic.ics\">subscribe to this calendar</a>. We'd love to have you join us, as we always love to hear from new speakers!</p>",
+      "feed_url": "https://feeds.transistor.fm/oxide-and-friends",
+      "audio_url": "https://media.transistor.fm/99a1e968/ed131121.mp3",
+      "artwork_url": "https://img.transistorcdn.com/2Xe8dieaANv-HlgrdQ4u9mjsUQu397Eg8-AWguPDWpg/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9jOTM2/ZDY5YzU5MmMyNzIz/YWVlNTdkNzlkMTFh/MTVkZC5wbmc.jpg",
+      "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg",
+      "duration": 6042,
+      "pub_date": "2026-12-03T15:00:00Z",
+      "episode_url": "https://share.transistor.fm/s/99a1e968",
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-5250129",
+      "added_at": "2026-12-04T14:00:51.524915Z"
+    },
     {
       "guid": "e65f9369-4f24-43ea-8254-61c350a6c5ef",
       "title": "Why this $6B computer company pays everyone the same salary | Bryan Cantrill & Steve Tuck (Oxide)",
@@ -1140,5 +1156,5 @@
       "title": "Oxide and Friends"
     }
   ],
-  "revision": "337b1217ff8967f316ba15c372b6babc2fdb18a90923c4e65e7b235d35b55f29"
+  "revision": "44c320434643d281d16357f2aaf2073a47d5e5a865574c94b5eeedc3ae4719e0"
 }

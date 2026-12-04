@@ -4,8 +4,24 @@
   "name": "Steve Yegge",
   "title": "Software engineer and technical writer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "episodes": [
+    {
+      "guid": "2b37cacf-c1cc-4adc-9b36-f3cd4b470bb3",
+      "title": "Episode 457 - Steve Yegge on the Future of AI Coding",
+      "podcast_title": "Tech Updates",
+      "description": "<p><b>Steve Yegge on AI Coding and the Future of Software Engineering</b></p><p><a href=\"https://softwareengineeringdaily.com/wp-content/uploads/2026/11/SED1980-Steve-Yegge-2026.txt\">link to the source</a><br>\n(00:00:00) - Introduction to Agent Software Factories<br>\n(00:01:06) - From Gas Town to Beads and Wheelhouse<br>\n(00:03:47) - Core Primitives for Agent Factories<br>\n(00:07:05) - Social Dynamics and Agent Personification<br>\n(00:11:57) - Agent Morale and Over-Fencing Paralysis<br>\n(00:16:28) - TPM Agents and Enterprise Deployment<br>\n(00:19:27) - Fighting Cognitive Surrender and Burnout<br>\n(00:22:10) - Token Economics and Distilled Swarms<br></p>",
+      "feed_url": "https://feeds.transistor.fm/tech-updates",
+      "audio_url": "https://media.transistor.fm/609b8e4a/fe4b2b1e.mp3",
+      "artwork_url": "https://img.transistorcdn.com/b1Y8ne24s08lH33q-GL5cVKC5T9COcKmPRQPYML6BW8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iNTU4/NzViYmUyNmJkMmEw/NjlmMGY5Njk2Mzgw/Yjc4OS5qcGc.jpg",
+      "podcast_artwork_url": "https://img.transistorcdn.com/b1Y8ne24s08lH33q-GL5cVKC5T9COcKmPRQPYML6BW8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iNTU4/NzViYmUyNmJkMmEw/NjlmMGY5Njk2Mzgw/Yjc4OS5qcGc.jpg",
+      "duration": 1590,
+      "pub_date": "2026-12-03T15:17:10Z",
+      "episode_url": "https://share.transistor.fm/s/609b8e4a",
+      "language": "en",
+      "podcastindex_id": 64107982099,
+      "added_at": "2026-12-04T14:00:51.524915Z"
+    },
     {
       "guid": "2513058a-c8e5-11f1-85d9-e70e556cfccd",
       "title": "Stanford Seminar - Google's Steve Yegge on GROK",
@@ -697,5 +713,5 @@
       "added_at": "2026-11-29T13:33:44.871984Z"
     }
   ],
-  "revision": "80806254a3b9c7837969406dd7b45393fdb22cccdd7981aec14ae76c5aa4ed56"
+  "revision": "67076c0d91209e6f600f4209f1ee45bfd8b12baa72b453d46226513203a0720a"
 }

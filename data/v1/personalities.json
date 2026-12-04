@@ -92,7 +92,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
       "episode_count": 57,
-      "revision": "0bb7cc4a87da27f54ae70235238df3a242f8080862ca683bc21858008342726f",
+      "revision": "93792b7f605de4b418a55f6896dd97b8a4a74d0fcc80eb2c5fcd880f482be242",
       "handle_entity_id": null
     },
     {
@@ -102,8 +102,8 @@
       "title": "Oxide CTO and software engineer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/bryan-cantrill.png?v=a8355a27",
       "feed_url": "https://podgod.ca/data/v1/personalities/bryan-cantrill.json",
-      "episode_count": 70,
-      "revision": "337b1217ff8967f316ba15c372b6babc2fdb18a90923c4e65e7b235d35b55f29",
+      "episode_count": 71,
+      "revision": "44c320434643d281d16357f2aaf2073a47d5e5a865574c94b5eeedc3ae4719e0",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -160,8 +160,8 @@
       "title": "Software developer and entrepreneur",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
       "feed_url": "https://podgod.ca/data/v1/personalities/david-heinemeier-hansson.json",
-      "episode_count": 36,
-      "revision": "bec6d8c9c98974141135f02eb0958973dbef704fdc4f9bbac6ad5e826d27f990",
+      "episode_count": 37,
+      "revision": "cd7f080b58adffa5d015a8adea004cbfe3b09e31572c0a4b3713be64e430999d",
       "handle_entity_id": null,
       "nickname": "DHH"
     },
@@ -175,7 +175,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
       "feed_url": "https://podgod.ca/data/v1/personalities/demis-hassabis.json",
       "episode_count": 95,
-      "revision": "9a35901c93ec63b3486ebfbafb8a0ff955949e7404507c23a0fbf52c51cd18fe",
+      "revision": "317b7122572f5d32ea58db9eae2c331278dad5470f927434c74844a1fc7f883c",
       "handle_entity_id": null
     },
     {
@@ -189,7 +189,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "revision": "6e3762701208b0e95b82b8193da07cf862286168c3ea3367d51703b1488f7146",
+      "revision": "686a125b0a2bd1d628b78da1ecf7bf4362054a23ad455ac2bd5e5a0959e41753",
       "handle_entity_id": null
     },
     {
@@ -200,7 +200,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
       "feed_url": "https://podgod.ca/data/v1/personalities/ezra-klein.json",
       "episode_count": 100,
-      "revision": "3394bea09845dec39ef624820fbbdd48318bd6883c16583dc85b7f81202d3a03",
+      "revision": "4f28692802b0941720a472dc9c0eda065ef986975c3e1bcae675d9d0fe6cf281",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -221,8 +221,8 @@
       "title": "Godmother of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/fei-fei-li.png?v=cff843d0",
       "feed_url": "https://podgod.ca/data/v1/personalities/fei-fei-li.json",
-      "episode_count": 36,
-      "revision": "5ae8abb988137d2fca41412374d90250360837ced1d21d4a62b193f9b0757d5d",
+      "episode_count": 37,
+      "revision": "86260165d250507bb12c1f92415b93604c7fbd01d5e1a68989f508904aee1f05",
       "handle_entity_id": null
     },
     {
@@ -247,7 +247,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/george-hotz.png?v=f93a4e6c",
       "feed_url": "https://podgod.ca/data/v1/personalities/george-hotz.json",
       "episode_count": 65,
-      "revision": "5fa63e3566ffe800d2793314e6809d62c49f51a360bf5d17aa11256c2b79448c",
+      "revision": "31796b625e8ef60552367b19a70cc57322460f23f3611c9b0ffd59b656ad4aca",
       "handle_entity_id": null
     },
     {
@@ -302,7 +302,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
       "episode_count": 39,
-      "revision": "045629c7ccc964e781b9a400dad3bd8307c8c33091cc08736f4c5f6179dc4701",
+      "revision": "7eb5ecbc0d2cbb68e09e47e8e786694c90e97e071bdb3f3b335a5878c99809f4",
       "handle_entity_id": null
     },
     {
@@ -338,7 +338,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "aa9063e5102a972ef7548790bd2c077e7a5e41dc110a7a0bd13100dd238653ac",
+      "revision": "bbd11308e1529968aeb012c0c26a09aa4a70e0e025729b52dcb2a68591978103",
       "handle_entity_id": null
     },
     {
@@ -407,7 +407,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
       "episode_count": 46,
-      "revision": "094601d9ba8fec2edf942e742610ecfc42949034173c602c57c20c5dee29b30a",
+      "revision": "5af829c4974baf02b96a6331641fb7c0dfb013fd9c37f73f2d3f24c50bbd94ae",
       "handle_entity_id": null
     },
     {
@@ -433,7 +433,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
       "feed_url": "https://podgod.ca/data/v1/personalities/palmer-luckey.json",
       "episode_count": 65,
-      "revision": "0b49902a6ae02af189216e02f82ebda2b9e7b2cd89db188de8be51ffbc0aee39",
+      "revision": "c69ff3f88b726dc43ce40ca0e494781c4e744c577b3911940422c15b77e581ce",
       "handle_entity_id": null
     },
     {
@@ -534,8 +534,8 @@
       "title": "Software engineer and technical writer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
       "feed_url": "https://podgod.ca/data/v1/personalities/steve-yegge.json",
-      "episode_count": 43,
-      "revision": "80806254a3b9c7837969406dd7b45393fdb22cccdd7981aec14ae76c5aa4ed56",
+      "episode_count": 44,
+      "revision": "67076c0d91209e6f600f4209f1ee45bfd8b12baa72b453d46226513203a0720a",
       "handle_entity_id": null
     },
     {

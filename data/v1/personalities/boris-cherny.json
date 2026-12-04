@@ -4,7 +4,7 @@
   "name": "Boris Cherny",
   "title": "Creator of Claude Code",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "episodes": [
     {
       "guid": "4a4eec18-cc4d-11f1-96a5-93bc9e9fad78",
@@ -17,7 +17,7 @@
       "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/02/c9/f2/02c9f21d-3a5b-31e6-04ce-9e1434057515/mza_8005243559396660476.jpg/600x600bb.jpg",
       "collection_id": 6826126224,
       "duration": 2325,
-      "pub_date": "2026-11-29T22:00:00Z",
+      "pub_date": "2026-12-03T21:14:00Z",
       "episode_url": "https://podcasts.apple.com/us/podcast/agent-threads-how-to-ship-like-boris-cherny-ralph-wiggum/id6826126224?i=1000804065019&uo=4",
       "language": "en",
       "itunes_id": 1000804065019,
@@ -954,5 +954,5 @@
       "language": "en"
     }
   ],
-  "revision": "0bb7cc4a87da27f54ae70235238df3a242f8080862ca683bc21858008342726f"
+  "revision": "93792b7f605de4b418a55f6896dd97b8a4a74d0fcc80eb2c5fcd880f482be242"
 }

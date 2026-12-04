@@ -4,8 +4,24 @@
   "name": "George Hotz",
   "title": "Software engineer and hacker",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/george-hotz.png?v=f93a4e6c",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "episodes": [
+    {
+      "guid": "7e418b00-a454-11f1-97c6-e70cd71cc9d3",
+      "title": "AI Los Alamos? + New Realistic AI Avatars",
+      "podcast_title": "AI Explained",
+      "description": "<p>From an AI Los Alamos to the first quasi-realistic AI avatar & and from spies at AGI labs to 'AI consciousness' in 2 years, this was a week of underrated revelations and discussions of AI consciousness, regret over ChatGPT’s precipitous release, and more.<br><br>We’ll see snippets of the debate with George Hotz and Connor Leahy, touching on the three borderline unanswerable questions for our future, and cover an insight from Jan Leike, head of alignment at OpenAI, who did a 3 hour interview with 80,000 hours.<br>I’ll also showcase Palantir’s plans for an AI arms race, and how GPT 5 and Gemini will be recruited for cyber defence. <br><br><a href=\"https://www.patreon.com/AIExplained\">https://www.patreon.com/AIExplained</a><br><br>AI Avatar from HeyGen: <a href=\"https://twitter.com/joshua_xu_/status/1689019874667024384\">https://twitter.com/joshua_xu_/status/1689019874667024384</a><br>Waitlist: <a href=\"https://am8evw00qys.typeform.com/to/wauwjUYP?typeform-source=t.co\">https://am8evw00qys.typeform.com/to/wauwjUYP?typeform-source=t.co</a><br>Dario Amodei Interview on Dwarkesh Patel Lunar Society Podcast: <a href=\"https://www.youtube.com/watch?v=Nlkk3glap_U\">https://www.youtube.com/watch?v=Nlkk3glap_U</a><br>Wired Anthropic Piece: <a href=\"https://www.wired.co.uk/article/the-making-of-the-atomic-bomb-artificial-intelligence\">https://www.wired.co.uk/article/the-making-of-the-atomic-bomb-artificial-intelligence</a><br>White House Announcement: <a href=\"https://www.whitehouse.gov/briefing-room/statements-releases/2023/08/09/biden-harris-administration-launches-artificial-intelligence-cyber-challenge-to-protect-americas-critical-software/?ref=futuretools.io\">https://www.whitehouse.gov/briefing-room/statements-releases/2023/08/09/biden-harris-administration-launches-artificial-intelligence-cyber-challenge-to-protect-americas-critical-software/?ref=futuretools.io</a><br>Sam Altman Bankless Interview: <a href=\"https://www.youtube.com/watch?v=4HFyXYvMwFc\">https://www.youtube.com/watch?v=4HFyXYvMwFc</a><br>Supermarket Chlorine Gas: <a href=\"https://www.theguardian.com/world/2023/aug/10/pak-n-save-savey-meal-bot-ai-app-malfunction-recipes?\">https://www.theguardian.com/world/2023/aug/10/pak-n-save-savey-meal-bot-ai-app-malfunction-recipes?</a><br>Palantir CEO NYT: <a href=\"https://www.nytimes.com/2023/07/25/opinion/karp-palantir-artificial-intelligence.html\">https://www.nytimes.com/2023/07/25/opinion/karp-palantir-artificial-intelligence.html</a><br>Christiano Argument Against Yudkowsky’s List of Lethalities: <a href=\"https://www.lesswrong.com/posts/CoZhXrhpQxpy9xw9y/where-i-agree-and-disagree-with-eliezer\">https://www.lesswrong.com/posts/CoZhXrhpQxpy9xw9y/where-i-agree-and-disagree-with-eliezer</a><br>George Hotz, Connor Leahy Debate, Machine Learning Street Talk: <a href=\"https://www.youtube.com/watch?v=iFUmWho7fBE\">https://www.youtube.com/watch?v=iFUmWho7fBE</a><br>Hogarth Island Article: <a href=\"https://www.ft.com/content/03895dc4-a3b7-481e-95cc-336a524f2ac2\">https://www.ft.com/content/03895dc4-a3b7-481e-95cc-336a524f2ac2</a><br>Los Alamos: <a href=\"https://www.washingtonpost.com/lifestyle/2023/07/19/christopher-nolan-oppenheimer-race/\">https://www.washingtonpost.com/lifestyle/2023/07/19/christopher-nolan-oppenheimer-race/</a><br>SuperAlignment: <a href=\"https://openai.com/blog/introducing-superalignment\">https://openai.com/blog/introducing-superalignment</a><br>Jan Leike Interview, 80,000 Hours: <a href=\"https://80000hours.org/podcast/episodes/jan-leike-superalignment/\">https://80000hours.org/podcast/episodes/jan-leike-superalignment/</a><br>A Bomb Footage HQ: <a href=\"https://www.youtube.com/watch?v=wki4hg9Om-k\">https://www.youtube.com/watch?v=wki4hg9Om-k</a><br><br><a href=\"https://www.patreon.com/AIExplained\">https://www.patreon.com/AIExplained</a> Non-Hype, Free Newsletter: <a href=\"https://signaltonoise.beehiiv.com/\">https://signaltonoise.beehiiv.com/</a></p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://mega",
+      "feed_url": "https://feeds.megaphone.fm/ai-explained",
+      "audio_url": "https://traffic.megaphone.fm/HD6461933942.mp3",
+      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/7e418b00-a454-11f1-97c6-e70cd71cc9d3/image/12fba4ee85ad6c61d6ca77087d2c7f04.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/d5295aee-a44d-11f1-9051-e31366692e94/image/46d6309de52b74fd859ab5892e4deea3.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "duration": 1452,
+      "pub_date": "2026-12-03T23:37:00Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 64130203324,
+      "added_at": "2026-11-18T02:38:20.739306Z"
+    },
     {
       "guid": "d8535738-dc07-44ad-9791-9e6ad6aabead",
       "title": "EP241 | Anthropic 為何自踩煞車？OpenAI 要幫超級 AI 設上限、破解 iPhone 的傳奇駭客認了「AI 比我聰明」",
@@ -21,22 +37,6 @@
       "language": "zh",
       "podcastindex_id": 64024283027,
       "added_at": "2026-12-02T14:00:46.148426Z"
-    },
-    {
-      "guid": "7e418b00-a454-11f1-97c6-e70cd71cc9d3",
-      "title": "AI Los Alamos? + New Realistic AI Avatars",
-      "podcast_title": "AI Explained",
-      "description": "<p>From an AI Los Alamos to the first quasi-realistic AI avatar & and from spies at AGI labs to 'AI consciousness' in 2 years, this was a week of underrated revelations and discussions of AI consciousness, regret over ChatGPT’s precipitous release, and more.<br><br>We’ll see snippets of the debate with George Hotz and Connor Leahy, touching on the three borderline unanswerable questions for our future, and cover an insight from Jan Leike, head of alignment at OpenAI, who did a 3 hour interview with 80,000 hours.<br>I’ll also showcase Palantir’s plans for an AI arms race, and how GPT 5 and Gemini will be recruited for cyber defence. <br><br><a href=\"https://www.patreon.com/AIExplained\">https://www.patreon.com/AIExplained</a><br><br>AI Avatar from HeyGen: <a href=\"https://twitter.com/joshua_xu_/status/1689019874667024384\">https://twitter.com/joshua_xu_/status/1689019874667024384</a><br>Waitlist: <a href=\"https://am8evw00qys.typeform.com/to/wauwjUYP?typeform-source=t.co\">https://am8evw00qys.typeform.com/to/wauwjUYP?typeform-source=t.co</a><br>Dario Amodei Interview on Dwarkesh Patel Lunar Society Podcast: <a href=\"https://www.youtube.com/watch?v=Nlkk3glap_U\">https://www.youtube.com/watch?v=Nlkk3glap_U</a><br>Wired Anthropic Piece: <a href=\"https://www.wired.co.uk/article/the-making-of-the-atomic-bomb-artificial-intelligence\">https://www.wired.co.uk/article/the-making-of-the-atomic-bomb-artificial-intelligence</a><br>White House Announcement: <a href=\"https://www.whitehouse.gov/briefing-room/statements-releases/2023/08/09/biden-harris-administration-launches-artificial-intelligence-cyber-challenge-to-protect-americas-critical-software/?ref=futuretools.io\">https://www.whitehouse.gov/briefing-room/statements-releases/2023/08/09/biden-harris-administration-launches-artificial-intelligence-cyber-challenge-to-protect-americas-critical-software/?ref=futuretools.io</a><br>Sam Altman Bankless Interview: <a href=\"https://www.youtube.com/watch?v=4HFyXYvMwFc\">https://www.youtube.com/watch?v=4HFyXYvMwFc</a><br>Supermarket Chlorine Gas: <a href=\"https://www.theguardian.com/world/2023/aug/10/pak-n-save-savey-meal-bot-ai-app-malfunction-recipes?\">https://www.theguardian.com/world/2023/aug/10/pak-n-save-savey-meal-bot-ai-app-malfunction-recipes?</a><br>Palantir CEO NYT: <a href=\"https://www.nytimes.com/2023/07/25/opinion/karp-palantir-artificial-intelligence.html\">https://www.nytimes.com/2023/07/25/opinion/karp-palantir-artificial-intelligence.html</a><br>Christiano Argument Against Yudkowsky’s List of Lethalities: <a href=\"https://www.lesswrong.com/posts/CoZhXrhpQxpy9xw9y/where-i-agree-and-disagree-with-eliezer\">https://www.lesswrong.com/posts/CoZhXrhpQxpy9xw9y/where-i-agree-and-disagree-with-eliezer</a><br>George Hotz, Connor Leahy Debate, Machine Learning Street Talk: <a href=\"https://www.youtube.com/watch?v=iFUmWho7fBE\">https://www.youtube.com/watch?v=iFUmWho7fBE</a><br>Hogarth Island Article: <a href=\"https://www.ft.com/content/03895dc4-a3b7-481e-95cc-336a524f2ac2\">https://www.ft.com/content/03895dc4-a3b7-481e-95cc-336a524f2ac2</a><br>Los Alamos: <a href=\"https://www.washingtonpost.com/lifestyle/2023/07/19/christopher-nolan-oppenheimer-race/\">https://www.washingtonpost.com/lifestyle/2023/07/19/christopher-nolan-oppenheimer-race/</a><br>SuperAlignment: <a href=\"https://openai.com/blog/introducing-superalignment\">https://openai.com/blog/introducing-superalignment</a><br>Jan Leike Interview, 80,000 Hours: <a href=\"https://80000hours.org/podcast/episodes/jan-leike-superalignment/\">https://80000hours.org/podcast/episodes/jan-leike-superalignment/</a><br>A Bomb Footage HQ: <a href=\"https://www.youtube.com/watch?v=wki4hg9Om-k\">https://www.youtube.com/watch?v=wki4hg9Om-k</a><br><br><a href=\"https://www.patreon.com/AIExplained\">https://www.patreon.com/AIExplained</a> Non-Hype, Free Newsletter: <a href=\"https://signaltonoise.beehiiv.com/\">https://signaltonoise.beehiiv.com/</a></p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://mega",
-      "feed_url": "https://feeds.megaphone.fm/ai-explained",
-      "audio_url": "https://traffic.megaphone.fm/HD6461933942.mp3",
-      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/7e418b00-a454-11f1-97c6-e70cd71cc9d3/image/12fba4ee85ad6c61d6ca77087d2c7f04.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/d5295aee-a44d-11f1-9051-e31366692e94/image/46d6309de52b74fd859ab5892e4deea3.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "duration": 1452,
-      "pub_date": "2026-11-30T17:07:00Z",
-      "episode_url": "",
-      "language": "en",
-      "podcastindex_id": 63893994602,
-      "added_at": "2026-11-18T02:38:20.739306Z"
     },
     {
       "guid": "1255510d21a3c5d691c0ed4195b24fd8e8c0af1d889dd36bae08aeb2a2c5824c",
@@ -1053,5 +1053,5 @@
       "added_at": "2026-11-18T02:38:20.739306Z"
     }
   ],
-  "revision": "5fa63e3566ffe800d2793314e6809d62c49f51a360bf5d17aa11256c2b79448c"
+  "revision": "31796b625e8ef60552367b19a70cc57322460f23f3611c9b0ffd59b656ad4aca"
 }

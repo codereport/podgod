@@ -4,8 +4,25 @@
   "name": "Fei-Fei Li",
   "title": "Godmother of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/fei-fei-li.png?v=cff843d0",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "episodes": [
+    {
+      "guid": "https://jp.giants.best/book/the-worlds-i-see.html",
+      "title": "【要約】私が見てきた世界 ー AIの夜明けを切り開いた科学者の物語 — Fei-Fei Li",
+      "podcast_title": "Giants Library Japan — ビジネス書・名著 徹底解説ポッドキャスト",
+      "description": "AIの夜明けを切り開いた李飛飛氏の回想録。ImageNet誕生の裏側、人間の視覚認知の謎、AI倫理の重要性まで、テクノロジーと人間性の交差点を描く。ビジネスパーソン必読の一冊。 全文テキスト要約はこちら: https://jp.giants.best/book/the-worlds-i-see.html",
+      "feed_url": "https://jp.giants.best/rss.xml",
+      "audio_url": "https://audio.giants.best/jp/books/the-worlds-i-see/full.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a2/b8/d0/a2b8d0f6-b9f8-858b-6d5c-be85262f8796/mza_17723227536017245303.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a2/b8/d0/a2b8d0f6-b9f8-858b-6d5c-be85262f8796/mza_17723227536017245303.jpg/600x600bb.jpg",
+      "collection_id": 6842350810,
+      "duration": null,
+      "pub_date": "2026-12-03T14:16:01Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/%E8%A6%81%E7%B4%84-%E7%A7%81%E3%81%8C%E8%A6%8B%E3%81%A6%E3%81%8D%E3%81%9F%E4%B8%96%E7%95%8C-%E3%83%BC-ai%E3%81%AE%E5%A4%9C%E6%98%8E%E3%81%91%E3%82%92%E5%88%87%E3%82%8A%E9%96%8B%E3%81%84%E3%81%9F%E7%A7%91%E5%AD%A6%E8%80%85%E3%81%AE%E7%89%A9%E8%AA%9E-fei-fei-li/id6842350810?i=1000805484049&uo=4",
+      "language": "ja",
+      "itunes_id": 1000805484049,
+      "added_at": "2026-12-04T14:00:51.524915Z"
+    },
     {
       "guid": "34826d0e-938f-426d-8be5-b51500127760",
       "title": "The Builders: Fei-Fei Li",
@@ -619,5 +636,5 @@
       "language": "en"
     }
   ],
-  "revision": "5ae8abb988137d2fca41412374d90250360837ced1d21d4a62b193f9b0757d5d"
+  "revision": "86260165d250507bb12c1f92415b93604c7fbd01d5e1a68989f508904aee1f05"
 }

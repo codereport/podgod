@@ -4,8 +4,25 @@
   "name": "David Heinemeier Hansson",
   "title": "Software developer and entrepreneur",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "episodes": [
+    {
+      "guid": "https://jp.giants.best/book/remote-office-not-required.html",
+      "title": "【要約】リモートワーク：オフィス不要論と「大人を大人として扱う」働き方革命 — Jason Fried & David Heinemeier Hansson",
+      "podcast_title": "Giants Library Japan — ビジネス書・名著 徹底解説ポッドキャスト",
+      "description": "37signals創業者が説くリモートワークの真髄。オフィスは「中断工場」であり、通勤に年400時間を浪費している。信頼と境界線の再構築で生産性を最大化する具体策を、豊富な事例とフレームワークで解説。日本のビジネスパーソン必読の一冊。 全文テキスト要約はこちら: https://jp.giants.best/book/remote-office-not-required.html",
+      "feed_url": "https://jp.giants.best/rss.xml",
+      "audio_url": "https://audio.giants.best/jp/books/remote-office-not-required/full.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a2/b8/d0/a2b8d0f6-b9f8-858b-6d5c-be85262f8796/mza_17723227536017245303.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a2/b8/d0/a2b8d0f6-b9f8-858b-6d5c-be85262f8796/mza_17723227536017245303.jpg/600x600bb.jpg",
+      "collection_id": 6842350810,
+      "duration": null,
+      "pub_date": "2026-12-03T14:37:14Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/%E8%A6%81%E7%B4%84-%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF-%E3%82%AA%E3%83%95%E3%82%A3%E3%82%B9%E4%B8%8D%E8%A6%81%E8%AB%96%E3%81%A8-%E5%A4%A7%E4%BA%BA%E3%82%92%E5%A4%A7%E4%BA%BA%E3%81%A8%E3%81%97%E3%81%A6%E6%89%B1%E3%81%86-%E5%83%8D%E3%81%8D%E6%96%B9%E9%9D%A9%E5%91%BD-jason-fried-david/id6842350810?i=1000805486557&uo=4",
+      "language": "ja",
+      "itunes_id": 1000805486557,
+      "added_at": "2026-12-04T14:00:51.524915Z"
+    },
     {
       "guid": "2c975f16-1122-406b-81f5-7423aaacc846",
       "title": "DHH's 16-Hour Days: Why AI Is Erasing Software Moats",
@@ -601,5 +618,5 @@
     }
   ],
   "nickname": "DHH",
-  "revision": "bec6d8c9c98974141135f02eb0958973dbef704fdc4f9bbac6ad5e826d27f990"
+  "revision": "cd7f080b58adffa5d015a8adea004cbfe3b09e31572c0a4b3713be64e430999d"
 }
