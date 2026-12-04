@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T15:30:58.080Z",
+  "updatedAt": "2026-12-04T15:34:51.362Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -902,13 +902,13 @@
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/1d/2e/341d2e0c-c000-f4a1-c541-7ce41ad4609b/mza_18315725357465530606.jpg/600x600bb.jpg"
         },
         {
-          "title": "Russ Cox on passing the torch",
-          "podcast_title": "Go Time: Golang, Software Engineering",
-          "episode_url": "https://podcasts.apple.com/us/podcast/russ-cox-on-passing-the-torch/id1120964487?i=1000671689592&uo=4",
-          "audio_url": "https://op3.dev/e/https://cdn.changelog.com/uploads/gotime/333/go-time-333.mp3",
-          "pub_date": "2024-10-03T16:30:00Z",
+          "title": "The new Kona and 70.3 Worlds qualification system with Russ Cox | EP#467",
+          "podcast_title": "That Triathlon Show",
+          "episode_url": "https://podcasts.apple.com/us/podcast/the-new-kona-and-70-3-worlds-qualification-system/id1209821045?i=1000719866862&uo=4",
+          "audio_url": "https://injector.simplecastaudio.com/c49b0edd-c4fc-4053-b426-68d0567a8445/episodes/4347500e-718b-49d7-b6de-14b1072e3297/audio/128/default.mp3?aid=rss_feed&awCollectionId=c49b0edd-c4fc-4053-b426-68d0567a8445&awEpisodeId=4347500e-718b-49d7-b6de-14b1072e3297&feed=RxABNZH0",
+          "pub_date": "2025-07-30T23:05:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/0d/25/86/0d258649-4cfe-2750-6316-dffd9dbe3b8d/mza_5183216603141582042.png/600x600bb.jpg"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a0/53/7b/a0537b7e-22bb-0f4c-ce13-8b85515690c8/mza_9842357023075081546.jpg/600x600bb.jpg"
         }
       ]
     },
