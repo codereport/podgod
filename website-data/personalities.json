@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T03:52:29.397Z",
+  "updatedAt": "2026-12-04T14:19:58.742Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -139,6 +139,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/bryan-cantrill.png?v=a8355a27",
       "episodes": [
         {
+          "title": "People Who Are Really Serious About Packets Should Make Their Own NICs",
+          "podcast_title": "Oxide and Friends",
+          "episode_url": "https://share.transistor.fm/s/99a1e968",
+          "audio_url": "https://media.transistor.fm/99a1e968/ed131121.mp3",
+          "pub_date": "2026-12-03T15:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg"
+        },
+        {
           "title": "Why this $6B computer company pays everyone the same salary | Bryan Cantrill & Steve Tuck (Oxide)",
           "podcast_title": "The Eric Ries Show",
           "episode_url": "https://podcasts.apple.com/us/podcast/why-this-%246b-computer-company-pays-everyone-the-same/id1744818044?i=1000805474948&uo=4",
@@ -146,15 +155,6 @@
           "pub_date": "2026-12-03T13:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/48/fa/f6/48faf60f-012d-1f14-3439-c28e21d15d58/mza_7114072606405145321.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "The Power of the Purse with Libby Cantrill",
-          "podcast_title": "Oxide and Friends",
-          "episode_url": "https://share.transistor.fm/s/65c96e56",
-          "audio_url": "https://media.transistor.fm/65c96e56/2147eae6.mp3",
-          "pub_date": "2026-11-20T15:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg"
         }
       ]
     },
@@ -269,6 +269,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
       "episodes": [
         {
+          "title": "Demis Hassabis On AGI, Advice For Indian Engineers, AI In Gaming and More",
+          "podcast_title": "Varun Mayya",
+          "episode_url": "",
+          "audio_url": "https://traffic.megaphone.fm/VG5277856527.mp3",
+          "pub_date": "2026-12-03T19:20:35Z",
+          "language": "en",
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/4c49a708-b6f7-11f1-ac36-7fc143fd6674/image/3d111637683f8ad4027561a4ec492412.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        },
+        {
           "title": "AI and science with Demis Hassabis | The Royal Society x Nobel Prize",
           "podcast_title": "The Royal Society: Questions That Shape Our Future",
           "episode_url": "",
@@ -276,15 +285,6 @@
           "pub_date": "2026-12-03T02:08:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ededf7a4-cdb7-11f1-8fdd-3fa6bf980c48/image/9d8e4fb84aa09c3b4660290dcf1db089.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-        },
-        {
-          "title": "Demis Hassabis On AGI, Advice For Indian Engineers, AI In Gaming and More",
-          "podcast_title": "Varun Mayya",
-          "episode_url": "",
-          "audio_url": "https://traffic.megaphone.fm/VG5277856527.mp3",
-          "pub_date": "2026-12-01T14:42:34Z",
-          "language": "en",
-          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/4c49a708-b6f7-11f1-ac36-7fc143fd6674/image/3d111637683f8ad4027561a4ec492412.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
       ]
     },
@@ -321,20 +321,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
       "episodes": [
         {
+          "title": "How to Help Hundreds of Billions of Animals",
+          "podcast_title": "The Ezra Klein Show",
+          "episode_url": "https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/aa2d4d63-8bb8-4122-be8d-9264bf671cfc/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=aa2d4d63-8bb8-4122-be8d-9264bf671cfc&feed=82FI35Px",
+          "pub_date": "2026-12-04T10:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+        },
+        {
           "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
           "podcast_title": "The Ezra Klein Show",
           "episode_url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/12dc2262-a68d-4f82-a0bd-9c9a8da1db9f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=12dc2262-a68d-4f82-a0bd-9c9a8da1db9f&feed=82FI35Px",
           "pub_date": "2026-12-01T10:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-        },
-        {
-          "title": "The ‘Everywhere, All at Once’ Cybersecurity Crisis",
-          "podcast_title": "The Ezra Klein Show",
-          "episode_url": "https://www.nytimes.com/2026/11/24/opinion/ezra-klein-podcast-nicole-perlroth.html",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/eac3bd0c-a507-497b-b76a-66b39eb39e43/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=eac3bd0c-a507-497b-b76a-66b39eb39e43&feed=82FI35Px",
-          "pub_date": "2026-11-24T10:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
         }
@@ -581,20 +581,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "episodes": [
         {
-          "title": "Jensen Huang in 2009: The Charlie Rose Interview Before AI Changed the World",
-          "podcast_title": "A Charlie Rose Global Conversation",
-          "episode_url": "https://podcasts.apple.com/us/podcast/jensen-huang-in-2009-the-charlie-rose-interview/id1836001770?i=1000803225520&uo=4",
-          "audio_url": "https://anchor.fm/s/108883b4c/podcast/play/129839664/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F437265219-44100-2-82ccffd5f1c3d.mp3",
-          "pub_date": "2026-11-21T01:08:41Z",
+          "title": "Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee",
+          "podcast_title": "Squawk on the Street",
+          "episode_url": "https://podcasts.apple.com/us/podcast/nvidia-ceo-jensen-huangs-testimony-before-the-senate/id1475116211?i=1000805515055&uo=4",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/e5edae52-a52d-4260-9816-933333d96daa/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=e5edae52-a52d-4260-9816-933333d96daa&feed=GcylmXl7",
+          "pub_date": "2026-12-03T18:07:25Z",
           "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/38/44/46/384446b1-05c9-36de-b095-8a506ca1bdba/mza_14975421925929301829.jpg/600x600bb.jpg"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/a5/f7/52a5f739-0ac1-beac-d3ce-0c54f98d0af7/mza_14484496975303419360.jpg/600x600bb.jpg"
         },
         {
-          "title": "9AM HOUR: AI Trade Pain, Meta and Tesla Slide, Jensen Huang Interview 10/22/26",
+          "title": "Nvidia CEO Jensen Huang Testifies in Front of Senate Banking Committee",
           "podcast_title": "Squawk on the Street",
-          "episode_url": "https://podcasts.apple.com/us/podcast/9am-hour-ai-trade-pain-meta-and-tesla-slide-jensen/id1475116211?i=1000797630328&uo=4",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/c34b928a-0f6e-410b-bece-b27c20569898/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=c34b928a-0f6e-410b-bece-b27c20569898&feed=GcylmXl7",
-          "pub_date": "2026-10-22T14:45:18Z",
+          "episode_url": "https://podcasts.apple.com/us/podcast/nvidia-ceo-jensen-huang-testifies-in-front-of-senate/id1475116211?i=1000805503064&uo=4",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/964fe17a-5c56-4653-ba5b-a6794cc7e34d/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=964fe17a-5c56-4653-ba5b-a6794cc7e34d&feed=GcylmXl7",
+          "pub_date": "2026-12-03T16:41:42Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/a5/f7/52a5f739-0ac1-beac-d3ce-0c54f98d0af7/mza_14484496975303419360.jpg/600x600bb.jpg"
         }
@@ -793,7 +793,7 @@
           "podcast_title": "New York Times Events: Conversations Shaping Markets",
           "episode_url": "https://podcasts.apple.com/us/podcast/palmer-luckey-on-war-2-0/id6837325032?i=1000803138852&uo=4",
           "audio_url": "https://traffic.megaphone.fm/VG7831578365.mp3",
-          "pub_date": "2026-11-29T22:24:00Z",
+          "pub_date": "2026-12-04T03:12:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/de/db/57dedbf6-3df7-e618-aed9-b630dc2fe65c/mza_11470894333246340198.jpg/600x600bb.jpg"
         },
@@ -904,11 +904,11 @@
         {
           "title": "Russ Cox on passing the torch",
           "podcast_title": "Go Time: Golang, Software Engineering",
-          "episode_url": "https://changelog.com/gotime/333",
+          "episode_url": "https://podcasts.apple.com/us/podcast/russ-cox-on-passing-the-torch/id1120964487?i=1000671689592&uo=4",
           "audio_url": "https://op3.dev/e/https://cdn.changelog.com/uploads/gotime/333/go-time-333.mp3",
-          "pub_date": "2024-10-03T16:30:00.000Z",
+          "pub_date": "2024-10-03T16:30:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://cdn.changelog.com/uploads/covers/go-time-original.png?v=63725770357"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/0d/25/86/0d258649-4cfe-2750-6316-dffd9dbe3b8d/mza_5183216603141582042.png/600x600bb.jpg"
         }
       ]
     },
@@ -997,6 +997,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
       "episodes": [
         {
+          "title": "Episode 457 - Steve Yegge on the Future of AI Coding",
+          "podcast_title": "Tech Updates",
+          "episode_url": "https://share.transistor.fm/s/609b8e4a",
+          "audio_url": "https://media.transistor.fm/609b8e4a/fe4b2b1e.mp3",
+          "pub_date": "2026-12-03T15:17:10Z",
+          "language": "en",
+          "podcast_artwork_url": "https://img.transistorcdn.com/b1Y8ne24s08lH33q-GL5cVKC5T9COcKmPRQPYML6BW8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iNTU4/NzViYmUyNmJkMmEw/NjlmMGY5Njk2Mzgw/Yjc4OS5qcGc.jpg"
+        },
+        {
           "title": "Stanford Seminar - Google's Steve Yegge on GROK",
           "podcast_title": "Stanford Online: University Courses & Lectures",
           "episode_url": "",
@@ -1004,15 +1013,6 @@
           "pub_date": "2026-11-28T13:32:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/39f9eff2-c6e9-11f1-8e41-afbb4b8ca458/image/6343bba7b1364ccd31cfb1ec731e718b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-        },
-        {
-          "title": "#57 - Steve Yegge",
-          "podcast_title": "CSI Chat",
-          "episode_url": "https://csichat.podbean.com/e/57-steve-yegge/",
-          "audio_url": "https://mcdn.podbean.com/mf/web/abkd49ufduxiq4as/Steve_Yegge_Chat_-_Finalamqek.mp3",
-          "pub_date": "2026-11-24T11:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://pbcdn1.podbean.com/imglogo/image-logo/17571052/Final.jpg"
         }
       ]
     },
