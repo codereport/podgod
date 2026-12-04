@@ -281,6 +281,17 @@
       ]
     },
     {
+      "id": "herb-sutter",
+      "name": "Herb Sutter",
+      "aliases": [],
+      "title": "Software architect and C++ expert",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/herb-sutter.png?v=8a7a91f1",
+      "feed_url": "https://podgod.ca/data/v1/personalities/herb-sutter.json",
+      "episode_count": 3,
+      "revision": "e61d0c4cf2523fdb7319f810d86ba5e0dcb9984148012a4d03bf73cb976c8876",
+      "handle_entity_id": null
+    },
+    {
       "id": "ilya-sutskever",
       "name": "Ilya Sutskever",
       "aliases": [
