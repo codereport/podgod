@@ -462,6 +462,17 @@
       "handle_entity_id": null
     },
     {
+      "id": "russ-cox",
+      "name": "Russ Cox",
+      "aliases": [],
+      "title": "Google software engineer",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/russ-cox.png?v=b22f2485",
+      "feed_url": "https://podgod.ca/data/v1/personalities/russ-cox.json",
+      "episode_count": 6,
+      "revision": "3358c868bba79e26dff1836db9f60635fdb3ee6daa159210652fd78cc3780d7c",
+      "handle_entity_id": null
+    },
+    {
       "id": "sean-parent",
       "name": "Sean Parent",
       "aliases": [
