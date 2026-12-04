@@ -582,6 +582,24 @@
       ]
     },
     {
+      "id": "russ-cox",
+      "name": "Russ Cox",
+      "aliases": [],
+      "title": "Google software engineer",
+      "queries": [
+        "Russ Cox"
+      ],
+      "review_pending": true,
+      "potentially_common_name": true,
+      "required_context_keywords": [
+        "golang",
+        "go lang",
+        "programming",
+        "software",
+        "engineer"
+      ]
+    },
+    {
       "id": "sean-parent",
       "name": "Sean Parent",
       "aliases": [

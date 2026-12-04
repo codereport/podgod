@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "russ-cox",
+  "name": "Russ Cox",
+  "title": "Google software engineer",
+  "artwork_url": "https://podgod.ca/data/v1/personalities/art/russ-cox.png?v=b22f2485",
+  "updatedAt": "2026-12-04",
+  "episodes": [
+    {
+      "guid": "acmbytecast.podbean.com/6303bb04-a211-3722-aea1-4a5c65ec155b",
+      "title": "Russ Cox - Episode 78",
+      "podcast_title": "ACM ByteCast",
+      "description": "In this episode of ACM ByteCast, Bruke Kifle hosts Russ Cox, Distinguished Engineer at Google. Previously, he was the Go language technical lead at Google, where he led the development of Go for more than a decade, with a particular focus on improving the security and reliability of using software dependencies. With Jeff Dean, he created Google Code Search, which let developers grep the world's public source code. He also worked for many years on the Plan 9 operating system from Bell Labs and holds degrees from Harvard and MIT. Russ is a member of the ACM Queue Editorial Board.\n\nIn the interview, Russ details his journey from the Commodore 64 to Bell Labs, where he met Rob Pike (a co-designer of Go) and contributed to Plan 9 working alongside other legendary figures. Russ shares lessons learned while working on Google Code Search (a highly complex C++ program) and how that informed his later approach to the development and evolution of Go. They delve into the role of Go in the AI era and the future of computing. Russ also discusses the open-source community and collaboration around Go, touches on mentorship and leadership, and offers advice for aspiring builders.",
+      "feed_url": "https://feed.podbean.com/acmbytecast/feed.xml",
+      "audio_url": "https://mcdn.podbean.com/mf/web/j6sk9vre3mv44g4g/ACM_Bytecast_-_Episode_77_-_Russ_Cox_-_Mix7s6lp.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/1d/2e/341d2e0c-c000-f4a1-c541-7ce41ad4609b/mza_18315725357465530606.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/1d/2e/341d2e0c-c000-f4a1-c541-7ce41ad4609b/mza_18315725357465530606.jpg/600x600bb.jpg",
+      "collection_id": 1510829794,
+      "duration": 2710,
+      "pub_date": "2025-12-02T20:30:27Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/russ-cox-episode-78/id1510829794?i=1000739370906&uo=4",
+      "language": "en",
+      "itunes_id": 1000739370906,
+      "added_at": "2026-12-04T02:54:25.364811Z"
+    },
+    {
+      "guid": "2186b270-48d2-41c6-adff-da5aea47437a",
+      "title": "Creating Go with Russ Cox (Google) - S04E03",
+      "podcast_title": "Console DevTools",
+      "description": "In this episode, we speak with Russ Cox, distinguished engineer and Go programming language tech lead at Google. We discuss the original motivations for Go, the principles behind the language design, what other projects can learn from how Go manages its open-source community, and what Russ would change about Go if he started again. Russ also talks about the telemetry proposal, the involvement of Google in this, and what the Go team learned from a previous alias proposal.\nHosted by David Mytton (Console) and Jean Yang (Akita Software).\nThings mentioned:\nPlanetScale\"Rust vs. Go: Why They’re Better Together\"Proposing Changes to GoGopherCon\"The Go Programming Language and Environment\"\"Surviving Software Dependencies\"Dick SitesUnderstanding Software Dynamics“Stanford Seminar - Making the Invisible Visible: Observing Complex Software Dynamics”MacBook ProMac miniThinkPad X1 with Linux“A Tour of the Acme Editor”The Web is a Customer Service Medium \nABOUT RUSS COX.\nRuss Cox has been working on the programming language Go at Google since 2008 and is currently the Go project lead. He joined Google directly after completing his Ph.D. in Electrical Engineering and Computer Science at MIT. From the early days of Go when he was part of a small team, he has played a significant role in the development and success of the programming language.\n \nHighlights:\n[Russ Cox]: All the Go code in the world was in one source repository, which meant that if we did want to make some sort of major change to the way things looked or even sometimes the way things worked, we knew where all the code was that had to be updated. There were a couple of times when we were going to change something syntactically, and we thought we knew what it was going to be and how to implement it, and we said, “Well, let's go see what it looks like.” We’d get everyone to just sort of crowd around one computer, usually mine. I'd open up an editor and open up literally every single file, Go source file, in the world, then just do some global search and replace kind of things in the editor. They'd watch the files changing on the screen, and everyone would be like, “Oh, yes. That looks good.” We read it all out and [would] go back to our desks.\n— [0:06:49 - 0:07:28]\n \n[Russ Cox]: We just discovered that for the last six releases, we had this kind of bug where you couldn't actually build a Go program without an Xcode installed, totally unintended, and no one noticed. If we had any sort of telemetry or tracking of what is the build cache hit rate on things like the standard library? — Which is a continual thing that we actually do run into problems with. — What’s the hit rate on the build cache? If we knew that when we looked at how it was going and then after a new release came out, and all of a sudden, it was much closer to 0 than 100, all of a sudden, you would say, “Oh, I wonder why,” and you would look into that. But without that kind of visibility, we just can't. So telemetry really is about how do we get the information that makes us better as software developers.\n— [0:28:43 - 0:29:25]\n\nLet us know what you think on Twitter:\nhttps://twitter.com/consoledotdev\nhttps://twitter.com/davidmytton\nhttps://twitter.com/jeanqasaur\nOr by email: hello@console.dev\nAbout Console\nConsole is the place developers go to find the best tools. Our weekly newsletter picks out the most interesting tools and new releases. We keep track of everything - dev tools, devops, cloud, and APIs - so you don’t have to. \nSign up for free at: https://console.dev",
+      "feed_url": "https://feeds.simplecast.com/T80CJwln",
+      "audio_url": "https://cdn.simplecast.com/audio/10488ddf-3ca4-4300-9391-c2967d806334/episodes/ab716a24-2911-4353-a3e6-2f0feb3cb189/audio/f25d60af-a6aa-4136-9942-dd0868227299/default_tc.mp3?aid=rss_feed&feed=T80CJwln",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ca/b4/f9/cab4f913-e889-e6b0-e6a4-2326ce395996/mza_6814124132686897365.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/ca/b4/f9/cab4f913-e889-e6b0-e6a4-2326ce395996/mza_6814124132686897365.jpg/600x600bb.jpg",
+      "collection_id": 1572448316,
+      "duration": 2202,
+      "pub_date": "2023-05-11T06:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/creating-go-with-russ-cox-google-s04e03/id1572448316?i=1000612589413&uo=4",
+      "language": "en",
+      "itunes_id": 1000612589413,
+      "added_at": "2026-12-04T02:54:25.364811Z"
+    }
+  ],
+  "revision": "b6bb8664f302b8211fb4c7e0b2016e632bb2e8bec8d04dfecdc89ff46ecb74d4"
+}
