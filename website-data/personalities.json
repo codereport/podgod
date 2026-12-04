@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T03:07:38.414Z",
+  "updatedAt": "2026-12-04T03:51:43.737Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -467,6 +467,32 @@
           "pub_date": "2026-11-16T16:58:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/30ed2f4e-54dd-11ef-ba13-9fdd3ef43b1c/image/58ee851ae035103237cd3bb54b2e9464.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        }
+      ]
+    },
+    {
+      "id": "herb-sutter",
+      "name": "Herb Sutter",
+      "title": "Software architect and C++ expert",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/herb-sutter.png?v=8a7a91f1",
+      "episodes": [
+        {
+          "title": "Reflection and C++26, with Herb Sutter",
+          "podcast_title": "CppCast",
+          "episode_url": "https://podcasts.apple.com/us/podcast/reflection-and-c-26-with-herb-sutter/id968703120?i=1000731211875&uo=4",
+          "audio_url": "https://media.transistor.fm/b62733f1/1b2bce39.mp3",
+          "pub_date": "2025-10-10T09:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/da/04/a3/da04a307-7f9f-3d54-bbe5-1400b05d08e0/mza_8853287469466113927.png/600x600bb.jpg"
+        },
+        {
+          "title": "Rust and C++ with Steve Klabnik and Herb Sutter",
+          "podcast_title": "Software Engineering Daily",
+          "episode_url": "https://softwareengineeringdaily.com/podcasts/rust-vs-c-with-steve-klabnik-herb-sutter/",
+          "audio_url": "https://media.transistor.fm/88d6aea0/42d123b5.mp3",
+          "pub_date": "2024-10-23T09:00:36.000Z",
+          "language": "en",
+          "podcast_artwork_url": "https://softwareengineeringdaily.com/wp-content/uploads/2026/07/sed_logo_2026.png"
         }
       ]
     },
