@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T14:19:58.742Z",
+  "updatedAt": "2026-12-04T15:30:58.080Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -997,15 +997,6 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
       "episodes": [
         {
-          "title": "Episode 457 - Steve Yegge on the Future of AI Coding",
-          "podcast_title": "Tech Updates",
-          "episode_url": "https://share.transistor.fm/s/609b8e4a",
-          "audio_url": "https://media.transistor.fm/609b8e4a/fe4b2b1e.mp3",
-          "pub_date": "2026-12-03T15:17:10Z",
-          "language": "en",
-          "podcast_artwork_url": "https://img.transistorcdn.com/b1Y8ne24s08lH33q-GL5cVKC5T9COcKmPRQPYML6BW8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iNTU4/NzViYmUyNmJkMmEw/NjlmMGY5Njk2Mzgw/Yjc4OS5qcGc.jpg"
-        },
-        {
           "title": "Stanford Seminar - Google's Steve Yegge on GROK",
           "podcast_title": "Stanford Online: University Courses & Lectures",
           "episode_url": "",
@@ -1013,6 +1004,15 @@
           "pub_date": "2026-11-28T13:32:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/39f9eff2-c6e9-11f1-8e41-afbb4b8ca458/image/6343bba7b1364ccd31cfb1ec731e718b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        },
+        {
+          "title": "#57 - Steve Yegge",
+          "podcast_title": "CSI Chat",
+          "episode_url": "https://csichat.podbean.com/e/57-steve-yegge/",
+          "audio_url": "https://mcdn.podbean.com/mf/web/abkd49ufduxiq4as/Steve_Yegge_Chat_-_Finalamqek.mp3",
+          "pub_date": "2026-11-24T11:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://pbcdn1.podbean.com/imglogo/image-logo/17571052/Final.jpg"
         }
       ]
     },
