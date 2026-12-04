@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T03:51:43.737Z",
+  "updatedAt": "2026-12-04T03:52:29.397Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -874,6 +874,15 @@
           "pub_date": "2023-08-19T05:02:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/43/10/1f/43101ff8-c74b-6e36-053d-99d2e58c2777/mza_6719572136038058397.jpg/600x600bb.jpg"
+        },
+        {
+          "title": "Creating the Go programming language",
+          "podcast_title": "Go Time: Golang, Software Engineering",
+          "episode_url": "https://changelog.com/gotime/100",
+          "audio_url": "https://op3.dev/e/https://cdn.changelog.com/uploads/gotime/100/go-time-100.mp3",
+          "pub_date": "2019-09-25T19:00:00.000Z",
+          "language": "en",
+          "podcast_artwork_url": "https://cdn.changelog.com/uploads/covers/go-time-original.png?v=63725770357"
         }
       ]
     },
