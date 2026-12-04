@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "herb-sutter",
+  "name": "Herb Sutter",
+  "title": "Software architect and C++ expert",
+  "artwork_url": "https://podgod.ca/data/v1/personalities/art/herb-sutter.png?v=8a7a91f1",
+  "updatedAt": "2026-12-04",
+  "episodes": [
+    {
+      "guid": "feee2a8e-b7a8-4258-8821-95c928cb67e4",
+      "title": "Herb Sutter blames Stroustrup for C++26",
+      "podcast_title": "HN Digest",
+      "description": "Herb Sutter argues that Bjarne Stroustrup's opposition to contracts sank the C++26 vote, and Apple reportedly trims some engineers' daily AI budgets. Plus Paul Ford on the web as an app platform, a prize-winning paper on declarative dragging, and a 2016 paper on the Gordon Gekko effect.\nWhen a language's creator and its owners strongly disagree (HN discussion)Apple capped engineers at a $200 daily AI budget (HN discussion)The Web Is More Than Enough, by Paul Ford (HN discussion)Declarative Dragging (HN discussion)The Gordon Gekko effect: The role of culture in the financial industry (HN discussion)Chapters:(00:00) Intro(00:44) 1. When a language's creator and its owners strongly disagree(02:13) 1. When a language's creator and its owners strongly disagree: HN comments(03:51) 2. Apple capped engineers at a $200 daily AI budget(04:54) 2. Apple capped engineers at a $200 daily AI budget: HN comments(05:49) 3. The Web Is More Than Enough, by Paul Ford(07:11) 3. The Web Is More Than Enough, by Paul Ford: HN comments(08:05) 4. Declarative Dragging(09:13) 4. Declarative Dragging: HN comments(09:59) 5. The Gordon Gekko effect: The role of culture in the financial industry(11:24) 5. The Gordon Gekko effect: The role of culture in the financial industry: HN comments(12:24) Wrap-up",
+      "feed_url": "https://podcast.xzis.me/hn-digest/feed.xml",
+      "audio_url": "https://podcast.xzis.me/hn-digest/2026-11-09/episode.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fb/95/35/fb9535aa-c5a7-c54c-33f6-97b9fbdba8c4/mza_17637115235384009370.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fb/95/35/fb9535aa-c5a7-c54c-33f6-97b9fbdba8c4/mza_17637115235384009370.jpg/600x600bb.jpg",
+      "collection_id": 6818676866,
+      "duration": 795,
+      "pub_date": "2026-11-09T09:32:58Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/herb-sutter-blames-stroustrup-for-c-26/id6818676866?i=1000800733578&uo=4",
+      "language": "en",
+      "itunes_id": 1000800733578,
+      "added_at": "2026-12-04T03:06:49.590603Z"
+    },
+    {
+      "guid": "5d59cc50-b554-496b-987e-485c241f5e4b",
+      "title": "Reflection and C++26, with Herb Sutter",
+      "podcast_title": "CppCast",
+      "description": "Phil and Timur are joined by Herb Sutter to catch up on what's going in to C++26 which, let's be honest, is dominated by reflection.\n        News\n\nCLion now has a constexpr debugger \n\"CMake for complex projects\" - tutorial:\nPart one\nPart two\n\n\nSafe C++ proposal is not being continued\nEpisode with Sean Baxter\n\nLinks\n\nHerb's Reflection talk at CppCon 2025\nHerb's Contract's talk at CppCon 2025",
+      "feed_url": "https://cppcast.com/feed.rss",
+      "audio_url": "https://media.transistor.fm/b62733f1/1b2bce39.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/da/04/a3/da04a307-7f9f-3d54-bbe5-1400b05d08e0/mza_8853287469466113927.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/da/04/a3/da04a307-7f9f-3d54-bbe5-1400b05d08e0/mza_8853287469466113927.png/600x600bb.jpg",
+      "collection_id": 968703120,
+      "duration": 3792,
+      "pub_date": "2025-10-10T09:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/reflection-and-c-26-with-herb-sutter/id968703120?i=1000731211875&uo=4",
+      "language": "en",
+      "itunes_id": 1000731211875,
+      "added_at": "2026-12-04T03:06:49.590603Z"
+    },
+    {
+      "guid": "67b50058-83c4-4136-a3ea-3186340f4d33",
+      "title": "Cpp2, with Herb Sutter",
+      "podcast_title": "CppCast",
+      "description": "Herb Sutter joins Phil and Timur. We catch up on the news about LLVM 16 being released, a new book on initialisation in C++ and a couple of new user groups. Then we talk to Herb about his new language/ alternate syntax, Cpp2, which compiles down to C++ in much the same way that C with Classes compiled down to C.\n        News\n\nLLVM 16.0.0 released\n\"C++ initialisation story\" - a new book by Bartlomiej Filipek\nNew user group forming in Prague - Miloš Anđelković\nNew user group forming in Helsinki - Timur Doumler\n\nLinks\n\nCppFront - the compiler for Cpp2\n\"Can C++ be 10x Simpler & Safer?\" - Herb's CppCon keynote introducing Cpp2 and CppFront",
+      "feed_url": "https://cppcast.com/feed.rss",
+      "audio_url": "https://media.transistor.fm/b70d53c7/b9cda7af.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/da/04/a3/da04a307-7f9f-3d54-bbe5-1400b05d08e0/mza_8853287469466113927.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/da/04/a3/da04a307-7f9f-3d54-bbe5-1400b05d08e0/mza_8853287469466113927.png/600x600bb.jpg",
+      "collection_id": 968703120,
+      "duration": 4225,
+      "pub_date": "2023-03-31T08:30:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/cpp2-with-herb-sutter/id968703120?i=1000610199072&uo=4",
+      "language": "en",
+      "itunes_id": 1000610199072,
+      "added_at": "2026-12-04T03:06:49.590603Z"
+    }
+  ],
+  "revision": "e61d0c4cf2523fdb7319f810d86ba5e0dcb9984148012a4d03bf73cb976c8876"
+}

@@ -369,6 +369,23 @@
       ]
     },
     {
+      "id": "herb-sutter",
+      "name": "Herb Sutter",
+      "aliases": [],
+      "title": "Software architect and C++ expert",
+      "queries": [
+        "Herb Sutter"
+      ],
+      "review_pending": true,
+      "potentially_common_name": true,
+      "required_context_keywords": [
+        "c++",
+        "software",
+        "engineer",
+        "programmer"
+      ]
+    },
+    {
       "id": "ilya-sutskever",
       "name": "Ilya Sutskever",
       "aliases": [
