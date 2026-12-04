@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T02:58:33.549Z",
+  "updatedAt": "2026-12-04T03:04:03.152Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -848,6 +848,32 @@
           "pub_date": "2023-08-19T05:02:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/43/10/1f/43101ff8-c74b-6e36-053d-99d2e58c2777/mza_6719572136038058397.jpg/600x600bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "russ-cox",
+      "name": "Russ Cox",
+      "title": "Google software engineer",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/russ-cox.png?v=b22f2485",
+      "episodes": [
+        {
+          "title": "Russ Cox - Episode 78",
+          "podcast_title": "ACM ByteCast",
+          "episode_url": "https://podcasts.apple.com/us/podcast/russ-cox-episode-78/id1510829794?i=1000739370906&uo=4",
+          "audio_url": "https://mcdn.podbean.com/mf/web/j6sk9vre3mv44g4g/ACM_Bytecast_-_Episode_77_-_Russ_Cox_-_Mix7s6lp.mp3",
+          "pub_date": "2025-12-02T20:30:27Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/1d/2e/341d2e0c-c000-f4a1-c541-7ce41ad4609b/mza_18315725357465530606.jpg/600x600bb.jpg"
+        },
+        {
+          "title": "Russ Cox on passing the torch",
+          "podcast_title": "Go Time: Golang, Software Engineering",
+          "episode_url": "https://changelog.com/gotime/333",
+          "audio_url": "https://op3.dev/e/https://cdn.changelog.com/uploads/gotime/333/go-time-333.mp3",
+          "pub_date": "2024-10-03T16:30:00.000Z",
+          "language": "en",
+          "podcast_artwork_url": "https://cdn.changelog.com/uploads/covers/go-time-original.png?v=63725770357"
         }
       ]
     },
