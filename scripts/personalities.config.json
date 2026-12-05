@@ -616,6 +616,25 @@
       ]
     },
     {
+      "id": "ryan-montgomery",
+      "name": "Ryan Montgomery",
+      "aliases": [],
+      "title": "Co-Founder of Pentester.com & CTO of Sentinel Foundation",
+      "queries": [
+        "Ryan Montgomery"
+      ],
+      "review_pending": true,
+      "potentially_common_name": true,
+      "required_context_keywords": [
+        "hacker",
+        "pentester",
+        "boca",
+        "sentinel",
+        "software",
+        "pentester.com"
+      ]
+    },
+    {
       "id": "sean-parent",
       "name": "Sean Parent",
       "aliases": [
