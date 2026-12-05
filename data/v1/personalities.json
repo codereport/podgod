@@ -484,6 +484,17 @@
       "handle_entity_id": null
     },
     {
+      "id": "ryan-montgomery",
+      "name": "Ryan Montgomery",
+      "aliases": [],
+      "title": "Co-Founder of Pentester.com & CTO of Sentinel Foundation",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/ryan-montgomery.png?v=15542457",
+      "feed_url": "https://podgod.ca/data/v1/personalities/ryan-montgomery.json",
+      "episode_count": 9,
+      "revision": "66f37b6520f29c6e3042d461b45abb8432cdb02160ad98b7e9ebc59a69586935",
+      "handle_entity_id": null
+    },
+    {
       "id": "sean-parent",
       "name": "Sean Parent",
       "aliases": [
