@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "languages": [
     "ca",
     "cs",
@@ -92,7 +92,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
       "episode_count": 57,
-      "revision": "93792b7f605de4b418a55f6896dd97b8a4a74d0fcc80eb2c5fcd880f482be242",
+      "revision": "4619454556e4849a0dfd6e29b0c8e026296aecef58d6947e961b5d9fd9387bb3",
       "handle_entity_id": null
     },
     {
@@ -175,7 +175,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
       "feed_url": "https://podgod.ca/data/v1/personalities/demis-hassabis.json",
       "episode_count": 95,
-      "revision": "65788378e4486462daad3dddfbde9983c12dc321fa882fdb616877124907f37e",
+      "revision": "0b6ea6412427cfa42d6e6c5ea8801bb063a6a46464c964e5c0e8d7ae2cc7b850",
       "handle_entity_id": null
     },
     {
@@ -302,7 +302,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
       "episode_count": 39,
-      "revision": "c6e003344887e190b47f00ff48d7c8adfe25be2bf1c10f16430f472b79b0742b",
+      "revision": "1c8ede3389cbfc976159007550e9e98409ee946898635ec1ff865cb779fd4cf8",
       "handle_entity_id": null
     },
     {
@@ -527,8 +527,8 @@
       "title": "Stand-up comedian and podcaster",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "feed_url": "https://podgod.ca/data/v1/personalities/stavros-halkias.json",
-      "episode_count": 243,
-      "revision": "f3fe572393735b5e9011be762f749b06a9cedd900eeebeb2fb1276782207b8da",
+      "episode_count": 244,
+      "revision": "07b05659ccd6adbc3fc6d2e31dd8a2a3d66be182dd359ac9c9a7b994b4d39033",
       "handle_entity_id": null,
       "nickname": "Stavvy",
       "hosted_podcasts": [
@@ -546,7 +546,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
       "feed_url": "https://podgod.ca/data/v1/personalities/steve-yegge.json",
       "episode_count": 44,
-      "revision": "67076c0d91209e6f600f4209f1ee45bfd8b12baa72b453d46226513203a0720a",
+      "revision": "2c0c5217eeabf8f7e6363392a018358c75ed4c20071fa5dbe9b45edd57735a26",
       "handle_entity_id": null
     },
     {
@@ -557,7 +557,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
       "feed_url": "https://podgod.ca/data/v1/personalities/sundar-pichai.json",
       "episode_count": 44,
-      "revision": "87728179e08c64e72b3986dbd459f3d76d1f08084a6df63d142e9f1875f0544a",
+      "revision": "210045a087889eb0ea5d479a9bf1b80caf3411646fcfa973f95754e4a34b4473",
       "handle_entity_id": null
     },
     {

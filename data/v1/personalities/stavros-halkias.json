@@ -4,8 +4,25 @@
   "name": "Stavros Halkias",
   "title": "Stand-up comedian and podcaster",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "episodes": [
+    {
+      "guid": "6b149ac02ca6f8985615205f",
+      "title": "The Bam Margera and Stavros Halkias Situation Just Got Weirder",
+      "podcast_title": "The Arena of Ideas",
+      "description": "RIP Don Vito\nPatreon: https://patreon.com/thearenaofideas\n Hosted on Acast. See acast.com/privacy for more information.",
+      "feed_url": "https://feeds.acast.com/public/shows/65e9348443c1bc001611e8c9",
+      "audio_url": "https://sphinx.acast.com/p/open/s/65e9348443c1bc001611e8c9/e/6b149ac02ca6f8985615205f/media.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/30/de/9b30debe-13b5-ec7c-36a8-11183957fa1c/mza_13349490613058200624.jpeg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/30/de/9b30debe-13b5-ec7c-36a8-11183957fa1c/mza_13349490613058200624.jpeg/600x600bb.jpg",
+      "collection_id": 1734740512,
+      "duration": 7406,
+      "pub_date": "2026-12-05T23:14:08Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/the-bam-margera-and-stavros-halkias-situation-just/id1734740512?i=1000805929332&uo=4",
+      "language": "en",
+      "itunes_id": 1000805929332,
+      "added_at": "2026-12-06T14:00:45.866265Z"
+    },
     {
       "guid": "170c2797-204e-488c-855d-8263b3258140",
       "title": "Bonus #209 - Live Call Show Vol. 47 [PATREON PREVIEW]",
@@ -2314,7 +2331,7 @@
       "feed_url": "https://feeds.megaphone.fm/welcometotalktown",
       "audio_url": "https://traffic.megaphone.fm/NICL2131231289.mp3?updated=1761785093",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/df/0d/bf/df0dbf4b-0e78-a0e9-7f15-f192a5896722/mza_16694544666830115043.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/17/b7/2f/17b72f90-4106-c829-9982-f96c841549dd/mza_1950147586687198367.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/c4/91/54c491a9-3ab9-b721-0d1b-137ce908c078/mza_12947736403903053135.jpg/600x600bb.jpg",
       "collection_id": 1769416002,
       "duration": 3876,
       "pub_date": "2025-10-29T07:00:00Z",
@@ -3960,5 +3977,5 @@
       "title": "Stavvy's World"
     }
   ],
-  "revision": "f3fe572393735b5e9011be762f749b06a9cedd900eeebeb2fb1276782207b8da"
+  "revision": "07b05659ccd6adbc3fc6d2e31dd8a2a3d66be182dd359ac9c9a7b994b4d39033"
 }

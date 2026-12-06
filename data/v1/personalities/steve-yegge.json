@@ -4,8 +4,24 @@
   "name": "Steve Yegge",
   "title": "Software engineer and technical writer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "episodes": [
+    {
+      "guid": "2513058a-c8e5-11f1-85d9-e70e556cfccd",
+      "title": "Stanford Seminar - Google's Steve Yegge on GROK",
+      "podcast_title": "Stanford Online: University Courses & Lectures",
+      "description": "<p>Steve Yegge, from Google, talks about the GROK Project - Large-Scale, Cross-Language source analysis.<br><br>Uploaded 24-10-12<br><br>Colloquium on Computer Systems Seminar Series (E380) presents the current research in design, implementation, analysis, and use of computer systems. Topics range from integrated circuits to operating systems and programming languages. It is free and open to the public, with new lectures each week.<br><br>Learn more: <a href=\"http://bit.ly/WinYX5\">http://bit.ly/WinYX5</a></p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
+      "feed_url": "https://feeds.megaphone.fm/stanford-online-university-courses-lectures",
+      "audio_url": "https://traffic.megaphone.fm/VG8894290623.mp3",
+      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/2513058a-c8e5-11f1-85d9-e70e556cfccd/image/601fb245d5596cc81ebae38b9473ec97.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/39f9eff2-c6e9-11f1-8e41-afbb4b8ca458/image/6343bba7b1364ccd31cfb1ec731e718b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "duration": 5263,
+      "pub_date": "2026-12-06T02:24:00Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 64234864211,
+      "added_at": "2026-11-29T13:33:44.871984Z"
+    },
     {
       "guid": "2b37cacf-c1cc-4adc-9b36-f3cd4b470bb3",
       "title": "Episode 457 - Steve Yegge on the Future of AI Coding",
@@ -21,22 +37,6 @@
       "language": "en",
       "podcastindex_id": 64107982099,
       "added_at": "2026-12-04T14:00:51.524915Z"
-    },
-    {
-      "guid": "2513058a-c8e5-11f1-85d9-e70e556cfccd",
-      "title": "Stanford Seminar - Google's Steve Yegge on GROK",
-      "podcast_title": "Stanford Online: University Courses & Lectures",
-      "description": "<p>Steve Yegge, from Google, talks about the GROK Project - Large-Scale, Cross-Language source analysis.<br><br>Uploaded 24-10-12<br><br>Colloquium on Computer Systems Seminar Series (E380) presents the current research in design, implementation, analysis, and use of computer systems. Topics range from integrated circuits to operating systems and programming languages. It is free and open to the public, with new lectures each week.<br><br>Learn more: <a href=\"http://bit.ly/WinYX5\">http://bit.ly/WinYX5</a></p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
-      "feed_url": "https://feeds.megaphone.fm/stanford-online-university-courses-lectures",
-      "audio_url": "https://traffic.megaphone.fm/VG8894290623.mp3",
-      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/2513058a-c8e5-11f1-85d9-e70e556cfccd/image/601fb245d5596cc81ebae38b9473ec97.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/39f9eff2-c6e9-11f1-8e41-afbb4b8ca458/image/6343bba7b1364ccd31cfb1ec731e718b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "duration": 5233,
-      "pub_date": "2026-11-28T13:32:00Z",
-      "episode_url": "",
-      "language": "en",
-      "podcastindex_id": 63878773756,
-      "added_at": "2026-11-29T13:33:44.871984Z"
     },
     {
       "guid": "csichat.podbean.com/b0bee71a-88c3-3741-aa6c-78183e92facb",
@@ -713,5 +713,5 @@
       "added_at": "2026-11-29T13:33:44.871984Z"
     }
   ],
-  "revision": "67076c0d91209e6f600f4209f1ee45bfd8b12baa72b453d46226513203a0720a"
+  "revision": "2c0c5217eeabf8f7e6363392a018358c75ed4c20071fa5dbe9b45edd57735a26"
 }
