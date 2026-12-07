@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T14:07:18.845Z",
+  "updatedAt": "2026-12-07T14:04:45.968Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -295,6 +295,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "episodes": [
         {
+          "title": "Elon Musk, The Singularity, & Exposing Fraud",
+          "podcast_title": "The Tim Pool Show",
+          "episode_url": "https://podcasts.apple.com/us/podcast/elon-musk-the-singularity-exposing-fraud/id6803536001?i=1000806086010&uo=4",
+          "audio_url": "https://traffic.megaphone.fm/IDNNW1788134603.mp3",
+          "pub_date": "2026-12-07T01:30:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fb/09/23/fb0923b3-84a0-1837-9623-d899f2e8cc1d/mza_2501169913527377962.jpg/600x600bb.jpg"
+        },
+        {
           "title": "NEW FROM THE BUILDERS: Elon Musk: \"Humans Won't Be in Control\" When AI Becomes Smarter Than Us",
           "podcast_title": "Mind Games",
           "episode_url": "https://podcasts.apple.com/us/podcast/new-from-the-builders-elon-musk-humans-wont-be-in/id1869037215?i=1000798665102&uo=4",
@@ -302,15 +311,6 @@
           "pub_date": "2026-10-29T07:01:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/59/43/83/594383f4-02e0-871f-8660-17f5ab5a2489/mza_5516423827733320501.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Elon Musk: \"Humans Won't Be in Control\" When AI Becomes Smarter Than Us",
-          "podcast_title": "TechStuff",
-          "episode_url": "https://podcasts.apple.com/us/podcast/elon-musk-humans-wont-be-in-control-when-ai-becomes/id282795787?i=1000797413519&uo=4",
-          "audio_url": "https://prefix.up.audio/s/podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/DfXIxNL4FlhsFXtrke08/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8adeeef5-b6c0-4cfa-b6cc-b4c0011490b1/831281a8-5137-4558-bea8-b4e30172c72f/audio.mp3?utm_source=Podcast&in_playlist=659ad4ad-c26b-48a7-bb34-ae2b00350f07",
-          "pub_date": "2026-10-21T09:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f5/b0/c3/f5b0c38e-77dd-af43-9592-92cad79d83c8/mza_1313272657195752278.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -711,6 +711,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "episodes": [
         {
+          "title": "How AMD's Lisa Su Views the Future of AI",
+          "podcast_title": "Harvard Business Review",
+          "episode_url": "https://podcasts.apple.com/us/podcast/how-amds-lisa-su-views-the-future-of-ai/id1886705492?i=1000756327576&uo=4",
+          "audio_url": "https://traffic.megaphone.fm/VG2323803785.mp3?updated=1778673018",
+          "pub_date": "2026-12-07T12:32:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/a1/c3/8ca1c339-1e99-5aa5-089a-9b1a512c3083/mza_1808301085359790020.jpg/600x600bb.jpg"
+        },
+        {
           "title": "Lisa Su Address to MIT Class of 2026",
           "podcast_title": "Billionaire Talks",
           "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000804682164&uo=4",
@@ -718,15 +727,6 @@
           "pub_date": "2026-12-01T14:19:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/45/4f/3a/454f3a36-2650-4940-76f8-6d6da1d66887/mza_15186216190381520201.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "How AMD's Lisa Su Views the Future of AI",
-          "podcast_title": "Harvard Business Review",
-          "episode_url": "https://podcasts.apple.com/us/podcast/how-amds-lisa-su-views-the-future-of-ai/id1886705492?i=1000756327576&uo=4",
-          "audio_url": "https://traffic.megaphone.fm/VG2323803785.mp3?updated=1778673018",
-          "pub_date": "2026-11-05T20:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/a1/c3/8ca1c339-1e99-5aa5-089a-9b1a512c3083/mza_1808301085359790020.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -997,20 +997,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "episodes": [
         {
+          "title": "#210 - Kate Berlant",
+          "podcast_title": "Stavvy's World",
+          "episode_url": "https://siriusxm.com",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/82f5c3c5-d3d7-4f39-9c33-33a6888cfaf1/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=82f5c3c5-d3d7-4f39-9c33-33a6888cfaf1&feed=Fa0PP4fl",
+          "pub_date": "2026-12-07T11:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
+        },
+        {
           "title": "Bonus #209 - Live Call Show Vol. 47 [PATREON PREVIEW]",
           "podcast_title": "Stavvy's World",
           "episode_url": "https://siriusxm.com",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/fbdf19aa-492f-4d45-bc0e-5fa9a010d39b/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=fbdf19aa-492f-4d45-bc0e-5fa9a010d39b&feed=Fa0PP4fl",
           "pub_date": "2026-12-03T11:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
-        },
-        {
-          "title": "#209 - Bobby Lee",
-          "podcast_title": "Stavvy's World",
-          "episode_url": "https://siriusxm.com",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/e84ea93e-ca45-470b-9c9b-a8fc97fac22b/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=e84ea93e-ca45-470b-9c9b-a8fc97fac22b&feed=Fa0PP4fl",
-          "pub_date": "2026-11-30T11:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
         }
