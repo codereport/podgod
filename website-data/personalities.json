@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T14:04:45.968Z",
+  "updatedAt": "2026-12-07T14:25:05.280Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -460,13 +460,13 @@
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0c/74/99/0c74992b-a4fc-e27a-1d8f-f9366404d5a0/mza_8709927726286773682.jpg/600x600bb.jpg"
         },
         {
-          "title": "The Streamer Awards Are Rigged! | Fear&",
-          "podcast_title": "Fear&",
+          "title": "Hasan Piker is a Political Force Democrats Can’t Ignore",
+          "podcast_title": "On with Kara Swisher",
           "episode_url": null,
-          "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/433/claritaspod.com/measure/traffic.megaphone.fm/QCD7484989797.mp3",
-          "pub_date": "2026-11-16T16:58:00Z",
+          "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1353979454.mp3",
+          "pub_date": "2026-11-23T10:00:00.000Z",
           "language": "en",
-          "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/30ed2f4e-54dd-11ef-ba13-9fdd3ef43b1c/image/58ee851ae035103237cd3bb54b2e9464.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/d8dd4b8a-02be-11ed-9562-6bb84220205a/image/b3ee21e8c248e16d651e5048036a9b2c.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
       ]
     },
