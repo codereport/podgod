@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "languages": [
     "ca",
     "cs",
@@ -189,7 +189,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "revision": "91db807b0baa7b90536319985094ac3b60bb896dcefc1c0839a21e3ba2e1bc54",
+      "revision": "654da16bc06161a5a56ae80a37d493358a46875170073c1f8dc96b869f9476a4",
       "handle_entity_id": null
     },
     {
@@ -247,7 +247,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/george-hotz.png?v=f93a4e6c",
       "feed_url": "https://podgod.ca/data/v1/personalities/george-hotz.json",
       "episode_count": 65,
-      "revision": "31796b625e8ef60552367b19a70cc57322460f23f3611c9b0ffd59b656ad4aca",
+      "revision": "01786430b270c579fd76173d92e96f312ec6426ce86d6d950a1d5fc3ecd2ca6f",
       "handle_entity_id": null
     },
     {
@@ -302,7 +302,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
       "episode_count": 39,
-      "revision": "1c8ede3389cbfc976159007550e9e98409ee946898635ec1ff865cb779fd4cf8",
+      "revision": "5d9c8e17b225c77af0436c35370de21f9f3b732c7af0b723a2eb4bd26ba2b341",
       "handle_entity_id": null
     },
     {
@@ -338,7 +338,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "457ba00ce6b7212a5280ec0eac2c15e26aca0a3305dd73a49f085d374ca1513d",
+      "revision": "4d323baa9979af7f9e7581b99a0149f8ad8a3503c2b06a4b251770ac6d94568c",
       "handle_entity_id": null
     },
     {
@@ -396,7 +396,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "feed_url": "https://podgod.ca/data/v1/personalities/lisa-su.json",
       "episode_count": 30,
-      "revision": "f5982981ffe5dc6b09f4835f4be7b5289f06ccb2d1596eaf08ca7306b1f042cd",
+      "revision": "acca141545e1c9f43574ccf202dd0406413d84b28f99761f06f355cd4388e5c0",
       "handle_entity_id": null
     },
     {
@@ -527,8 +527,8 @@
       "title": "Stand-up comedian and podcaster",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "feed_url": "https://podgod.ca/data/v1/personalities/stavros-halkias.json",
-      "episode_count": 244,
-      "revision": "07b05659ccd6adbc3fc6d2e31dd8a2a3d66be182dd359ac9c9a7b994b4d39033",
+      "episode_count": 245,
+      "revision": "34a3121e2ccb74b9388bcbb1d610ff42fdf838af976110ef8d9276d477f2de23",
       "handle_entity_id": null,
       "nickname": "Stavvy",
       "hosted_podcasts": [

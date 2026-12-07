@@ -4,7 +4,7 @@
   "name": "Ilya Sutskever",
   "title": "AI researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "episodes": [
     {
       "guid": "43b12962-a456-11f1-9f14-23f791116782",
@@ -16,7 +16,7 @@
       "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/43b12962-a456-11f1-9f14-23f791116782/image/6fae5f1b871e1272bc3e4bacb1136716.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/d5295aee-a44d-11f1-9051-e31366692e94/image/46d6309de52b74fd859ab5892e4deea3.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "duration": 1446,
-      "pub_date": "2026-12-05T15:07:00Z",
+      "pub_date": "2026-12-06T15:07:00Z",
       "episode_url": "",
       "language": "en",
       "podcastindex_id": 63710892410,
@@ -671,5 +671,5 @@
       "language": "en"
     }
   ],
-  "revision": "1c8ede3389cbfc976159007550e9e98409ee946898635ec1ff865cb779fd4cf8"
+  "revision": "5d9c8e17b225c77af0436c35370de21f9f3b732c7af0b723a2eb4bd26ba2b341"
 }
