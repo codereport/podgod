@@ -4,8 +4,24 @@
   "name": "Jensen Huang",
   "title": "NVIDIA CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "episodes": [
+    {
+      "guid": "a23d18a6-3dfd-4056-8c50-3bbf5a336fae",
+      "title": "“Congress Roasts Jensen Huang” by Zvi",
+      "podcast_title": "LessWrong posts by zvi",
+      "description": "Jensen Huang was never going to have a good time testifying before Congress.\nIt was always going to in part be a big tech humiliation ritual, but this was more than that.\nHe played with fire for years. Jensen Huang did not only constantly berate his staff, he has also threatened, cajoled, strong-armed and berates Congress and its staff for years. He did so in the service of selling maximally advanced chips to China, in ways most of the Senators correctly think endangers national security. He at least flouted the laws against chip smuggling while sleeping with CEO of a chip smuggling company to whom he sold billions in chips and kept assuring us wasn’t doing all the chip smuggling. As one example of this, Senator Banks made his feelings about Jensen's lobbying on the GAIN Act very clear.\n  \nTurnabout is fair play. It was inevitable he would be berated, in front of the cameras, for the spying and thus the affairs, and for all the chip smuggling, and for taking a generally adversarial stance towards the American government and Congress.\nSenators from both parties were rather sick of it, and furious at him. Jensen played an aggressive strategy that [...] <p>---</p><p><strong>Outline:</strong></p><p>(02:21) 'This Was a Psy-Op' Was a Psy-Op</p><p>(07:11) Go Straight to Jail and Don't Pass Go</p><p>(12:41) There Is Going to Be an Investigation</p><p>(13:29) Jensen Huang Is a Lying Liar Who Lies to Congress About Chips</p><p>(21:02) Other Statements Jensen Huang Made Before Congress</p><p>(23:27) Supply and Demand</p><p>(24:44) Export Controls Now More Than Ever</p><p>(26:56) Jensen Huang's Favorite Answer Was Claiming Not to Know Things</p><p>(27:50) Three Impossible Things After Breakfast</p><p>(29:53) When We First Met</p><p>(33:42) Spy Versus Guy</p><p>(35:25) Forget It, Kid, It's Congress</p><p>(42:33) Sauce for the Goose</p><p>(45:22) The Art of the Deal</p><p>(47:49) A Material Weakness in Nvidia's Controls</p><p>(49:58) One Movie, Three Screens</p> <p>---</p>\n          <p><b>First published:</b><br/>\n          December 6th, 2026 </p>\n        \n        <p><b>Source:</b><br/>\n        <a href=\"https://www.lesswrong.com/posts/SZemTyoLkwMXmdwgq/congress-roasts-jensen-huang?utm_source=TYPE_III_AUDIO&utm_medium=Podcast&utm_content=Source+URL+in+episode+description&utm_campaign=ai_narration\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.lesswrong.com/posts/SZemTyoLkwMXmdwgq/congress-roasts-jensen-huang</a> </p>\n        <p>---</p>\n        <p>Narrated by <a href=\"https://type3.audio/?utm_source=TYPE_III_AUDIO&utm_medium=Podcast&utm_content=Narrated+by+TYPE+III+AUDIO&utm_term=lesswrong&utm_campaign=ai_narration\" rel=\"noopener noreferrer\" target=\"_blank\">TYPE III AUDIO</a>.</p>\n       <p>---</p><div style=\"max-width: 100%\";><p><strong>Images from the article:</strong></p><a href=\"https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/SZemTyoLkwMXmdwgq/bkui97czjlo3encceenv\" target=\"_blank\"><img src=\"https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/SZemTyoLkwMXmdwgq/bkui97czjlo3encceenv\" alt=\"Man raising hand at hearing table, \"Mr. Jensen Huang\" nameplate.\" style=\"max-width: 100%;\" /></a><hr style=\"margin-top: 24px; margin-bottom: 24px;\" /><a href=\"https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/SZemTyoLkwMXmdwgq/ijkdzuvsvscxw2jqtghq\" target=\"_blank\"><img src=\"https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/SZemTyoLkwMXmdwgq/ijkdzuvsvscxw2jqtghq\" alt=\"Infographic flowchart titled \"Does the hottie want you for your equity or your IP?\"\" style=\"max-width: 100%;\" /></a><p><em>Apple Podcasts and Spotify do not show images in the episode description. Try <a href=\"https://pocketcasts.com/\" target=\"_blank\" rel=\"noreferrer\">Pocket Casts</a>, or another podcast app.</em></p></div>",
+      "feed_url": "https://podcast.lesswrong.com/users/zvi.rss",
+      "audio_url": "https://dl.type3.audio/episode/a23d18a6-3dfd-4056-8c50-3bbf5a336fae.mp3?request_source=rss&client_id=lesswrong&feed_id=lesswrong_ai_narrations&type=ai_narration&author=Zvi&title=%22Congress%20Roasts%20Jensen%20Huang%22%20by%20Zvi&source_url=https%3A%2F%2Fwww.lesswrong.com%2Fposts%2FSZemTyoLkwMXmdwgq%2Fcongress-roasts-jensen-huang&created_at=2026-12-07T21%3A30%3A45.753186%2B00%3A00&duration=3240",
+      "artwork_url": "https://files.type3.audio/cover-art/zvi.jpeg",
+      "podcast_artwork_url": "https://files.type3.audio/cover-art/zvi.jpeg",
+      "duration": 3240,
+      "pub_date": "2026-12-07T21:30:54Z",
+      "episode_url": "https://www.lesswrong.com/posts/SZemTyoLkwMXmdwgq/congress-roasts-jensen-huang",
+      "language": "en",
+      "podcastindex_id": 64314761803,
+      "added_at": "2026-12-08T14:00:46.715617Z"
+    },
     {
       "guid": "b22e4287-479a-4702-836f-edb6362077fa",
       "title": "Jensen Huang can't recall, AI encryption panic tanks Bitcoin, AI toys pulled from shelves",
@@ -99,7 +115,7 @@
       "feed_url": "https://rss.buzzsprout.com/2035634.rss",
       "audio_url": "https://www.buzzsprout.com/2035634/episodes/20226556-breaking-jensen-huang-granted-nuclear-secrets-jobs-report-disaster.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1c/4c/e5/1c4ce574-30a3-830c-41de-225a634420b1/mza_12600732569871473673.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1c/4c/e5/1c4ce574-30a3-830c-41de-225a634420b1/mza_12600732569871473673.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b2/d0/5c/b2d05cf6-3849-f479-1f51-ba3a83aa3743/mza_11597724482985366938.jpg/600x600bb.jpg",
       "collection_id": 1880163995,
       "duration": 3276,
       "pub_date": "2026-12-05T00:00:00Z",
@@ -1684,24 +1700,7 @@
       "language": "en",
       "itunes_id": 1000804021323,
       "added_at": "2026-11-26T14:00:42.189973Z"
-    },
-    {
-      "guid": "7d8a808e-e8e4-11f1-9d5a-337f557c33cd",
-      "title": "Nvidia's Jensen Huang Scandal Will Not End",
-      "podcast_title": "Crashing Out with Philip DeFranco and Alex Pearlman",
-      "description": "Philip DeFranco and Alex Pearlman crash out over Jensen Huang’s improbable return to Nvidia and what Trump did to bring him back. They also crash out over Elon Musk’s sudden change of heart about MAGA. Lastly they cover Grand Theft Auto 6 and how Phil is now one with Vice City after playing the entire weekend. \n\n\nNew Customers can get 15% OFF at Huel using code CRASH at https://huel.com/crash\n\nJust go to https://zocdoc.com/CRASHINGOUT and download the Zocdoc app for FREE. Then find and book a top-rated doctor today!\n\nVisit today’s sponsor: http://strawberry.me/crash for 50% off your first session! It’s like therapy for your career.\n\nSee Alex Live! https://calendar.dynastytypewriter.com/shows/alex-pearlman-28-jan \n\n\nPhilip DeFranco and Alex Pearlman (Pearlmania500) are crashing out! Every week the two men gather to crash out over the news together.\n\n\n\n0:00:00 Jensen Huang's Return to Nvidia\n\n0:26:31 Elon Musk Claims He Was \"Never MAGA\"\n\n0:38:20 Sam Bankman-Fried’s Prison Interview\n\n0:44:08 Philip DeFranco's GTA 6 Review\n\n0:59:14 Trump Calls Vladimir Putin His \"Friend\" \n\n1:03:12 Left-Wing Influencer Drama\n\n1:10:42 Potty Training Advice for a Single Dad\n\n1:15:17 Can I play GTA 6 Behind My Pregnant Wife's Back?\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/AETTA8923538463",
-      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/1139/traffic.megaphone.fm/AETTA4326759124.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/36/81/bd/3681bd06-42de-bd1c-f801-d119f1487987/mza_7961691844520710719.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/36/81/bd/3681bd06-42de-bd1c-f801-d119f1487987/mza_7961691844520710719.jpg/600x600bb.jpg",
-      "collection_id": 1843429519,
-      "duration": 5103,
-      "pub_date": "2026-11-25T15:47:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/nvidias-jensen-huang-scandal-will-not-end/id1843429519?i=1000804014738&uo=4",
-      "language": "en",
-      "itunes_id": 1000804014738,
-      "added_at": "2026-11-26T14:00:42.189973Z"
     }
   ],
-  "revision": "4d323baa9979af7f9e7581b99a0149f8ad8a3503c2b06a4b251770ac6d94568c"
+  "revision": "6db146fe9c08f9901b083135444f62fe2bbbd77d483b9f1f1479dbcd7b2f4edf"
 }

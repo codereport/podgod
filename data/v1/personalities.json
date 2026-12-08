@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "languages": [
     "ca",
     "cs",
@@ -175,7 +175,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
       "feed_url": "https://podgod.ca/data/v1/personalities/demis-hassabis.json",
       "episode_count": 95,
-      "revision": "0b6ea6412427cfa42d6e6c5ea8801bb063a6a46464c964e5c0e8d7ae2cc7b850",
+      "revision": "d06a29ff15feab3cae32ffe620dcc913d64465a4a08a4bf84ff279da6afac170",
       "handle_entity_id": null
     },
     {
@@ -271,7 +271,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "feed_url": "https://podgod.ca/data/v1/personalities/hasan-piker.json",
       "episode_count": 100,
-      "revision": "9c207e4cf0b0092776f060e11152b2cb7bde78c707ca73852849444b712a27ca",
+      "revision": "6f5c14be9a68a45016be0ba4d209178eded5076c5509313d7746349b8c70b3f4",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -338,7 +338,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "4d323baa9979af7f9e7581b99a0149f8ad8a3503c2b06a4b251770ac6d94568c",
+      "revision": "6db146fe9c08f9901b083135444f62fe2bbbd77d483b9f1f1479dbcd7b2f4edf",
       "handle_entity_id": null
     },
     {
@@ -370,8 +370,8 @@
       "title": "World 1500m champion",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/josh-kerr.png?v=ec4a2138",
       "feed_url": "https://podgod.ca/data/v1/personalities/josh-kerr.json",
-      "episode_count": 61,
-      "revision": "064a630e446c1ec92c5053d0ec01ae846a5a4e235bd2c21fe3f77247b4e859f0",
+      "episode_count": 62,
+      "revision": "47e5ee10485c8cff18e41bd3315a2e78d187ed54607b45eb2701fc5f7e0a7522",
       "handle_entity_id": null
     },
     {

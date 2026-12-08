@@ -4,8 +4,24 @@
   "name": "Josh Kerr",
   "title": "World 1500m champion",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/josh-kerr.png?v=ec4a2138",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "episodes": [
+    {
+      "guid": "6b16a0e84ffd8682d0e94d18",
+      "title": "Two world record holders in conversation - Josh Kerr meets Seb Coe",
+      "podcast_title": "The Story",
+      "description": "<p>The Times has brought together two generations of mile record-holders for a special conversation. Lord Sebastian Coe broke the mile world record three times between 1979 and 1981, while Josh Kerr set a new benchmark time 5 seconds faster than Coe's record earlier this year in London. Hosted by chief sports correspondent Matt Lawton, the two runners discuss training methods, kit and obstacles.</p><br><p><strong>Guests: </strong></p><ul><li>Lord Sebastian Coe, President of World Athletics</li><li>Josh Kerr, world record holder and world champion runner</li></ul><p><strong>Host: </strong>Matt Lawton</p><p><strong>Producer: </strong>Dave Creasey</p><p><strong>We want to hear from you - email:</strong> <u><a href=\"mailto:thestory@thetimes.com\" rel=\"noopener noreferrer\" target=\"_blank\">thestory@thetimes.com</a></u></p><p><strong>Read more:</strong> <a href=\"https://www.thetimes.com/sport/athletics/article/josh-kerr-meets-seb-coe-and-reveals-his-2027-world-record-plans-w732fshh2\" rel=\"noopener noreferrer\" target=\"_blank\">Josh Kerr meets Seb Coe — and reveals his 2027 world record plans</a></p><p><strong>Clips:</strong> BBC.</p><p><strong>Photo: </strong>Getty Images.</p><p><em>This podcast was brought to you thanks to subscribers of The Times and The Sunday Times. To enjoy unlimited digital access to all our journalism subscribe </em><a href=\"https://www.thetimes.com/subscribe/\" rel=\"noopener noreferrer\" target=\"_blank\"><em>here</em></a><em>.</em></p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>",
+      "feed_url": "https://feeds.acast.com/public/shows/35669120-6056-4c38-8f33-80df7112e8df",
+      "audio_url": "https://sphinx.acast.com/p/acast/s/storiesofourtimes/e/6b16a0e84ffd8682d0e94d18/media.mp3",
+      "artwork_url": "https://assets.pippa.io/shows/61ba0e441a8cbeb3393cf13c/1796644402593-f31e5793-8827-4976-bfb6-07e086e0701d.jpeg",
+      "podcast_artwork_url": "https://assets.pippa.io/shows/61ba0e441a8cbeb3393cf13c/1758841002471-a9576d61-36b6-4b4b-9aa8-e495cf468878.jpeg",
+      "duration": 1419,
+      "pub_date": "2026-12-07T17:00:00Z",
+      "episode_url": "https://shows.acast.com/storiesofourtimes/episodes/two-world-record-holders-in-conversation-josh-kerr-meets-seb",
+      "language": "en",
+      "podcastindex_id": 64308077345,
+      "added_at": "2026-12-08T14:00:46.715617Z"
+    },
     {
       "guid": "4b0a009c-e2b5-11f1-9d02-3368aab09f33",
       "title": "Josh Kerr On The Mindset & Training Behind Breaking The Mile World Record",
@@ -1044,5 +1060,5 @@
       "added_at": "2026-08-06T04:26:50.622950Z"
     }
   ],
-  "revision": "064a630e446c1ec92c5053d0ec01ae846a5a4e235bd2c21fe3f77247b4e859f0"
+  "revision": "47e5ee10485c8cff18e41bd3315a2e78d187ed54607b45eb2701fc5f7e0a7522"
 }
