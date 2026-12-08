@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T14:25:05.280Z",
+  "updatedAt": "2026-12-08T14:05:16.922Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -273,7 +273,7 @@
           "podcast_title": "Varun Mayya",
           "episode_url": "",
           "audio_url": "https://traffic.megaphone.fm/VG5277856527.mp3",
-          "pub_date": "2026-12-05T22:56:28Z",
+          "pub_date": "2026-12-08T01:16:48Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/4c49a708-b6f7-11f1-ac36-7fc143fd6674/image/3d111637683f8ad4027561a4ec492412.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         },
@@ -659,6 +659,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/josh-kerr.png?v=ec4a2138",
       "episodes": [
         {
+          "title": "Two world record holders in conversation - Josh Kerr meets Seb Coe",
+          "podcast_title": "The Story",
+          "episode_url": "https://shows.acast.com/storiesofourtimes/episodes/two-world-record-holders-in-conversation-josh-kerr-meets-seb",
+          "audio_url": "https://sphinx.acast.com/p/acast/s/storiesofourtimes/e/6b16a0e84ffd8682d0e94d18/media.mp3",
+          "pub_date": "2026-12-07T17:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://assets.pippa.io/shows/61ba0e441a8cbeb3393cf13c/1758841002471-a9576d61-36b6-4b4b-9aa8-e495cf468878.jpeg"
+        },
+        {
           "title": "Josh Kerr On The Mindset & Training Behind Breaking The Mile World Record",
           "podcast_title": "The Rich Roll Podcast",
           "episode_url": "https://podcasts.apple.com/us/podcast/josh-kerr-on-the-mindset-training-behind-breaking/id582272991?i=1000803564447&uo=4",
@@ -666,15 +675,6 @@
           "pub_date": "2026-11-23T10:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/24/79/73/247973ca-0868-9852-e66b-61e28e0ee71a/mza_7587627905992125546.jpeg/600x600bb.jpg"
-        },
-        {
-          "title": "Running a Mile with World Record holder Josh Kerr",
-          "podcast_title": "Paula's Run Club",
-          "episode_url": "https://podcasts.apple.com/us/podcast/running-a-mile-with-world-record-holder-josh-kerr/id1786774007?i=1000781330504&uo=4",
-          "audio_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/COMG5935978001.mp3",
-          "pub_date": "2026-08-10T02:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/33/02/fe/3302fe28-d0de-8dcc-cc94-15cdd47015ad/mza_9527917628427617348.jpeg/600x600bb.jpg"
         }
       ]
     },
