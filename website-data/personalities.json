@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T14:05:16.922Z",
+  "updatedAt": "2026-12-09T14:09:09.017Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -36,21 +36,21 @@
       "episodes": [
         {
           "title": "Building makemore Part 2: MLP",
-          "podcast_title": "Andrej Karpathy",
+          "podcast_title": "Andrej Karpathy: Deep Dives Into AI",
           "episode_url": "",
           "audio_url": "https://traffic.megaphone.fm/PODAGEN1875375747.mp3",
-          "pub_date": "2026-12-04T21:00:00Z",
+          "pub_date": "2026-12-09T01:05:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         },
         {
           "title": "Building makemore Part 5: Building a WaveNet",
-          "podcast_title": "Andrej Karpathy",
+          "podcast_title": "Andrej Karpathy: Deep Dives Into AI",
           "episode_url": "",
           "audio_url": "https://traffic.megaphone.fm/PODAGEN1690142541.mp3",
-          "pub_date": "2026-12-04T14:30:00Z",
+          "pub_date": "2026-12-09T00:35:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
       ]
     },
@@ -87,20 +87,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
       "episodes": [
         {
+          "title": "The connection between Trance music and the Worlds earliest Podcast from 29 BC",
+          "podcast_title": "The Blindboy Podcast",
+          "episode_url": "https://www.spreaker.com/episode/the-connection-between-trance-music-and-the-worlds-earliest-podcast-from-29-bc--76936164",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76936164/media.mp3",
+          "pub_date": "2026-12-09T00:01:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
+        },
+        {
           "title": "Ode to a scrapyard fire in the Limerick smog",
           "podcast_title": "The Blindboy Podcast",
           "episode_url": "https://www.spreaker.com/episode/ode-to-a-scrapyard-fire-in-the-limerick-smog--76752574",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76752574/media.mp3",
           "pub_date": "2026-12-02T03:54:14Z",
-          "language": "en",
-          "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
-        },
-        {
-          "title": "Grand Theft Auto and The Millenial Condition",
-          "podcast_title": "The Blindboy Podcast",
-          "episode_url": "https://www.spreaker.com/episode/grand-theft-auto-and-the-millenial-condition--76575840",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76575840/media.mp3",
-          "pub_date": "2026-11-25T02:18:59Z",
           "language": "en",
           "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
         }
@@ -321,20 +321,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
       "episodes": [
         {
+          "title": "Barack Obama’s Advice to the Incoming Democrats",
+          "podcast_title": "The Ezra Klein Show",
+          "episode_url": "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/4ce29bcc-8cba-45e3-9d28-3149bbcf9de0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=4ce29bcc-8cba-45e3-9d28-3149bbcf9de0&feed=82FI35Px",
+          "pub_date": "2026-12-09T10:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+        },
+        {
           "title": "How to Help Hundreds of Billions of Animals",
           "podcast_title": "The Ezra Klein Show",
           "episode_url": "https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/aa2d4d63-8bb8-4122-be8d-9264bf671cfc/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=aa2d4d63-8bb8-4122-be8d-9264bf671cfc&feed=82FI35Px",
           "pub_date": "2026-12-04T10:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-        },
-        {
-          "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
-          "podcast_title": "The Ezra Klein Show",
-          "episode_url": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/12dc2262-a68d-4f82-a0bd-9c9a8da1db9f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=12dc2262-a68d-4f82-a0bd-9c9a8da1db9f&feed=82FI35Px",
-          "pub_date": "2026-12-01T10:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
         }
@@ -793,7 +793,7 @@
           "podcast_title": "New York Times Events: Conversations Shaping Markets",
           "episode_url": "https://podcasts.apple.com/us/podcast/palmer-luckey-on-war-2-0/id6837325032?i=1000803138852&uo=4",
           "audio_url": "https://traffic.megaphone.fm/VG7831578365.mp3",
-          "pub_date": "2026-12-04T03:12:00Z",
+          "pub_date": "2026-12-08T21:36:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/de/db/57dedbf6-3df7-e618-aed9-b630dc2fe65c/mza_11470894333246340198.jpg/600x600bb.jpg"
         },
