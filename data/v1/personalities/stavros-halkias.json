@@ -4,7 +4,7 @@
   "name": "Stavros Halkias",
   "title": "Stand-up comedian and podcaster",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "episodes": [
     {
       "guid": "c388f6bc-679a-4f40-94f7-a1fd6b76c7a5",
@@ -588,7 +588,7 @@
       "feed_url": "https://rss.buzzsprout.com/1976212.rss",
       "audio_url": "https://www.buzzsprout.com/1976212/episodes/19823183-what-s-going-on-with-stavros-halkias-cnu-184.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/46/b0/2a/46b02a45-07db-3b96-d824-1083fe75c1a3/mza_6563778377090243226.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8d/9f/08/8d9f084a-2f11-2ddf-4add-45f057a19a67/mza_18258601425157673487.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/26/78/89/26788957-c649-1274-86e2-10fb8a750225/mza_6642993681889718912.jpg/600x600bb.jpg",
       "collection_id": 1620034368,
       "duration": 1446,
       "pub_date": "2026-09-17T18:00:00Z",
@@ -3993,5 +3993,5 @@
       "title": "Stavvy's World"
     }
   ],
-  "revision": "34a3121e2ccb74b9388bcbb1d610ff42fdf838af976110ef8d9276d477f2de23"
+  "revision": "a08de42b9dfaa3f051ea5e37dd4a0324fa0d7a5c1cf56bc9cb272c4e4adc3aaf"
 }

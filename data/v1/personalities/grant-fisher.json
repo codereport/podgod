@@ -4,8 +4,25 @@
   "name": "Grant Fisher",
   "title": "Olympic distance runner",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/grant-fisher.png?v=6f8afe5e",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "episodes": [
+    {
+      "guid": "061b08cb-c083-401e-a0ac-04875003bf80",
+      "title": "“Success Is Mostly the Failures You Avoid”: Alex Ostberg on Bulletproofing Your Bones, Why There’s No Such Thing as a Recovery Run, and What Grant Fisher Taught Him About Days Off",
+      "podcast_title": "THE RUNNING EFFECT PODCAST",
+      "description": "The Run Down By The Running Effect (our new newsletter!): https://tinyurl.com/mr36s9rs\n\nSuccess in running is mostly the injuries you avoid. \n\nIn December's recap of The Rundown, Dominic sits down with Alex Ostberg to break down the newsletter's last four editions. They start with bone health. Alex explains why bone is living tissue. Cortical injuries rise and fall with spikes in training load. Trabecular injuries in the sacrum, pelvis and femoral neck point toward underfueling. And the first stress fracture is the one most worth preventing.\n\nFrom there, he shares how to bulletproof your bones: change one variable at a time, add 20 to 50 forceful jumps, lift heavy, and take real breaks. He backs up the breaks with a rat study where five weeks on, five off and five on beat fifteen straight weeks of loading.\n\nThen comes the provocation: there's no such thing as a recovery run. Alex explains why he stopped a run at 25 minutes ten days before his sub-65 half marathon. He also explains why he swapped post-race long runs for the pool. The conversation ends on intensity discipline and survivorship bias. Stephen Seiler's story about walking up the hill comes up, along with simple ways to keep easy days truly easy.\n\nIt's a fitting way to close a year in which the newsletter's readership more than doubled. Grab a notebook, settle in, and thank you for learning alongside us all year.\n\nTap into the The Rundown Recap Special\n\nIf you enjoy the podcast, please consider following us on Spotify and Apple Podcasts and giving us a five-star review! I would also appreciate it if you share it with your friend who you think will benefit from it.\n\nS H O W N O T E S\n\n-The Run Down By The Running Effect (our new newsletter!): https://tinyurl.com/mr36s9rs\n\n-Our Website: https://therunningeffect.run\n\n-THE PODCAST ON YOUTUBE:https://www.youtube.com/channel/UClLcLIDAqmJBTHeyWJx_wFQ\n\n-My Instagram: https://www.instagram.com/therunningeffect/?hl=en\n\n-Take our podcast survey: https://tinyurl.com/3ua62ffz\n\nBehind the scenes of The Running Effect: https://youtube.com/@dominicschlueter?si=PM9FjPc92eFUFEZ\n\nLuminaryThreads: luminarythreads.shop\n\n$20 off your next Attuned scan: https://attuned.health/discount/TRE20?ref=TRE20",
+      "feed_url": "https://anchor.fm/s/427442ac/podcast/rss",
+      "audio_url": "https://traffic.megaphone.fm/APO5518899840.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/b8/ae/20/b8ae2087-18e2-644c-2ade-4a2551f4fe18/mza_16090927960936831129.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/b8/ae/20/b8ae2087-18e2-644c-2ade-4a2551f4fe18/mza_16090927960936831129.jpg/600x600bb.jpg",
+      "collection_id": 1636889625,
+      "duration": 3247,
+      "pub_date": "2026-12-09T09:23:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/success-is-mostly-the-failures-you-avoid-alex-ostberg/id1636889625?i=1000806532822&uo=4",
+      "language": "en",
+      "itunes_id": 1000806532822,
+      "added_at": "2026-12-09T14:00:52.621160Z"
+    },
     {
       "guid": "https://pinecast.com/guid/7ea4a342-f0ff-46c6-9176-cc1c26681824",
       "title": "Grant Fisher: The Road to LA 2028, the Millrose 2 Mile & a Look Back at 2026",
@@ -432,5 +449,5 @@
       "language": "en"
     }
   ],
-  "revision": "d85754bd5493f8dedc3a2fb26b28781ecd0f4d1a26c878bc3398aec2b5f1a5ad"
+  "revision": "b18243d5ae8a2b5eaa122c5d1e17b075199a5f3179289eac68c1dae2d49468c4"
 }

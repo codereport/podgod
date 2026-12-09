@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "languages": [
     "ca",
     "cs",
@@ -50,8 +50,8 @@
       "title": "AI researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
-      "episode_count": 61,
-      "revision": "7f48f01bbd11a8fb87daa7478ddecd7d1176a50daa91e6361a10e9e4f58194c1",
+      "episode_count": 63,
+      "revision": "5390b5531e0e02a65fc55f3a692fc92e2688641bcddc58cdf865046fa8028952",
       "handle_entity_id": null
     },
     {
@@ -73,7 +73,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
       "feed_url": "https://podgod.ca/data/v1/personalities/blindboy-david-chambers.json",
       "episode_count": 100,
-      "revision": "5c7aae37b1f14b9ed57d3d0dcb168deb4f9c9508cabcbe8c4756a253d6eb77e3",
+      "revision": "c5a444313498ece991f767d25d8d35b76baa4631507d3d1601b14139c3f47959",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -200,7 +200,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
       "feed_url": "https://podgod.ca/data/v1/personalities/ezra-klein.json",
       "episode_count": 100,
-      "revision": "4f28692802b0941720a472dc9c0eda065ef986975c3e1bcae675d9d0fe6cf281",
+      "revision": "f623849ac128b438cfce338b2a251b9088d9949462803c8054f68e80f04e3268",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -236,7 +236,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
       "feed_url": "https://podgod.ca/data/v1/personalities/geoffrey-hinton.json",
       "episode_count": 50,
-      "revision": "1d451bfeab1d7775dd3187f35424810279f4e540a534b1bae44973daaa9303e2",
+      "revision": "42289e6c50d459ac7a15ee03fdea9d4a009f1757d0da9af6b85f652531f5ac74",
       "handle_entity_id": "geoffrey-hinton"
     },
     {
@@ -259,8 +259,8 @@
       "title": "Olympic distance runner",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/grant-fisher.png?v=6f8afe5e",
       "feed_url": "https://podgod.ca/data/v1/personalities/grant-fisher.json",
-      "episode_count": 25,
-      "revision": "d85754bd5493f8dedc3a2fb26b28781ecd0f4d1a26c878bc3398aec2b5f1a5ad",
+      "episode_count": 26,
+      "revision": "b18243d5ae8a2b5eaa122c5d1e17b075199a5f3179289eac68c1dae2d49468c4",
       "handle_entity_id": null
     },
     {
@@ -338,7 +338,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "6db146fe9c08f9901b083135444f62fe2bbbd77d483b9f1f1479dbcd7b2f4edf",
+      "revision": "c63f1e4829e07bea39d7c121e44b994a0083b927f56c68d06bea489bae427364",
       "handle_entity_id": null
     },
     {
@@ -407,7 +407,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
       "episode_count": 46,
-      "revision": "aea166fbaf739c8f3d5aa74172e96e578844fd6a71fd58451c48a57966f75422",
+      "revision": "314cb9afa2cf5b421bff0e47adc50406fe80ce3b01e7d2ba2b2de9b21ebdeae4",
       "handle_entity_id": null
     },
     {
@@ -433,7 +433,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
       "feed_url": "https://podgod.ca/data/v1/personalities/palmer-luckey.json",
       "episode_count": 65,
-      "revision": "c69ff3f88b726dc43ce40ca0e494781c4e744c577b3911940422c15b77e581ce",
+      "revision": "c5b05cda05a07f3b0d01c0aab9e3aea863c96500183b88cbf56247d89da0b578",
       "handle_entity_id": null
     },
     {
@@ -528,7 +528,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "feed_url": "https://podgod.ca/data/v1/personalities/stavros-halkias.json",
       "episode_count": 245,
-      "revision": "34a3121e2ccb74b9388bcbb1d610ff42fdf838af976110ef8d9276d477f2de23",
+      "revision": "a08de42b9dfaa3f051ea5e37dd4a0324fa0d7a5c1cf56bc9cb272c4e4adc3aaf",
       "handle_entity_id": null,
       "nickname": "Stavvy",
       "hosted_podcasts": [

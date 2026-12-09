@@ -4,8 +4,24 @@
   "name": "Blindboy (David Chambers)",
   "title": "Satirist and musician",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "episodes": [
+    {
+      "guid": "6b188593fa0ed5bc975d8241",
+      "title": "The connection between Trance music and the Worlds earliest Podcast from 29 BC",
+      "podcast_title": "The Blindboy Podcast",
+      "description": "Virgil was a Roman poet, I discuss why his writing was a podcast that inspired trance music<br /><br />Become a supporter of this podcast: <a href=\"https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support?utm_source=rss&utm_medium=rss&utm_campaign=rss\">https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support</a>.",
+      "feed_url": "https://www.spreaker.com/show/6887034/episodes/feed",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76936164/media.mp3",
+      "artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6e846e2eaab3a20e3023a5e5bcf0f1ed.jpg",
+      "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg",
+      "duration": 3632,
+      "pub_date": "2026-12-09T00:01:00Z",
+      "episode_url": "https://www.spreaker.com/episode/the-connection-between-trance-music-and-the-worlds-earliest-podcast-from-29-bc--76936164",
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-7722145",
+      "added_at": "2026-12-09T14:00:52.621160Z"
+    },
     {
       "guid": "6b0f9666fae4fdba03a0f845",
       "title": "Ode to a scrapyard fire in the Limerick smog",
@@ -1589,22 +1605,6 @@
       "language": "en",
       "hosted_podcast_id": "podcastindex-7722145",
       "added_at": "2026-11-29T13:06:38.970043Z"
-    },
-    {
-      "guid": "676b50ec8e646d14de382794",
-      "title": "Merry Christmas you pinpricked Vincent's",
-      "podcast_title": "The Blindboy Podcast",
-      "description": "A festive tale about a bicycle and a threesome in the Dublin airport Maldron hotel <br /><br />Become a supporter of this podcast: <a href=\"https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support?utm_source=rss&utm_medium=rss&utm_campaign=rss\">https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support</a>.",
-      "feed_url": "https://www.spreaker.com/show/6887034/episodes/feed",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75416393/media.mp3",
-      "artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6e846e2eaab3a20e3023a5e5bcf0f1ed.jpg",
-      "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg",
-      "duration": 2803,
-      "pub_date": "2024-12-25T00:25:16Z",
-      "episode_url": "https://www.spreaker.com/episode/merry-christmas-you-pinpricked-vincent-s--75416393",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-7722145",
-      "added_at": "2026-11-29T13:06:38.970043Z"
     }
   ],
   "hosted_podcasts": [
@@ -1613,5 +1613,5 @@
       "title": "The Blindboy Podcast"
     }
   ],
-  "revision": "5c7aae37b1f14b9ed57d3d0dcb168deb4f9c9508cabcbe8c4756a253d6eb77e3"
+  "revision": "c5a444313498ece991f767d25d8d35b76baa4631507d3d1601b14139c3f47959"
 }
