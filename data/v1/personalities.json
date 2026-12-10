@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "languages": [
     "ca",
     "cs",
@@ -175,7 +175,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
       "feed_url": "https://podgod.ca/data/v1/personalities/demis-hassabis.json",
       "episode_count": 95,
-      "revision": "d06a29ff15feab3cae32ffe620dcc913d64465a4a08a4bf84ff279da6afac170",
+      "revision": "fea591d4c00a21142f28d556ac08b7641713a2effcc557f6eddbd3202cd1019a",
       "handle_entity_id": null
     },
     {
@@ -189,7 +189,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "revision": "654da16bc06161a5a56ae80a37d493358a46875170073c1f8dc96b869f9476a4",
+      "revision": "ade4509d60d2ca154a45cb12d333b64ea2a87cf86c2a010a7526fca04f8b8626",
       "handle_entity_id": null
     },
     {
@@ -302,7 +302,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
       "episode_count": 39,
-      "revision": "5d9c8e17b225c77af0436c35370de21f9f3b732c7af0b723a2eb4bd26ba2b341",
+      "revision": "61dc6d97be05824404049d434d25f048064ae523ee5016d601d4ef7ab654f186",
       "handle_entity_id": null
     },
     {
@@ -338,7 +338,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "c63f1e4829e07bea39d7c121e44b994a0083b927f56c68d06bea489bae427364",
+      "revision": "2e8a37f0df2c1db36f560c479a7602c9da60fefea4270dd93a1a30f7bcdf2b40",
       "handle_entity_id": null
     },
     {
@@ -407,7 +407,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
       "episode_count": 46,
-      "revision": "314cb9afa2cf5b421bff0e47adc50406fe80ce3b01e7d2ba2b2de9b21ebdeae4",
+      "revision": "db8bdd944981231a5a36c5049f3f7a82ec65ec6966dc4c4a3e0ded275d36d884",
       "handle_entity_id": null
     },
     {
@@ -527,8 +527,8 @@
       "title": "Stand-up comedian and podcaster",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "feed_url": "https://podgod.ca/data/v1/personalities/stavros-halkias.json",
-      "episode_count": 245,
-      "revision": "a08de42b9dfaa3f051ea5e37dd4a0324fa0d7a5c1cf56bc9cb272c4e4adc3aaf",
+      "episode_count": 246,
+      "revision": "1588c07dcb27ad6868107aff78291a54cc28693f854abe383543093658e53e08",
       "handle_entity_id": null,
       "nickname": "Stavvy",
       "hosted_podcasts": [
