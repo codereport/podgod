@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T22:15:40.027Z",
+  "updatedAt": "2026-12-10T14:07:03.302Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -273,18 +273,18 @@
           "podcast_title": "Varun Mayya",
           "episode_url": "",
           "audio_url": "https://traffic.megaphone.fm/VG5277856527.mp3",
-          "pub_date": "2026-12-08T01:16:48Z",
+          "pub_date": "2026-12-10T03:47:22Z",
           "language": "en",
-          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/4c49a708-b6f7-11f1-ac36-7fc143fd6674/image/3d111637683f8ad4027561a4ec492412.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/4c49a708-b6f7-11f1-ac36-7fc143fd6674/image/3d111637683f8ad4027561a4ec492412.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         },
         {
           "title": "AI and science with Demis Hassabis | The Royal Society x Nobel Prize",
           "podcast_title": "The Royal Society: Questions That Shape Our Future",
           "episode_url": "",
           "audio_url": "https://traffic.megaphone.fm/VG1853474890.mp3",
-          "pub_date": "2026-12-05T05:36:00Z",
+          "pub_date": "2026-12-09T17:36:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ededf7a4-cdb7-11f1-8fdd-3fa6bf980c48/image/9d8e4fb84aa09c3b4660290dcf1db089.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ededf7a4-cdb7-11f1-8fdd-3fa6bf980c48/image/9d8e4fb84aa09c3b4660290dcf1db089.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
       ]
     },
@@ -997,20 +997,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "episodes": [
         {
+          "title": "Bonus #210 - McDade's Maniacs Vol. 16 w/ Alon Elian [PATREON PREVIEW]",
+          "podcast_title": "Stavvy's World",
+          "episode_url": "https://siriusxm.com",
+          "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/20e5cb34-040a-4e68-b86d-1a51c9d72e42/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=20e5cb34-040a-4e68-b86d-1a51c9d72e42&feed=Fa0PP4fl",
+          "pub_date": "2026-12-10T11:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
+        },
+        {
           "title": "#210 - Kate Berlant",
           "podcast_title": "Stavvy's World",
           "episode_url": "https://siriusxm.com",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/82f5c3c5-d3d7-4f39-9c33-33a6888cfaf1/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=82f5c3c5-d3d7-4f39-9c33-33a6888cfaf1&feed=Fa0PP4fl",
           "pub_date": "2026-12-07T11:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
-        },
-        {
-          "title": "Bonus #209 - Live Call Show Vol. 47 [PATREON PREVIEW]",
-          "podcast_title": "Stavvy's World",
-          "episode_url": "https://siriusxm.com",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/fbdf19aa-492f-4d45-bc0e-5fa9a010d39b/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=fbdf19aa-492f-4d45-bc0e-5fa9a010d39b&feed=Fa0PP4fl",
-          "pub_date": "2026-12-03T11:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
         }
