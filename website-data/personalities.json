@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T14:09:06.658Z",
+  "updatedAt": "2026-12-11T18:46:29.865Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -243,6 +243,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
       "episodes": [
         {
+          "title": "Is Linux the perfect operating system? - Omarchy interview with DHH",
+          "podcast_title": "NetworkChuck",
+          "episode_url": "https://podcasts.apple.com/us/podcast/is-linux-the-perfect-operating-system-omarchy/id6816954496?i=1000801873341&uo=4",
+          "audio_url": "https://traffic.megaphone.fm/PODAGEN1774845514.mp3",
+          "pub_date": "2026-12-11T09:30:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/0f/dd/390fdde6-be99-e9fe-10fe-3c363b192e7d/mza_118121173553925381.jpg/600x600bb.jpg"
+        },
+        {
           "title": "Why the Agent Era Needs a New Operating System | DHH",
           "podcast_title": "The a16z Show",
           "episode_url": "https://podcasts.apple.com/us/podcast/why-the-agent-era-needs-a-new-operating-system-dhh/id842818711?i=1000803152201&uo=4",
@@ -250,15 +259,6 @@
           "pub_date": "2026-11-20T15:48:13Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3e/04/91/3e049169-5b95-784c-2197-01cfff9f41eb/mza_10026788811025472218.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Tech Genius Reveals Why The AI Revolution is Inevitable | David Heinemeier Hansson",
-          "podcast_title": "Decoded Genius",
-          "episode_url": "https://podcasts.apple.com/us/podcast/tech-genius-reveals-why-the-ai-revolution-is/id6785087782?i=1000792387787&uo=4",
-          "audio_url": "https://media.transistor.fm/3a26078f/aa145579.mp3",
-          "pub_date": "2026-09-30T13:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ca/98/f3/ca98f359-f9f3-7eff-92fd-f45ac4c89817/mza_3575793758640901515.jpeg/600x600bb.jpg"
         }
       ]
     },
