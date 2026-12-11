@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T14:07:03.302Z",
+  "updatedAt": "2026-12-11T14:09:06.658Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -35,22 +35,22 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
       "episodes": [
         {
-          "title": "Building makemore Part 2: MLP",
-          "podcast_title": "Andrej Karpathy: Deep Dives Into AI",
+          "title": "Building makemore Part 4: Becoming a Backprop Ninja",
+          "podcast_title": "Andrej Karpathy",
           "episode_url": "",
-          "audio_url": "https://traffic.megaphone.fm/PODAGEN1875375747.mp3",
-          "pub_date": "2026-12-09T01:05:00Z",
+          "audio_url": "https://traffic.megaphone.fm/PODAGEN4619191311.mp3",
+          "pub_date": "2026-11-14T05:43:20Z",
           "language": "en",
-          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+          "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         },
         {
-          "title": "Building makemore Part 5: Building a WaveNet",
-          "podcast_title": "Andrej Karpathy: Deep Dives Into AI",
+          "title": "Let's build GPT: from scratch, in code, spelled out.",
+          "podcast_title": "Andrej Karpathy",
           "episode_url": "",
-          "audio_url": "https://traffic.megaphone.fm/PODAGEN1690142541.mp3",
-          "pub_date": "2026-12-09T00:35:00Z",
+          "audio_url": "https://traffic.megaphone.fm/PODAGEN1412575564.mp3",
+          "pub_date": "2026-11-13T19:30:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+          "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
       ]
     },
@@ -373,6 +373,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
       "episodes": [
         {
+          "title": "Racing to Superintelligence Is Nuclear Madness - Geoffrey Hinton",
+          "podcast_title": "Future of Life Institute Podcast",
+          "episode_url": "https://podcasts.apple.com/us/podcast/racing-to-superintelligence-is-nuclear-madness-geoffrey/id1170991978?i=1000806962578&uo=4",
+          "audio_url": "https://media.transistor.fm/cca61213/2af407c4.mp3",
+          "pub_date": "2026-12-11T13:04:43Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/c2/24/09c224e2-b2fe-5784-2d88-51eeecbd310b/mza_6769889003506547070.jpg/600x600bb.jpg"
+        },
+        {
           "title": "The Most Productive Hour You’ll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton",
           "podcast_title": "I've Got Questions with Sinead Bovell",
           "episode_url": "https://podcasts.apple.com/us/podcast/the-most-productive-hour-youll-spend-on-ai-its/id1841491246?i=1000803769453&uo=4",
@@ -380,15 +389,6 @@
           "pub_date": "2026-11-24T11:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ce/34/ee/ce34eea2-62c0-3f76-7323-7887cb46f520/mza_6579371249322004423.png/600x600bb.jpg"
-        },
-        {
-          "title": "The “godfather of AI” on the risks that worry him most | Geoffrey Hinton",
-          "podcast_title": "TED Talks Daily",
-          "episode_url": "http://go.ted.com/GeoffreyHinton",
-          "audio_url": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afc7f5d22c8b5ded545df81/media.mp3",
-          "pub_date": "2026-11-18T21:46:01Z",
-          "language": "en",
-          "podcast_artwork_url": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png"
         }
       ]
     },
@@ -711,6 +711,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "episodes": [
         {
+          "title": "Lisa Su Address to MIT Class of 2026",
+          "podcast_title": "Billionaire Talks",
+          "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000804682164&uo=4",
+          "audio_url": "https://traffic.megaphone.fm/PODAGEN1346448951.mp3",
+          "pub_date": "2026-12-11T10:44:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/45/4f/3a/454f3a36-2650-4940-76f8-6d6da1d66887/mza_15186216190381520201.jpg/600x600bb.jpg"
+        },
+        {
           "title": "How AMD's Lisa Su Views the Future of AI",
           "podcast_title": "Harvard Business Review",
           "episode_url": "https://podcasts.apple.com/us/podcast/how-amds-lisa-su-views-the-future-of-ai/id1886705492?i=1000756327576&uo=4",
@@ -718,15 +727,6 @@
           "pub_date": "2026-12-07T12:32:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/a1/c3/8ca1c339-1e99-5aa5-089a-9b1a512c3083/mza_1808301085359790020.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Lisa Su Address to MIT Class of 2026",
-          "podcast_title": "Billionaire Talks",
-          "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000804682164&uo=4",
-          "audio_url": "https://traffic.megaphone.fm/PODAGEN1346448951.mp3",
-          "pub_date": "2026-12-01T14:19:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/45/4f/3a/454f3a36-2650-4940-76f8-6d6da1d66887/mza_15186216190381520201.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -815,6 +815,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/pete-holmes.png?v=c467e8a6",
       "episodes": [
         {
+          "title": "Ep. 301 – Lovingkindness Series: Pete Holmes",
+          "podcast_title": "Metta Hour with Sharon Salzberg",
+          "episode_url": "https://podcasts.apple.com/us/podcast/ep-301-lovingkindness-series-pete-holmes/id923019021?i=1000806791997&uo=4",
+          "audio_url": "https://rss.art19.com/episodes/fffa2f21-2ee8-42b3-ae2a-72b532441a96.mp3?rss_browser=BAhJIglpVE1TBjoGRVQ%3D--4577cbcc3cc5282be318e551563630a2c5c2f06f",
+          "pub_date": "2026-12-10T15:15:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/a1/e3/ec/a1e3ecdc-a57f-a9d8-9974-b405d595a198/mza_9375383689518154282.jpeg/600x600bb.jpg"
+        },
+        {
           "title": "Pete Holmes on God, Truth, and Finding Humor in the Big Questions",
           "podcast_title": "The Lisa Show",
           "episode_url": "https://podcasts.apple.com/us/podcast/pete-holmes-on-god-truth-and-finding-humor-in-the/id1436541189?i=1000796078488&uo=4",
@@ -822,15 +831,6 @@
           "pub_date": "2026-10-13T06:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/1d/b1/27/1db12720-a279-516d-cf51-afaf6003781a/mza_7449866227835093187.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Two Whats?! And A Wow! People Who Wow Edition – Pete Holmes – Guess the True Facts about this Comedian, Actor, Podcaster, and Author!",
-          "podcast_title": "Wow in the World",
-          "episode_url": "https://podcasts.apple.com/us/podcast/two-whats-and-a-wow-people-who-wow-edition-pete/id1233834541?i=1000791582025&uo=4",
-          "audio_url": "https://pscrb.fm/rss/p/rss.art19.com/episodes/718c3709-e2f3-4480-bb8f-5fa6357158a2.mp3?rss_browser=BAhJIglpVE1TBjoGRVQ%3D--4577cbcc3cc5282be318e551563630a2c5c2f06f",
-          "pub_date": "2026-09-25T07:01:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/b0/4a/4cb04a06-4e0a-d534-2a28-3f2fb37fa14e/mza_14610475686329584932.jpeg/600x600bb.jpg"
         }
       ]
     },
@@ -960,7 +960,7 @@
           "audio_url": "https://www.buzzsprout.com/1501960/episodes/18304237-episode-263-the-sean-parent-origin-story.mp3",
           "pub_date": "2025-12-05T13:00:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ff/20/90/ff20903c-a341-8111-6ee9-e75793f10ebe/mza_9720895112286812421.jpg/600x600bb.jpg"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2a/f2/41/2af241f8-302d-c20a-31cf-2a0899487f73/mza_1594774640294118633.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -1051,11 +1051,11 @@
         {
           "title": "Building the Future: Sundar Pichai on A.I., Regulation and What’s Next for Google",
           "podcast_title": "New York Times Events: Conversations Shaping Markets",
-          "episode_url": "",
+          "episode_url": "https://podcasts.apple.com/us/podcast/building-the-future-sundar-pichai-on-a-i/id6837325032?i=1000803139052&uo=4",
           "audio_url": "https://traffic.megaphone.fm/VG5660013751.mp3",
-          "pub_date": "2026-12-01T18:08:00Z",
+          "pub_date": "2026-12-11T05:52:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/1e8aee6c-e447-11f1-a785-7fa01e9639f0/image/55e44e9ed8252f47b9250da7ecdc9eb4.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/de/db/57dedbf6-3df7-e618-aed9-b630dc2fe65c/mza_11470894333246340198.jpg/600x600bb.jpg"
         },
         {
           "title": "Sundar Pichai on what's next for Google Gemini, Waymo, and data centers in space",
