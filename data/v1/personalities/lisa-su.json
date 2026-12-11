@@ -4,8 +4,25 @@
   "name": "Lisa Su",
   "title": "AMD CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "episodes": [
+    {
+      "guid": "d27e3ac8-eb86-11f1-943d-572e057b1ac5",
+      "title": "Lisa Su Address to MIT Class of 2026",
+      "podcast_title": "Billionaire Talks",
+      "description": "Lisa Su ’90, SM ’91, PhD ’94, a leading executive in the semiconductor industry and head of the company Advanced Micro Devices (AMD), delivers the address at the OneMIT Commencement Ceremony on Thursday, May 28, 2026.Watch more videos from MIT: http://www.youtube.com/user/MITNewsOffice?sub_confirmation=1The Massachusetts Institute of Technology is an independent, coeducational, privately endowed university in Cambridge, Massachusetts. Our mission is to advance knowledge; to educate students in science, engineering, technology, humanities and social sciences; and to tackle the most pressing problems facing the world today. We are a community of hands-on problem-solvers in love with fundamental science and eager to make the world a better place. The MIT YouTube channel features videos about all types of MIT research, including the robot cheetah, LIGO, gravitational waves, mathematics, and bombardier beetles, as well as videos on origami, time capsules, and other aspects of life and culture on the MIT campus. Our goal is to open the doors of MIT and bring the Institute to the world through video.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/greatest-business-money-talks",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN1346448951.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ae/0a/a9/ae0aa9d9-4bea-90c0-bf46-6064d14d5199/mza_2028161963414764302.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/45/4f/3a/454f3a36-2650-4940-76f8-6d6da1d66887/mza_15186216190381520201.jpg/600x600bb.jpg",
+      "collection_id": 6829489125,
+      "duration": 1243,
+      "pub_date": "2026-12-11T10:44:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000804682164&uo=4",
+      "language": "en",
+      "itunes_id": 1000804682164,
+      "added_at": "2026-12-02T14:00:46.148426Z"
+    },
     {
       "guid": "18d195ae-0e3f-11f1-ab00-2bf2035c5693",
       "title": "How AMD's Lisa Su Views the Future of AI",
@@ -22,23 +39,6 @@
       "itunes_id": 1000756327576,
       "added_at": "2026-06-09T19:25:53.673692Z",
       "language": "en"
-    },
-    {
-      "guid": "d27e3ac8-eb86-11f1-943d-572e057b1ac5",
-      "title": "Lisa Su Address to MIT Class of 2026",
-      "podcast_title": "Billionaire Talks",
-      "description": "Lisa Su ’90, SM ’91, PhD ’94, a leading executive in the semiconductor industry and head of the company Advanced Micro Devices (AMD), delivers the address at the OneMIT Commencement Ceremony on Thursday, May 28, 2026.Watch more videos from MIT: http://www.youtube.com/user/MITNewsOffice?sub_confirmation=1The Massachusetts Institute of Technology is an independent, coeducational, privately endowed university in Cambridge, Massachusetts. Our mission is to advance knowledge; to educate students in science, engineering, technology, humanities and social sciences; and to tackle the most pressing problems facing the world today. We are a community of hands-on problem-solvers in love with fundamental science and eager to make the world a better place. The MIT YouTube channel features videos about all types of MIT research, including the robot cheetah, LIGO, gravitational waves, mathematics, and bombardier beetles, as well as videos on origami, time capsules, and other aspects of life and culture on the MIT campus. Our goal is to open the doors of MIT and bring the Institute to the world through video.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/greatest-business-money-talks",
-      "audio_url": "https://traffic.megaphone.fm/PODAGEN1346448951.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ae/0a/a9/ae0aa9d9-4bea-90c0-bf46-6064d14d5199/mza_2028161963414764302.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/45/4f/3a/454f3a36-2650-4940-76f8-6d6da1d66887/mza_15186216190381520201.jpg/600x600bb.jpg",
-      "collection_id": 6829489125,
-      "duration": 1243,
-      "pub_date": "2026-12-01T14:19:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000804682164&uo=4",
-      "language": "en",
-      "itunes_id": 1000804682164,
-      "added_at": "2026-12-02T14:00:46.148426Z"
     },
     {
       "guid": "ad842032-fd32-46cf-916d-e8aa9d6f6dea",
@@ -517,5 +517,5 @@
       "language": "en"
     }
   ],
-  "revision": "acca141545e1c9f43574ccf202dd0406413d84b28f99761f06f355cd4388e5c0"
+  "revision": "668a6eedcffa072adefcc294dea99e9b4664eeec9add9b2939ff0687d58929c2"
 }

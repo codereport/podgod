@@ -4,8 +4,25 @@
   "name": "David Heinemeier Hansson",
   "title": "Software developer and entrepreneur",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "episodes": [
+    {
+      "guid": "32f1bfea-bdf3-11f1-a227-afd2708c3f48",
+      "title": "Is Linux the perfect operating system? - Omarchy interview with DHH",
+      "podcast_title": "NetworkChuck",
+      "description": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/networkchuck",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN1774845514.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/95/d2/8b/95d28b17-8a2f-ee11-05dc-86e72b6b1527/mza_7489006063123420759.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/0f/dd/390fdde6-be99-e9fe-10fe-3c363b192e7d/mza_118121173553925381.jpg/600x600bb.jpg",
+      "collection_id": 6816954496,
+      "duration": 2747,
+      "pub_date": "2026-12-11T09:30:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/is-linux-the-perfect-operating-system-omarchy/id6816954496?i=1000801873341&uo=4",
+      "language": "en",
+      "itunes_id": 1000801873341,
+      "added_at": "2026-12-11T14:00:40.843003Z"
+    },
     {
       "guid": "https://jp.giants.best/book/remote-office-not-required.html",
       "title": "【要約】リモートワーク：オフィス不要論と「大人を大人として扱う」働き方革命 — Jason Fried & David Heinemeier Hansson",
@@ -618,5 +635,5 @@
     }
   ],
   "nickname": "DHH",
-  "revision": "cd7f080b58adffa5d015a8adea004cbfe3b09e31572c0a4b3713be64e430999d"
+  "revision": "3cb68801c2c018f1373c1c7eecfd4f0df8fe639ed91c25b737bd9357d3b3d934"
 }

@@ -4,8 +4,25 @@
   "name": "Pete Holmes",
   "title": "Comedian and podcast host",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/pete-holmes.png?v=c467e8a6",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "episodes": [
+    {
+      "guid": "gid://art19-episode-locator/V0/ZEW5tfWQJDrGXIWeiddWooR29Fa2DZ1ZTklMgU-ZAm8",
+      "title": "Ep. 301 – Lovingkindness Series: Pete Holmes",
+      "podcast_title": "Metta Hour with Sharon Salzberg",
+      "description": "Pete Holmes joins Sharon for the inaugural episode of the Lovingkindness Series, honoring Sharon’s forthcoming book, Living Lovingkindness Workbook. \nIn this series, Sharon speaks with teachers, colleagues, and researchers about the many ways lovingkindness shows up in our lives. Learn the nuances of embodying metta to live with greater connection and care. Pete Holmes is an American stand-up comedian, actor, writer, producer, and podcaster. He is known for creating and starring in HBO's Crashing, hosting The Pete Holmes Show on TBS, and hosting the podcast You Made It Weird. Pete is also a NY Times best-selling author. His latest book, Spells to Cast on Your Parents, was published in 2026 by Doubleday Books. This is Pete’s second appearance on the Metta Hour Podcast.\nIn this conversation, Sharon and Pete speak about:\n• How Pete first connected with Ram Dass\n• Pete’s first psychedelic experience \n• Reparenting ourselves with our teachers\n• Pete’s teacher Richard Roar\n• Father Greg Boyle’s audiobooks\n• Being open-hearted in show business\n• Comedy as a benevolent manipulation \n• Whatever happens is the show\n• “Yes, Thank-You” as a practice\n• What Ram Dass said to Pete about love\n• The image of a mirror for love\n• Pete’s book, “Spells to Cast on Your Parents”\n• What’s on the horizon for Pete\nAdditional Resources\nPete closes the conversation with a short reflection. You can learn more about Pete Holmes work, podcast, and tour dates right here. Pre-order a copy of the Living Lovingkindness Workbook right here.\nRelated Metta Hour Episodes\nEpisode 208: Pete’s first episode on the Metta Hour, released in 2023 as part of the Real Life Series.\nSee Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info.",
+      "feed_url": "https://rss.art19.com/metta-hour-with-sharon-salzberg",
+      "audio_url": "https://rss.art19.com/episodes/fffa2f21-2ee8-42b3-ae2a-72b532441a96.mp3?rss_browser=BAhJIglpVE1TBjoGRVQ%3D--4577cbcc3cc5282be318e551563630a2c5c2f06f",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/a1/e3/ec/a1e3ecdc-a57f-a9d8-9974-b405d595a198/mza_9375383689518154282.jpeg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/a1/e3/ec/a1e3ecdc-a57f-a9d8-9974-b405d595a198/mza_9375383689518154282.jpeg/600x600bb.jpg",
+      "collection_id": 923019021,
+      "duration": 4529,
+      "pub_date": "2026-12-10T15:15:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/ep-301-lovingkindness-series-pete-holmes/id923019021?i=1000806791997&uo=4",
+      "language": "en",
+      "itunes_id": 1000806791997,
+      "added_at": "2026-12-11T14:00:40.843003Z"
+    },
     {
       "guid": "423a58e0e969-476d-81ea-a22042b82b3a",
       "title": "Pete Holmes on God, Truth, and Finding Humor in the Big Questions",
@@ -279,5 +296,5 @@
       "added_at": "2026-11-23T02:52:43.092044Z"
     }
   ],
-  "revision": "7b03c2082169cdd20e9ead54c48b6633b1e868a1a75fc32eb027d21ae1e2fd46"
+  "revision": "77c26976a714c798892714e44b2bbabc1815ba031ac3d3bee8c6d2597e63b1bb"
 }

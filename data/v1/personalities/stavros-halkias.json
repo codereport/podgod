@@ -4,8 +4,25 @@
   "name": "Stavros Halkias",
   "title": "Stand-up comedian and podcaster",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "episodes": [
+    {
+      "guid": "767c7023-3dd2-442b-b48c-252f08ebbebe",
+      "title": "Best Of The Comedians Pt. 2: Stavros Halkias, D.L. Hughley, Zarna Garg, Josh Johnson, Funny Marco & Sam Morril (Bonus Audio Drop)",
+      "podcast_title": "On Par with Maury Povich",
+      "description": "Maury brings back the funniest moments from this season of On Par. Stavros Halkias kicks things off by pitching Maury on show titles, explains why his bachelor party skipped Maury for WWE SmackDown, and gets into weed and the GLP-1 era. D.L. Hughley tells the story of a robbery on the road, cash stuffed in his boots, and a granite countertop, then reveals what really happened the night Don Lemon was arrested. Zarna Garg talks about running a marathon, plays everybody's therapist, and explains why her husband still doesn't get her business. Josh Johnson breaks down the Nvidia honeypot (with an Obama impression), a cat burglar, and why he can't draw a comic book. Funny Marco flips the script and interviews Maury himself, from Jerry Springer to paternity tests, and tells the story of the man named Cornbread who made him \"Funny.\" And Sam Morril closes it out with Karl-Anthony Towns' parents, the zinger that made Howard Cosell hate Maury forever, and meeting his girlfriend on Hinge.\n FEATURING Stavros Halkias • D.L. Hughley • Zarna Garg • Josh Johnson • Funny Marco • Sam Morril\n Who made you laugh the hardest? Tell us in the comments.\n CHAPTERS\n 00:00 - Stavros Halkias\n 07:56 - D.L. Hughley\n 15:39 - Zarna Garg\n 23:27 - Josh Johnson\n 31:33 - Funny Marco\n 38:56 - Sam Morril\n __\n Join the On Par Fam for the inside scoop on the pod:\n https://mailchi.mp/e7852d0fc197/join-the-on-par-fam\n Subscribe for more legends, no filters.\n 🎧 LISTEN & SUBSCRIBE\n 🔹 Apple Podcasts: https://bit.ly/42mhOM6\n 🔹 Spotify: https://bit.ly/43zDzJC\n 📱 FIND MAURY\n 🔹 TikTok: https://www.tiktok.com/@onparpod\n 🔹 Instagram: https://www.instagram.com/onparpod/?hl=en\n  🔹 YouTube: @onparpod\n 🔹 Substack: https://substack.com/@onparwithmaurypovich\n  🔹 X: https://x.com/MauryOnPar\n LIKE and SUBSCRIBE to stay On Par with Maury for new episodes and special guests every week! 🎙️ #MauryPovich #OnPar #Comedy #StandUpComedy",
+      "feed_url": "https://rss.libsyn.com/shows/632864/destinations/5586374.xml",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/6362a899-28d1-4424-8de3-15c40be8ccf9/Best_of_the_Comedians_Part_II_-_Version_B.mp3?dest-id=5586374",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/59/03/7f5903ec-9dc3-b324-38db-6687d3f3b8de/mza_10452429799388463260.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/59/03/7f5903ec-9dc3-b324-38db-6687d3f3b8de/mza_10452429799388463260.jpg/600x600bb.jpg",
+      "collection_id": 1803175670,
+      "duration": 2678,
+      "pub_date": "2026-12-11T05:01:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/best-of-the-comedians-pt-2-stavros-halkias-d/id1803175670?i=1000806912238&uo=4",
+      "language": "en",
+      "itunes_id": 1000806912238,
+      "added_at": "2026-12-11T14:00:40.843003Z"
+    },
     {
       "guid": "db0f1bf3-c1f7-4f37-9852-a882c42a6d61",
       "title": "Bonus #210 - McDade's Maniacs Vol. 16 w/ Alon Elian [PATREON PREVIEW]",
@@ -790,7 +807,7 @@
       "feed_url": "https://feeds.megaphone.fm/CNE9045642351",
       "audio_url": "https://traffic.megaphone.fm/CNE6620995266.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/e0/3f/13e03ff8-4992-f98f-d3b8-9c50f3cbd22d/mza_678735807987604997.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/61/91/ba6191c3-e893-e0d1-0318-76f21cf43302/mza_16816563586937088209.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1e/d2/86/1ed286c0-cccc-c0e9-04ac-7c575a7d0db3/mza_10889608181420999228.jpg/600x600bb.jpg",
       "collection_id": 1462693827,
       "duration": 3411,
       "pub_date": "2026-09-09T09:00:00Z",
@@ -4009,5 +4026,5 @@
       "title": "Stavvy's World"
     }
   ],
-  "revision": "1588c07dcb27ad6868107aff78291a54cc28693f854abe383543093658e53e08"
+  "revision": "d3a21f55b3083a39119ba9038537400310931a6e4534479356507fbb9edc10ff"
 }

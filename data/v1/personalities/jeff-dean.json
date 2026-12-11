@@ -4,7 +4,7 @@
   "name": "Jeff Dean",
   "title": "Google senior fellow and researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/jeff-dean.png?v=35e65948",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "episodes": [
     {
       "guid": "prompt-daily-ep053",
@@ -31,7 +31,7 @@
       "feed_url": "https://rss.buzzsprout.com/2207817.rss",
       "audio_url": "https://www.buzzsprout.com/2207817/episodes/20218676-ai-news-today-jeff-dean-s-1-2b-seed-for-discovery-loop.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b3/5c/5e/b35c5eb5-47db-20a0-1047-4ad1890036ce/mza_11064190535931915637.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/db/72/77db7233-b5cf-4be0-0795-d01e82c54539/mza_8964102975043089495.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9b/44/c9/9b44c90d-09f7-fb94-a682-c992db97ce4c/mza_16744397008775618714.jpg/600x600bb.jpg",
       "collection_id": 1693306495,
       "duration": 624,
       "pub_date": "2026-12-03T11:16:43Z",
@@ -235,7 +235,7 @@
       "feed_url": "https://rss.buzzsprout.com/2207817.rss",
       "audio_url": "https://www.buzzsprout.com/2207817/episodes/19624280-the-architects-leave-the-building-hassabis-steps-back-jeff-dean-exits-after-27-years-and-google-funds-the-startup-automating-science-august-10-2026.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/db/72/77db7233-b5cf-4be0-0795-d01e82c54539/mza_8964102975043089495.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/db/72/77db7233-b5cf-4be0-0795-d01e82c54539/mza_8964102975043089495.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9b/44/c9/9b44c90d-09f7-fb94-a682-c992db97ce4c/mza_16744397008775618714.jpg/600x600bb.jpg",
       "collection_id": 1693306495,
       "duration": 831,
       "pub_date": "2026-08-10T10:29:32Z",
@@ -517,5 +517,5 @@
       "added_at": "2026-08-14T17:11:57.250464Z"
     }
   ],
-  "revision": "dbcf9e78783f1023341332d385d03ddee312b4767c3e8875b49b5c3c03a89275"
+  "revision": "6a610cf0f104968fa88a29a4facc33a47b016a06ba56f4ef9955fd61f59fc430"
 }

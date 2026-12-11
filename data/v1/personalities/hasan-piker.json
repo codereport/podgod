@@ -4,7 +4,7 @@
   "name": "Hasan Piker",
   "title": "Political commentator and streamer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "episodes": [
     {
       "guid": "100358a2-f261-11f1-9c47-9fb6c07f3693",
@@ -1478,7 +1478,7 @@
       "feed_url": "https://rss.buzzsprout.com/1850247.rss",
       "audio_url": "https://prfx.byspotify.com/e/https://pscrb.fm/rss/p/www.buzzsprout.com/1850247/episodes/19696285-hasan-piker-mocks-the-death-of-charlie-kirk-as-communist-party-membership-surges.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/20/6a/7d/206a7dae-2757-f69f-0d27-659ca313dccf/mza_4248194461592754112.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/38/34/06/383406a1-fa12-dcfe-696d-369a0a49b771/mza_544141798105713935.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b7/ec/c0/b7ecc0e4-b8a6-a2e8-dc45-305d08c51058/mza_1075237846384361397.jpg/600x600bb.jpg",
       "collection_id": 1585243541,
       "duration": 3174,
       "pub_date": "2026-08-24T21:00:00Z",
@@ -1697,5 +1697,5 @@
       "title": "Fear&"
     }
   ],
-  "revision": "6f5c14be9a68a45016be0ba4d209178eded5076c5509313d7746349b8c70b3f4"
+  "revision": "2b55c7fb68d42756cb48529d5b057dd913d5dc9613c34864e4375aff7b53e1aa"
 }

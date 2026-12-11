@@ -4,8 +4,24 @@
   "name": "Demis Hassabis",
   "title": "DeepMind CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "episodes": [
+    {
+      "guid": "19757bb1-6493-4570-a7eb-78ac3c1e3d6b",
+      "title": "Why Demis Hassabis Left Google DeepMind | Sebastian Mallaby",
+      "podcast_title": "MTS",
+      "description": "<p>Author and Council on Foreign Relations Senior Fellow Sebastian Mallaby discusses his biography of Demis Hassabis, why Hassabis stepped down from Google DeepMind in August 2026, and how Google caught back up to the frontier with Gemini 4 Neon. He also previews his upcoming book on Dario Amodei and Anthropic, traces Eliezer Yudkowsky’s behind-the-scenes role in funding DeepMind and Anthropic, and compares the motivations of Sam Altman, Elon Musk, and Hassabis.</p><p><br></p><p>Check out our sponsor Lovable: <a href=\"https://lovable.dev\"><u>https://lovable.dev.</u></a> Turn ideas into software people love.</p><p>--</p><p><a href=\"https://x.com/scmallaby\" target=\"_blank\" rel=\"noopener noreferer\"><br></a></p><p><br>MTS chronicles the singularity, live. Monitoring the situation of tech and AI.<br></p><p>Follow MTS: </p><p>X |<a href=\"https://twitter.com/MTSlive\"> <u>⁠</u></a><a href=\"https://twitter.com/MTSlive%E2%81%A0\"><u>https://twitter.com/MTSlive⁠</u></a></p><p>YouTube |<a href=\"https://www.youtube.com/@mtsituation\"> <u>⁠</u></a><a href=\"https://www.youtube.com/@mtsituation%E2%81%A0\"><u>https://www.youtube.com/@mtsituation⁠</u></a></p><p>Spotify |<a href=\"https://open.spotify.com/show/4HUNNmV1pjV7CW6Lphm1rM\"> <u>⁠https://open.spotify.com/show/4HUNNmV1pjV7CW6Lphm1rM⁠</u></a> </p><p>Apple |<a href=\"https://podcasts.apple.com/us/podcast/mts/id1891088763\"> <u>⁠https://podcasts.apple.com/us/podcast/mts/id1891088763⁠</u></a> </p><p>Substack |<a href=\"https://mtslive.substack.com/\"> <u>⁠</u></a><a href=\"https://mtslive.substack.com/%E2%81%A0\"><u>https://mtslive.substack.com/⁠</u></a></p><p>–</p><p>Brought to you by:</p><p><strong>Mongo DB</strong> - Anyone can prototype an agent. Learn how to get them into production on September 30th in New York - register at <a href=\"https://www.mongodb.com/events/mongodb-local/nyc\"><u>https://www.mongodb.com/events/mongodb-local/nyc</u></a></p><p><strong>Chargebee</strong> - Billing and monetization infrastructure for the AI era. <a href=\"https://www.chargebee.com/\"><u>https://www.chargebee.com/</u></a></p><p><strong>Lovable</strong> - Turn ideas into software people love with Lovable. Start today at <a href=\"https://lovable.dev/\"><u>https://lovable.dev/</u></a></p><p><strong>ElevenLabs</strong> -  AI that communicates at human level across every channel and modality. <a href=\"http://elevenlabs.io/mts\"><u>https://elevenlabs.io/mts</u></a></p><p><strong>Factory</strong> - A 24/7 system turning signals into production software. Visit<a href=\"https://factory.com/\"> <u>https://factory.com/</u></a></p><p><strong>Neon </strong>(by Databricks) - Scale your startup on Neon. The Postgres backend for apps and agents. Built by Databricks.<a href=\"https://neon.com/mts\"> </a>⁠<a href=\"https://neon.com/mts%E2%81%A0\"><u>https://neon.com/mts⁠</u></a></p><p>Today’s stream is sponsored by <strong>VCX</strong>, the public ticker for private tech. Head over to <a href=\"http://getvcx.com\"><u>http://getvcx.com</u></a>  to learn more</p><p><strong>Kong</strong> - The AI connectivity platform. Connect APIs, LLMs, agents, and systems with serious security and governance. <a href=\"https://konghq.com\"><u>https://konghq.com</u></a></p><p><strong>Larridin</strong> - Finally prove what your AI investment is worth. Head to <a href=\"https://larridin.com/\"><u>https://larridin.com/</u></a> today to start measuring your AI’s bottom line.</p><p><strong>Blitzy</strong> - Autonomous software development for enterprise codebases. Ship 5x faster. <a href=\"https://blitzy.com\"><u>https://blitzy.com</u></a></p><p><strong>Arena</strong> - Measuring AI performance in the real world. ⁠<a href=\"https://arena.ai/%E2%81%A0\"><u>https://arena.ai/⁠</u></a></p><p><strong>AdQuick</strong> - Make your brand a billboard. Out-of-home advertising as easy to scale as digital. <a href=\"https://adquick.com\"><u>https://adquick.com</u></a></p><p><strong>Clickhouse</strong> - The real-time database that keeps up with all of it. <a href=\"https://clickhouse.c",
+      "feed_url": "https://anchor.fm/s/1110125e0/podcast/rss",
+      "audio_url": "https://anchor.fm/s/1110125e0/podcast/play/131085739/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438983818-44100-2-faa0c56b650f38.mp3",
+      "artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45702552/45702552-1776458034725-cba0ced43e40c.jpg",
+      "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45702552/45702552-1776458034725-cba0ced43e40c.jpg",
+      "duration": 1660,
+      "pub_date": "2026-12-10T15:36:34Z",
+      "episode_url": "https://podcasters.spotify.com/pod/show/mts-production/episodes/Why-Demis-Hassabis-Left-Google-DeepMind--Sebastian-Mallaby-e3tutvb",
+      "language": "en",
+      "podcastindex_id": 64457475316,
+      "added_at": "2026-12-11T14:00:40.843003Z"
+    },
     {
       "guid": "8dfeba9c-b767-11f1-8fb9-436ad529e9a8",
       "title": "Demis Hassabis On AGI, Advice For Indian Engineers, AI In Gaming and More",
@@ -751,7 +767,7 @@
       "itunes_id": 1000769676213,
       "added_at": "2026-06-06T18:31:07.224008Z",
       "description": "<p>Demis Hassabis says we’re in the ‘foothills of the singularity’</p><p>In this exclusive conversation, Rowan Cheung (@<a href='https://x.com/rowancheung'>rowancheung</a>) sat down with DeepMind CEO Demis Hassabis (@<a href='https://x.com/demishassabis'>demishassabis</a>) to break down:</p><ul><li>Why AGI is coming in 2030, plus or minus a year</li><li>How AI will compress drug discovery from 10 years to weeks</li><li>Why glasses are the killer app form factor AI was waiting for</li><li>What Demis will work on after AGI (and what's left for human meaning)</li></ul><p>__<br/><br/>Join our daily AI newsletter: <a href='https://www.therundown.ai/subscribe'>https://www.therundown.ai/subscribe</a><br/>Learn AI hands-on with our AI University: <a href='https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbmVJUkEya214cUJ0ZHFZWTFQRjBHS1p6SVl5d3xBQ3Jtc0tsZk1YbExUeXl6UFl2N0F5WkZuclFsVl9acFJfbXNXWVBxN1dPd1Fmd0Q2bjBNVWhwVi1LMGlfMEdrNDc3ZHUzOGpMVXkyMmRCd0pYTTJfSWpsc3k3aVVEOWtMcXFNc3MwVVc3VHlwYVowVVVTZGVaQQ&q=https%3A%2F%2Frundown.ai%2Fai-university%2F&v=Vy3OkbtUa5k'>https://rundown.ai/ai-university/</a></p>",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/ad/d7/3cadd79d-01f1-e904-d0d7-d860fa3bd4a9/mza_6251890879681075729.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ae/96/17/ae96171a-dbb6-31f1-1ce5-4b7cf0ac8617/mza_8773890606151181206.jpg/600x600bb.jpg",
       "collection_id": 1689006106,
       "podcastindex_id": 55270473862,
       "language": "en"
@@ -1430,7 +1446,7 @@
       "itunes_id": 1000742014987,
       "added_at": "2026-06-06T18:31:07.224008Z",
       "description": "The condensed highlights of hours of AI lab leader interviews, model releases, Gemini 3 Flash insights (plus it’s hidden flaw), Hassabis’ ‘proto-AGI’ and much more…\n\nhttps://matsprogram.org/apply?utm_source=ai-explained&utm_medium=youtube&utm_campaign=s26  \n\nAlso, do check out my new app: https://lmcouncil.ai\n\nChapters: \n00:00 - Introduction\n00:50 - Results\n02:44 - But… the Flaw\n04:49 - So Benchmarks are fake? No\n07:37 - Spatial Reasoning + Hassabis\n10:06 - Proto-AGI\n12:07 - Minimal AGI\n15:07 - Compute Slowdown\n17:56 - New Data Paradigm\n\nGemini 3 Flash: https://deepmind.google/models/gemini/flash/\n\nHassabis Interview: https://www.youtube.com/watch?v=PqVbypvxDto\nLegg Interview: https://www.youtube.com/watch?v=l3u_FAv33G0\nPre-training Lead Interview: https://www.youtube.com/watch?v=cNGDAqFXvew\nAltman Interview: https://www.youtube.com/watch?v=2P27Ef-LLuQ\nBrockman Video: https://x.com/OpenAI/status/2001336514786017417\nPost-Training Reveal: https://x.com/OfficialLoganK/status/2001742530472534442\n\nHallucinations Paper: https://cdn.openai.com/pdf/d04913be-3f6f-4d2b-b283-ff432ef4aaa5/why-language-models-hallucinate.pdf\nPatreon Hallucinations Vid: https://www.patreon.com/posts/blockers-to-and-139264812\nAA-Omniscience Benchmark: https://artificialanalysis.ai/evaluations/omniscience\nhttps://arxiv.org/pdf/2511.13029\n\n\nlmcouncil.ai/benchmarks \nhttps://simple-bench.com/\nhttps://x.com/scaling01/status/1999620587744813205\n\n5.2 Codex Drop: https://cdn.openai.com/pdf/ac7c37ae-7f4c-4442-b741-2eabdeaf77e0/oai_5_2_Codex.pdf\n\nOpenAI Compute Trend: https://www.theinformation.com/articles/openais-350-billion-computing-cost-problem?rc=sy0ihq\n\nCramer Tweet/Response: https://x.com/BorisMPower/status/2001440650210976018\n\nOpenAI Valuation: ​​https://www.theinformation.com/articles/openai-discussed-raising-tens-billions-valuation-around-750-billion?rc=sy0ihq\n\nIndian Data: https://www.reuters.com/world/india/with-freebies-openai-google-vie-indian-users-training-data-2025-12-17/\n\nTheInformation Data: https://x.com/theinformation/status/2001421225751351778\n\nGenie 3: https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/\nSima 2: https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/\nVeo 3.1: https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/\n\nMETR: https://metr.org/blohttps://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/2025-03-19-measuring-ai-ability-to-complete-long-tasks/\n\n\nAI Insiders ($9!): https://www.patreon.com/AIExplained\n\n\nNon-hype Newsletter: https://signaltonoise.beehiiv.com/",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d6/ee/74/d6ee7437-5b48-6866-511b-36ceb8772a2a/mza_9526661455922185318.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2a/cb/59/2acb5905-da42-0103-2a6c-ba53a45b103a/mza_2539047366592218843.jpg/600x600bb.jpg",
       "collection_id": 1776606099,
       "language": "en"
     },
@@ -1507,7 +1523,7 @@
       "feed_url": "https://rss.buzzsprout.com/2189775.rss",
       "audio_url": "https://www.buzzsprout.com/2189775/episodes/18211638-demis-hassabis-on-gemini-3-google-antigravity-medical-grade-ai-and-more.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/36/0a/65/360a65e9-f615-1d6d-1e3e-4fbfb50c34a4/mza_11261952106742515753.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/ad/d7/3cadd79d-01f1-e904-d0d7-d860fa3bd4a9/mza_6251890879681075729.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ae/96/17/ae96171a-dbb6-31f1-1ce5-4b7cf0ac8617/mza_8773890606151181206.jpg/600x600bb.jpg",
       "collection_id": 1689006106,
       "duration": 1191,
       "pub_date": "2025-11-18T16:00:00Z",
@@ -1613,5 +1629,5 @@
       "language": "pt"
     }
   ],
-  "revision": "fea591d4c00a21142f28d556ac08b7641713a2effcc557f6eddbd3202cd1019a"
+  "revision": "daf12bd7a1e2808f0e01e9c8add8f435e2dfe73da9733f5025390f843f683155"
 }

@@ -4,7 +4,7 @@
   "name": "Courtney Dauwalter",
   "title": "Ultramarathon champion",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/courtney-dauwalter.png?v=63b0eb12",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "episodes": [
     {
       "guid": "9828f259-4aec-4b46-8a68-fbc19bff0be1",
@@ -116,7 +116,7 @@
       "feed_url": "https://rss.buzzsprout.com/1794638.rss",
       "audio_url": "https://pscrb.fm/rss/p/www.buzzsprout.com/1794638/episodes/19912830-courtney-dauwalter-is-scheming-for-2027-moab-240-preview-jasmin-paris-is-keen-on-hardrock-singletrack-news.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1c/99/6c/1c996ca7-15d0-606d-1cb9-14de7669227a/mza_12016866163419808536.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1c/99/6c/1c996ca7-15d0-606d-1cb9-14de7669227a/mza_12016866163419808536.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8b/95/fa/8b95faa3-806d-dd47-35f7-50ccf42ee4d7/mza_5724202644455118621.jpg/600x600bb.jpg",
       "collection_id": 1572382413,
       "duration": 2880,
       "pub_date": "2026-10-05T16:00:00Z",
@@ -202,7 +202,7 @@
       "feed_url": "https://rss.buzzsprout.com/1794638.rss",
       "audio_url": "https://pscrb.fm/rss/p/www.buzzsprout.com/1794638/episodes/19026550-courtney-dauwalter-chianti-pivot-marathon-lessons-cocodona-redemption.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1c/99/6c/1c996ca7-15d0-606d-1cb9-14de7669227a/mza_12016866163419808536.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1c/99/6c/1c996ca7-15d0-606d-1cb9-14de7669227a/mza_12016866163419808536.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8b/95/fa/8b95faa3-806d-dd47-35f7-50ccf42ee4d7/mza_5724202644455118621.jpg/600x600bb.jpg",
       "collection_id": 1572382413,
       "duration": 2917,
       "pub_date": "2026-04-16T14:00:00Z",
@@ -219,7 +219,7 @@
       "feed_url": "https://rss.buzzsprout.com/1794638.rss",
       "audio_url": "https://pscrb.fm/rss/p/www.buzzsprout.com/1794638/episodes/18890202-courtney-dauwalter-s-next-level-final-kick-rachel-entrekin-breaks-down-chianti-120k.mp3",
       "artwork_url": "https://storage.buzzsprout.com/oqc6xhxrw80dohgnt0v6qqco2jic?.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1c/99/6c/1c996ca7-15d0-606d-1cb9-14de7669227a/mza_12016866163419808536.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8b/95/fa/8b95faa3-806d-dd47-35f7-50ccf42ee4d7/mza_5724202644455118621.jpg/600x600bb.jpg",
       "collection_id": 1572382413,
       "duration": 1721,
       "pub_date": "2026-03-23T18:00:00Z",
@@ -371,5 +371,5 @@
       "language": "en"
     }
   ],
-  "revision": "7add0d1f23932fab2698128f2303bbe23c7713265cf305c0656b75a72868961f"
+  "revision": "97d0925859a0560d7be7f47ca3d5448ebd42d3bd4ee65b70506290fdb0274f27"
 }

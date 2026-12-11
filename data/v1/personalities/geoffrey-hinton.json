@@ -4,8 +4,25 @@
   "name": "Geoffrey Hinton",
   "title": "Godfather of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "episodes": [
+    {
+      "guid": "21b6d1a7-d594-484b-a1c0-6fc9453fcf7e",
+      "title": "Racing to Superintelligence Is Nuclear Madness - Geoffrey Hinton",
+      "podcast_title": "Future of Life Institute Podcast",
+      "description": "Geoffrey Hinton is a computer scientist and Nobel laureate. He joins the podcast to discuss the risks posed by advancing artificial intelligence. We explore catastrophic risks from loss of control, potential mass unemployment, and vulnerabilities in financial systems. The conversation examines why commercial incentives sideline AI safety, how whistleblower protections could improve oversight, and why international cooperation between the United States and China is essential to prevent an unsafe race toward superintelligence.\n\nLINKS:\nGeoffrey Hinton\n\nCHAPTERS:\n\n(00:00) Rapid pace of AI\n\n(02:30) Threat of mass unemployment\n\n(04:00) Threats to financial systems\n\n(05:18) Educating the public\n\n(07:26) Technical solutions to risk\n\n(09:06) Commercial incentives sideline safety\n\n(10:08) Whistleblower protections and oversight\n\n(12:22) US and China cooperation\n\n\nPRODUCED BY:\n\nhttps://aipodcast.ing\n\n\nSOCIAL LINKS:\n\nWebsite: https://podcast.futureoflife.org\n\nTwitter (FLI): https://x.com/FLI_org\n\nTwitter (Gus): https://x.com/gusdocker\n\nLinkedIn: https://www.linkedin.com/company/future-of-life-institute/\n\nYouTube: https://www.youtube.com/channel/UC-rCCy3FQ-GItDimSR9lhzw/\n\nApple: https://geo.itunes.apple.com/us/podcast/id1170991978\n\nSpotify: https://open.spotify.com/show/2Op1WO3gwVwCrYHg4eoGyP",
+      "feed_url": "https://feeds.transistor.fm/future-of-life-institute-podcast-4e4d1fa5-a878-4cb2-91be-91c3ce266dfd",
+      "audio_url": "https://media.transistor.fm/cca61213/2af407c4.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6b/53/f0/6b53f0a3-0437-f245-23c3-eb8cfaca2f6f/mza_17184976393964604550.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/c2/24/09c224e2-b2fe-5784-2d88-51eeecbd310b/mza_6769889003506547070.jpg/600x600bb.jpg",
+      "collection_id": 1170991978,
+      "duration": 846,
+      "pub_date": "2026-12-11T13:04:43Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/racing-to-superintelligence-is-nuclear-madness-geoffrey/id1170991978?i=1000806962578&uo=4",
+      "language": "en",
+      "itunes_id": 1000806962578,
+      "added_at": "2026-12-11T14:00:40.843003Z"
+    },
     {
       "guid": "03b06b8e-a4a6-11f1-8eb6-435fc18ed9d9",
       "title": "Proof that AI Understands? 👀 Andrew Ng on LLMs building mental models, Othello GPT,  Geoffrey Hinton",
@@ -872,5 +889,5 @@
       "language": "en"
     }
   ],
-  "revision": "42289e6c50d459ac7a15ee03fdea9d4a009f1757d0da9af6b85f652531f5ac74"
+  "revision": "18c6453cec59ed78cece7a382388064b594ee60d1bbce728ff511163b1dbc355"
 }

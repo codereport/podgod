@@ -4,8 +4,26 @@
   "name": "Sundar Pichai",
   "title": "Google and Alphabet CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "episodes": [
+    {
+      "guid": "16dcaa9e-e455-11f1-adb6-1f932327f705",
+      "title": "Building the Future: Sundar Pichai on A.I., Regulation and What’s Next for Google",
+      "podcast_title": "New York Times Events: Conversations Shaping Markets",
+      "description": "Google C.E.O. Sundar Pichai sits down with Andrew Ross Sorkin to discuss innovation, antitrust, A.I. and his vision for the future of the company, in a live interview from the 2024 New York Times DealBook Summit.Uploaded 05-12-24Interviewer: Andrew Ross Sorkin, the founder and editor at large of DealBookGuest: Sundar Pichai, the C.E.O. of Google\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/new-york-times-events-conversations-shaping-markets",
+      "audio_url": "https://traffic.megaphone.fm/VG5660013751.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/65/88/0c/65880c57-2704-3d04-45df-1e91f5579af9/mza_11343848345439528525.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/de/db/57dedbf6-3df7-e618-aed9-b630dc2fe65c/mza_11470894333246340198.jpg/600x600bb.jpg",
+      "duration": 2902,
+      "pub_date": "2026-12-11T05:52:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/building-the-future-sundar-pichai-on-a-i/id6837325032?i=1000803139052&uo=4",
+      "language": "en",
+      "podcastindex_id": 64014980268,
+      "added_at": "2026-12-01T03:56:28.904565Z",
+      "collection_id": 6837325032,
+      "itunes_id": 1000803139052
+    },
     {
       "guid": "fb8554d0-0634-11f0-9ac0-5ffb4fae06f2",
       "title": "Why Investors Want Sundar Pichai Fired | Logically Answered",
@@ -20,22 +38,6 @@
       "episode_url": "",
       "language": "en",
       "podcastindex_id": 63728088806,
-      "added_at": "2026-12-01T03:56:28.904565Z"
-    },
-    {
-      "guid": "16dcaa9e-e455-11f1-adb6-1f932327f705",
-      "title": "Building the Future: Sundar Pichai on A.I., Regulation and What’s Next for Google",
-      "podcast_title": "New York Times Events: Conversations Shaping Markets",
-      "description": "<p>Google C.E.O. Sundar Pichai sits down with Andrew Ross Sorkin to discuss innovation, antitrust, A.I. and his vision for the future of the company, in a live interview from the 2024 New York Times DealBook Summit.<br><br>Uploaded 05-12-24<br><br>Interviewer: Andrew Ross Sorkin, the founder and editor at large of DealBook<br><br>Guest: Sundar Pichai, the C.E.O. of Google</p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
-      "feed_url": "https://feeds.megaphone.fm/new-york-times-events-conversations-shaping-markets",
-      "audio_url": "https://traffic.megaphone.fm/VG5660013751.mp3",
-      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/16dcaa9e-e455-11f1-adb6-1f932327f705/image/45aa7a8167f23a366d02a58711a31c56.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/1e8aee6c-e447-11f1-a785-7fa01e9639f0/image/55e44e9ed8252f47b9250da7ecdc9eb4.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "duration": 2902,
-      "pub_date": "2026-12-01T18:08:00Z",
-      "episode_url": "",
-      "language": "en",
-      "podcastindex_id": 64014980268,
       "added_at": "2026-12-01T03:56:28.904565Z"
     },
     {
@@ -227,7 +229,7 @@
       "feed_url": "https://rss.buzzsprout.com/2189775.rss",
       "audio_url": "https://www.buzzsprout.com/2189775/episodes/19216788-sundar-pichai-on-agents-replacing-engineers-google-s-future-ai-s-flip-phone-moment-and-more.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/ad/d7/3cadd79d-01f1-e904-d0d7-d860fa3bd4a9/mza_6251890879681075729.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/ad/d7/3cadd79d-01f1-e904-d0d7-d860fa3bd4a9/mza_6251890879681075729.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ae/96/17/ae96171a-dbb6-31f1-1ce5-4b7cf0ac8617/mza_8773890606151181206.jpg/600x600bb.jpg",
       "collection_id": 1689006106,
       "duration": 1152,
       "pub_date": "2026-05-21T15:00:00Z",
@@ -728,5 +730,5 @@
       "added_at": "2026-12-01T03:56:28.904565Z"
     }
   ],
-  "revision": "210045a087889eb0ea5d479a9bf1b80caf3411646fcfa973f95754e4a34b4473"
+  "revision": "33188f924b113e8b8f00d1cf08dd06da42c09239af92a33fc34698c2df51e825"
 }

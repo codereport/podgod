@@ -4,8 +4,24 @@
   "name": "Mark Zuckerberg",
   "title": "Meta CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "episodes": [
+    {
+      "guid": "13c3fcac-0a1a-11f0-8a82-eba2b10e99df",
+      "title": "Why Elon Musk Has a Problem with Mark Zuckerberg | Newsthink",
+      "podcast_title": "Newsthink",
+      "description": "<p>Why Elon Musk Has a Problem with Mark Zuckerberg</p><p>Treat yourself to a Henson Shaving razor https://bit.ly/2YN8q6a and get a FREE 100-pack of blades with promo code: NEWSTHINK. Be sure to add the 100-pack to your cart first before using my code.</p><p>Newsthink is produced and presented by Cindy Pom\nhttps://twitter.com/cindypom</p><p>Grab your Newsthink merch here: https://newsthink.creator-spring.com</p><p>Thank you to our Patrons, including Ronil Patel, Chesky Neceski, Austin Grant, Tom Eng, Tim Desir, Ryan Bresser, Neo Ge, Steven Bartlett, Will Lathrop\nSupport us on Patreon: https://www.patreon.com/Newsthink</p><p>Sources:\n0:22 Mark Zuckerberg photo: Anthony Quintano from Honolulu, HI, United States, CC BY 2.0 https://creativecommons.org/licenses/by/2.0 via Wikimedia Commons\n0:54 Elon Musk photo: Daniel Oberhaus, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0 via Wikimedia Commons\n1:08 Interview with Kara Swisher: https://open.spotify.com/episode/1N2cysJf0giRPOcO6UbSGc?si=VVynfaX2TcWy9ptHA1wzpQ&utm_source=copy-link\n1:54 Elon Musk photo: Steve Jurvetson, CC BY 2.0 https://creativecommons.org/licenses/by/2.0 via Wikimedia Commons\n3:46 Jeff Roberts YouTube channel https://www.youtube.com/watch?v=zmsoPOB7Yj0\n3:49 Mark Zuckerberg photo: Anthony Quintano from Honolulu, HI, United States, CC BY 2.0 https://creativecommons.org/licenses/by/2.0 via Wikimedia Commons\n4:04 Anthony Quintano from Honolulu, HI, United States, CC BY 2.0 https://creativecommons.org/licenses/by/2.0 via Wikimedia Commons\n4:12 Elon Musk photo: NASA/Kim Shiflett\n4:28 Book Catalog, CC BY 2.0 https://creativecommons.org/licenses/by/2.0 via Wikimedia Commons\n4:33 Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0 via Wikimedia Commons\n4:38 Sourced from Alamy (Newsthink Ltd. Is a registered client)\n5:06 NASA/Aubrey Gemignani\n5:25 Mark Zuckerberg photo: Anthony Quintano from Honolulu, HI, United States, CC BY 2.0 https://creativecommons.org/licenses/by/2.0 via Wikimedia Commons</p><p>Brilliant people shaping our world.</p><p>Follow the podcast & rate it 5 star!</p><p>Find Newsthink on YouTube: https://www.youtube.com/@Newsthink</p><p>Disclaimer: This podcast is fan-made and is not affiliated with or endorsed by Newsthink. All content rights and trademarks belong to Newsthink. If you are the rightful owner and have any concerns, please get in touch with me directly.</p><p>-</p><p>----</p><p>\n------------\nKeywords: neil armstrong, starlink, mossad, jensen huang, inventors</p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
+      "feed_url": "https://feeds.megaphone.fm/PODAGEN7612736741",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN4648696175.mp3?updated=1778662851",
+      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/13c3fcac-0a1a-11f0-8a82-eba2b10e99df/image/3cd3170517ca84f8cdce2696dbc90923.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/7fe5e1be-0a0d-11f0-befa-03cea238b1fb/image/c8a8520f95c939a7832c83b64606aae4.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "duration": 625,
+      "pub_date": "2026-12-11T08:35:00Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 63876659654,
+      "added_at": "2026-12-11T14:00:40.843003Z"
+    },
     {
       "guid": "0dc855d4-2358-11f1-b16c-a3ee56ae41bc",
       "title": "Mark Zuckerberg's Top 10 Rules for Success!",
@@ -776,5 +792,5 @@
       "added_at": "2026-08-11T01:53:22.509792Z"
     }
   ],
-  "revision": "db8bdd944981231a5a36c5049f3f7a82ec65ec6966dc4c4a3e0ded275d36d884"
+  "revision": "8896408e7725be4554344f575f583cd5ca9b3856e85f4429c2afe6570b02eacc"
 }

@@ -4,7 +4,7 @@
   "name": "Palmer Luckey",
   "title": "Founder of Anduril & Oculus",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "episodes": [
     {
       "guid": "b4fd2d7c-e44e-11f1-861a-5b048cae50d6",
@@ -590,7 +590,7 @@
       "feed_url": "https://feeds.simplecast.com/aP3WKDn4",
       "audio_url": "https://cdn.simplecast.com/audio/693e0a93-58f0-4b12-8ab1-3095755686e3/episodes/b428e89e-e405-4baa-99e1-1bd5cb1fbcf7/audio/93201224-695c-4e30-b4d8-9497c61ca60c/default_tc.mp3?aid=rss_feed&feed=aP3WKDn4",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/d1/24/bed12467-cb0e-2156-4e69-331ae336dbce/mza_2800790785712871799.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f5/82/47/f5824734-80f1-381a-106f-f98595b4719f/mza_16411477548765852218.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/25/9a/3d/259a3d16-3f5c-87dd-9deb-f0ff0288547b/mza_12208939405413041565.jpeg/600x600bb.jpg",
       "collection_id": 1751679193,
       "duration": 3251,
       "pub_date": "2026-02-16T16:00:00Z",
@@ -1115,5 +1115,5 @@
       "language": "en"
     }
   ],
-  "revision": "c5b05cda05a07f3b0d01c0aab9e3aea863c96500183b88cbf56247d89da0b578"
+  "revision": "1157095a0e251a0148f62e1d8d0a97645ba2699d24c6c5617f19e36538ecf121"
 }
