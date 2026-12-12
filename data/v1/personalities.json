@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "languages": [
     "ca",
     "cs",
@@ -175,7 +175,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
       "feed_url": "https://podgod.ca/data/v1/personalities/demis-hassabis.json",
       "episode_count": 96,
-      "revision": "daf12bd7a1e2808f0e01e9c8add8f435e2dfe73da9733f5025390f843f683155",
+      "revision": "98a4cda4302eb8b0508c137c064ac36230fdd4e71c2337272380ec03dcd92f40",
       "handle_entity_id": null
     },
     {
@@ -370,8 +370,8 @@
       "title": "World 1500m champion",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/josh-kerr.png?v=ec4a2138",
       "feed_url": "https://podgod.ca/data/v1/personalities/josh-kerr.json",
-      "episode_count": 62,
-      "revision": "f16b92b83be7f7d1a3bd0af449b61ffc4143421006615ad3aca7357a7bfcefe7",
+      "episode_count": 63,
+      "revision": "1e364ac5eb770a6d0513a122aa518460f5316bd70d76c26018866019af2b6970",
       "handle_entity_id": null
     },
     {
@@ -458,7 +458,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/peter-steinberger.png?v=1a9169d4",
       "feed_url": "https://podgod.ca/data/v1/personalities/peter-steinberger.json",
       "episode_count": 40,
-      "revision": "bc3b2f91b7ab7089e3a2e6894e3b62726b440c797978206d26e5ec4f4608e896",
+      "revision": "b3d44471dfa2e0581df9c7c4deeb14675917d0fa287eff0a0f84f30ceed56a0a",
       "handle_entity_id": null
     },
     {

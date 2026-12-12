@@ -4,8 +4,25 @@
   "name": "Josh Kerr",
   "title": "World 1500m champion",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/josh-kerr.png?v=ec4a2138",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "episodes": [
+    {
+      "guid": "urn:bbc:podcast:p0pss83s",
+      "title": "Josh Kerr on SPOTY, world records and Elvis",
+      "podcast_title": "Scotcast",
+      "description": "Josh Kerr (pictured) has been nominated for BBC Sports Personality of the Year 2026. \nLaura Miller talks to the Edinburgh-born runner about his record-breaking year, life in the US and Elvis. \nPhoto: PA \nScotcast is the BBC’s Scottish news podcast.  \nGet in touch: scotcast@bbc.co.uk",
+      "feed_url": "https://podcasts.files.bbci.co.uk/m00272kp.rss",
+      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pss6d3.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/51/bc/d0/51bcd004-47e7-d32b-7438-9e9d8d3185ec/mza_16460024703028787332.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/14/d3/dc/14d3dc8c-c106-233e-4655-463ceb1da232/mza_11635426548618505629.jpg/600x600bb.jpg",
+      "collection_id": 1789080599,
+      "duration": 1583,
+      "pub_date": "2026-12-11T17:19:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/josh-kerr-on-spoty-world-records-and-elvis/id1789080599?i=1000807000821&uo=4",
+      "language": "en",
+      "itunes_id": 1000807000821,
+      "added_at": "2026-12-12T14:00:40.951891Z"
+    },
     {
       "guid": "6b16a0e84ffd8682d0e94d18",
       "title": "Two world record holders in conversation - Josh Kerr meets Seb Coe",
@@ -1060,5 +1077,5 @@
       "added_at": "2026-08-06T04:26:50.622950Z"
     }
   ],
-  "revision": "f16b92b83be7f7d1a3bd0af449b61ffc4143421006615ad3aca7357a7bfcefe7"
+  "revision": "1e364ac5eb770a6d0513a122aa518460f5316bd70d76c26018866019af2b6970"
 }

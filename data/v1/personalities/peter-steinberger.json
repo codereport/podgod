@@ -4,7 +4,7 @@
   "name": "Peter Steinberger",
   "title": "Creator of OpenClaw",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/peter-steinberger.png?v=1a9169d4",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "episodes": [
     {
       "guid": "4e2da1b3-717b-4778-8df0-9110bda19379",
@@ -206,7 +206,7 @@
       "episode_url": "https://podcasts.apple.com/us/podcast/uneasy-money-why-peter-steinberger-and-non-crypto/id1123922160?i=1000750683427&uo=4",
       "itunes_id": 1000750683427,
       "added_at": "2026-06-08T22:56:43.778397Z",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/c9/c2/ed/c9c2ed19-02ba-a07c-5010-c5ebfdd0ab24/mza_11665034845223496592.jpeg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/89/a3/00/89a300bc-1967-ba6f-97a9-0b1257ae35df/mza_10287373900274166330.jpg/600x600bb.jpg",
       "collection_id": 1123922160,
       "language": "en"
     },
@@ -687,5 +687,5 @@
       "language": "de"
     }
   ],
-  "revision": "bc3b2f91b7ab7089e3a2e6894e3b62726b440c797978206d26e5ec4f4608e896"
+  "revision": "b3d44471dfa2e0581df9c7c4deeb14675917d0fa287eff0a0f84f30ceed56a0a"
 }
