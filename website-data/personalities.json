@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T18:46:29.865Z",
+  "updatedAt": "2026-12-12T14:04:17.109Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -269,6 +269,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
       "episodes": [
         {
+          "title": "AI and science with Demis Hassabis | The Royal Society x Nobel Prize",
+          "podcast_title": "The Royal Society: Questions That Shape Our Future",
+          "episode_url": "",
+          "audio_url": "https://traffic.megaphone.fm/VG1853474890.mp3",
+          "pub_date": "2026-12-12T04:18:52Z",
+          "language": "en",
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ededf7a4-cdb7-11f1-8fdd-3fa6bf980c48/image/9d8e4fb84aa09c3b4660290dcf1db089.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        },
+        {
           "title": "Demis Hassabis On AGI, Advice For Indian Engineers, AI In Gaming and More",
           "podcast_title": "Varun Mayya",
           "episode_url": "",
@@ -276,15 +285,6 @@
           "pub_date": "2026-12-10T03:47:22Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/4c49a708-b6f7-11f1-ac36-7fc143fd6674/image/3d111637683f8ad4027561a4ec492412.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-        },
-        {
-          "title": "AI and science with Demis Hassabis | The Royal Society x Nobel Prize",
-          "podcast_title": "The Royal Society: Questions That Shape Our Future",
-          "episode_url": "",
-          "audio_url": "https://traffic.megaphone.fm/VG1853474890.mp3",
-          "pub_date": "2026-12-09T17:36:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ededf7a4-cdb7-11f1-8fdd-3fa6bf980c48/image/9d8e4fb84aa09c3b4660290dcf1db089.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
       ]
     },
@@ -659,6 +659,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/josh-kerr.png?v=ec4a2138",
       "episodes": [
         {
+          "title": "Josh Kerr on SPOTY, world records and Elvis",
+          "podcast_title": "Scotcast",
+          "episode_url": "https://podcasts.apple.com/us/podcast/josh-kerr-on-spoty-world-records-and-elvis/id1789080599?i=1000807000821&uo=4",
+          "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pss6d3.mp3",
+          "pub_date": "2026-12-11T17:19:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/14/d3/dc/14d3dc8c-c106-233e-4655-463ceb1da232/mza_11635426548618505629.jpg/600x600bb.jpg"
+        },
+        {
           "title": "Two world record holders in conversation - Josh Kerr meets Seb Coe",
           "podcast_title": "The Story",
           "episode_url": "https://shows.acast.com/storiesofourtimes/episodes/two-world-record-holders-in-conversation-josh-kerr-meets-seb",
@@ -666,15 +675,6 @@
           "pub_date": "2026-12-07T17:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://assets.pippa.io/shows/61ba0e441a8cbeb3393cf13c/1758841002471-a9576d61-36b6-4b4b-9aa8-e495cf468878.jpeg"
-        },
-        {
-          "title": "Josh Kerr On The Mindset & Training Behind Breaking The Mile World Record",
-          "podcast_title": "The Rich Roll Podcast",
-          "episode_url": "https://podcasts.apple.com/us/podcast/josh-kerr-on-the-mindset-training-behind-breaking/id582272991?i=1000803564447&uo=4",
-          "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1112/traffic.megaphone.fm/VAOGC9808577042.mp3",
-          "pub_date": "2026-11-23T10:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/24/79/73/247973ca-0868-9852-e66b-61e28e0ee71a/mza_7587627905992125546.jpeg/600x600bb.jpg"
         }
       ]
     },
