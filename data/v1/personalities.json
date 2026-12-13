@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "languages": [
     "ca",
     "cs",
@@ -51,7 +51,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
       "episode_count": 63,
-      "revision": "ab4c4299593f81c6ba7f79f6f24f89fbb8997dacc205c9116f7b793b856827db",
+      "revision": "80b13a1598415cc652b41f9a75444728da0aa2221d74e4729bf4e81f968703af",
       "handle_entity_id": null
     },
     {
@@ -92,7 +92,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
       "episode_count": 57,
-      "revision": "e8400a6ad187b4612023afb13e0f26a4f7552226070e3bfe8710c7dd59145606",
+      "revision": "061fbe6ce03fe87f1e5ff23e22a3a85cbcfbac15847a848e54af82d91241bd97",
       "handle_entity_id": null
     },
     {
@@ -175,7 +175,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
       "feed_url": "https://podgod.ca/data/v1/personalities/demis-hassabis.json",
       "episode_count": 96,
-      "revision": "98a4cda4302eb8b0508c137c064ac36230fdd4e71c2337272380ec03dcd92f40",
+      "revision": "6ce57c65a137958de9e3416a0875fa0f65456a766408539e7f5ab805c5932601",
       "handle_entity_id": null
     },
     {
@@ -200,7 +200,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
       "feed_url": "https://podgod.ca/data/v1/personalities/ezra-klein.json",
       "episode_count": 100,
-      "revision": "f623849ac128b438cfce338b2a251b9088d9949462803c8054f68e80f04e3268",
+      "revision": "1781544015d58d4c8d931bf12a71f99393df7fae8754a6dee67d101beebf4329",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -406,8 +406,8 @@
       "title": "Meta CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
-      "episode_count": 47,
-      "revision": "8896408e7725be4554344f575f583cd5ca9b3856e85f4429c2afe6570b02eacc",
+      "episode_count": 48,
+      "revision": "52aaffa27185eda58a6c828ff9aaffcd445505b12fbb9537b9c032ead1d33c3f",
       "handle_entity_id": null
     },
     {
@@ -557,7 +557,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
       "feed_url": "https://podgod.ca/data/v1/personalities/sundar-pichai.json",
       "episode_count": 44,
-      "revision": "33188f924b113e8b8f00d1cf08dd06da42c09239af92a33fc34698c2df51e825",
+      "revision": "58328fb99ba53df3961e51001d744702419120852cf3a184055bf8e5dbbe4ca2",
       "handle_entity_id": null
     },
     {

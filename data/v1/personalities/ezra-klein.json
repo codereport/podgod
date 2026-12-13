@@ -4,8 +4,25 @@
   "name": "Ezra Klein",
   "title": "Journalist and podcast host",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "episodes": [
+    {
+      "guid": "https://giants.best/book/abundance.html",
+      "title": "Abundance — Ezra Klein & Derek Thompson",
+      "podcast_title": "Giants Library — Non-Fiction Book Reviews & Synthesis",
+      "description": "Stop fighting over nine chairs. Build the tenth. Read full written notes: https://giants.best/book/abundance.html",
+      "feed_url": "https://giants.best/rss.xml",
+      "audio_url": "https://audio.giants.best/en/books/abundance/full.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/11/93/5d1193ad-844c-0482-1bf7-2bebf37066d3/mza_7847290262231701537.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/11/93/5d1193ad-844c-0482-1bf7-2bebf37066d3/mza_7847290262231701537.jpg/600x600bb.jpg",
+      "collection_id": 6842349175,
+      "duration": null,
+      "pub_date": "2026-12-13T12:30:11Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/abundance-ezra-klein-derek-thompson/id6842349175?i=1000807258479&uo=4",
+      "language": "en",
+      "itunes_id": 1000807258479,
+      "added_at": "2026-12-13T14:00:39.345067Z"
+    },
     {
       "guid": "097d4165-cf75-49ad-b018-ef43b2df2006",
       "title": "Barack Obama’s Advice to the Incoming Democrats",
@@ -1598,22 +1615,6 @@
       "language": "en",
       "hosted_podcast_id": "podcastindex-1371595",
       "added_at": "2026-08-18T23:11:09.024216Z"
-    },
-    {
-      "guid": "de9ea455-c643-48fd-8046-38c817166b14",
-      "title": "Has Trump Achieved a Lot Less Than It Seems?",
-      "podcast_title": "The Ezra Klein Show",
-      "description": "<p>We are one year into Trump’s second term. And it feels like so much has happened – more than the human mind, or the country, can absorb. But how much has Trump really accomplished? What policies have changed the country in a way that will last?</p><p>My guest Yuval Levin is one of the smartest thinkers on the right, and his verdict is: not that much. “There’s an important story to tell about the absence of action in the past year, too,” he tells me.</p><p>Levin is the director of social, cultural and constitutional studies at the American Enterprise Institute, the founder and editor of National Affairs and the author of several books on policy and political theory, including “American Covenant: How the Constitution Unified Our Nation – and Could Again.”</p><p>Mentioned:</p><p><a href=\"https://www.nationalreview.com/2025/09/status-quo-or-revolution\" target=\"_blank\"><strong>Charts</strong></a></p><p><a href=\"https://www.penguinrandomhouse.com/books/176399/buckley-by-sam-tanenhaus/\" target=\"_blank\"><strong>Buckley</strong></a><strong> by Sam Tanenhaus</strong></p><p>Book Recommendations:</p><p><a href=\"https://press.uchicago.edu/ucp/books/book/chicago/I/bo24732099.html\" target=\"_blank\"><strong>Insecure Majorities</strong></a><strong> by Frances E. Lee</strong></p><p><a href=\"https://global.oup.com/academic/product/making-the-presidency-9780197653845?cc=us&lang=en&\" target=\"_blank\"><strong>Making the Presidency</strong></a><strong> by Lindsay M. Chervinsky</strong></p><p><a href=\"https://www.penguinrandomhouse.com/books/776620/last-branch-standing-by-sarah-isgur/\" target=\"_blank\"><strong>Last Branch Standing</strong></a><strong> by Sarah Isgur</strong></p><p>Thoughts? Guest suggestions? Email us at ezrakleinshow@nytimes.com.</p><p>You can find transcripts (posted midday) and more episodes of “The Ezra Klein Show” at <a href=\"https://www.nytimes.com/column/ezra-klein-podcast\" target=\"_blank\"><strong>nytimes.com/ezra-klein-podcast</strong></a>, and you can find Ezra on Twitter @ezraklein. Book recommendations from all our guests are listed at <a href=\"https://www.nytimes.com/article/ezra-klein-show-book-recs.html\" target=\"_blank\"><strong>https://www.nytimes.com/article/ezra-klein-show-book-recs</strong></a>.</p><p>This episode of “The Ezra Klein Show” was produced by Rollin Hu. Fact-checking by Michelle Harris, with Kate Sinclair. Our senior engineer is Jeff Geld, with additional mixing by Aman Sahota. Our executive producer is Claire Gordon. The show’s production team also includes Marie Cascione, Annie Galvin, Kristin Lin, Emma Kehlbeck, Jack McCordick, Marina King and Jan Kobal. Original music by Pat McCusker. Audience strategy by Kristina Samulewski and Shannon Busta. The director of New York Times Opinion Audio is Annie-Rose Strasser.</p>\n<p><p>Subscribe today at <a href=\"http://nytimes.com/podcasts\">nytimes.com/podcasts</a> or on Apple Podcasts and Spotify. You can also subscribe via your favorite podcast app here <a href=\"https://www.nytimes.com/activate-access/audio?source=podcatcher\">https://www.nytimes.com/activate-access/audio?source=podcatcher</a>. For more podcasts and narrated articles, download The New York Times app at nytimes.com/app.</p></p><br/> <p>Hosted by Simplecast, an AdsWizz company. See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for advertising.</p>",
-      "feed_url": "https://feeds.simplecast.com/82FI35Px",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/d3339c07-4425-49de-87a9-2cb90c7a12ca/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=d3339c07-4425-49de-87a9-2cb90c7a12ca&feed=82FI35Px",
-      "artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed",
-      "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed",
-      "duration": 3675,
-      "pub_date": "2026-01-16T10:00:00Z",
-      "episode_url": "https://www.nytimes.com/2026/01/16/opinion/ezra-klein-podcast-yuval-levin.html",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-1371595",
-      "added_at": "2026-08-18T23:11:09.024216Z"
     }
   ],
   "hosted_podcasts": [
@@ -1622,5 +1623,5 @@
       "title": "The Ezra Klein Show"
     }
   ],
-  "revision": "f623849ac128b438cfce338b2a251b9088d9949462803c8054f68e80f04e3268"
+  "revision": "1781544015d58d4c8d931bf12a71f99393df7fae8754a6dee67d101beebf4329"
 }

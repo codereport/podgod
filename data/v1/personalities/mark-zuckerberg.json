@@ -4,8 +4,24 @@
   "name": "Mark Zuckerberg",
   "title": "Meta CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "episodes": [
+    {
+      "guid": "fa2e9b0c-b7a2-11f1-ae5d-6700d1b96a88",
+      "title": "Why Mark Zuckerberg Is The G.O.A.T.",
+      "podcast_title": "Varun Mayya",
+      "description": "<p>Checkout @aevytv's Video Editing Masterclass: <a href=\"https://bit.ly/aevy-masterclass-yt\">https://bit.ly/aevy-masterclass-yt</a><br><br>Uploaded 10-03-24<br><br>Also if you are a brand looking for a collab, email at: teamvarunmayya@gmail.com<br><br>Now in this video, we take a deep dive into the remarkable comeback story of Mark Zuckerberg and Facebook (now Meta). Once vilified by the media as an unrelatable, data-stealing CEO, Zuckerberg has managed to turn his narrative around through a combination of bold business moves and personal rebranding.<br><br>0:00 - Intro about Mark Zuckerberg and Facebook<br>0:46 - Prevailing negative narrative about Zuckerberg in the past<br>1:19 - Meta's recent financial turnaround and increased profits<br>2:11 - Insight about Meta's capital expenditure on infrastructure and AI<br>3:31 - Media bringing up Zuckerberg's past actions from 20 years ago<br>4:37 - Challenges of content moderation decisions on social media<br>5:24 - Character flaw argument against Zuckerberg<br>6:38 - segment about an emerging new age career <br>8:27 - How trials and media scrutiny have made Zuckerberg a better person<br>9:06 - Politicians using Zuckerberg as a scapegoat<br>9:45 - Difficulty of agreeing on acceptable content on social media<br>10:30 - Comparing social media to WWE with heels and faces<br>12:21 - Cambridge Analytica scandal and Facebook's perspective<br>14:10 - Zuckerberg's transition from heel to face by being more relatable<br>15:11 - Zuckerberg's actions to improve public perception and relatability<br>16:22 - Zuckerberg going direct to the public and skipping media<br>17:13 - Thread on Zuckerberg's business achievements <br>19:36 - Zuckerberg still being a young founder CEO playing the comeback story<br>20:42 - Concluding thoughts and an inspiring Instagram reel<br><br> <br><br>Learn more about your ad choices. Visit megaphone.fm/adchoices</p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
+      "feed_url": "https://feeds.megaphone.fm/varun-mayya",
+      "audio_url": "https://traffic.megaphone.fm/VG4913328542.mp3",
+      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/fa2e9b0c-b7a2-11f1-ae5d-6700d1b96a88/image/b4eb30c982a836c0902a88fa07181100.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/4c49a708-b6f7-11f1-ac36-7fc143fd6674/image/3d111637683f8ad4027561a4ec492412.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "duration": 1731,
+      "pub_date": "2026-12-13T02:19:21Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 64445549664,
+      "added_at": "2026-12-13T14:00:39.345067Z"
+    },
     {
       "guid": "13c3fcac-0a1a-11f0-8a82-eba2b10e99df",
       "title": "Why Elon Musk Has a Problem with Mark Zuckerberg | Newsthink",
@@ -792,5 +808,5 @@
       "added_at": "2026-08-11T01:53:22.509792Z"
     }
   ],
-  "revision": "8896408e7725be4554344f575f583cd5ca9b3856e85f4429c2afe6570b02eacc"
+  "revision": "52aaffa27185eda58a6c828ff9aaffcd445505b12fbb9537b9c032ead1d33c3f"
 }
