@@ -4,8 +4,41 @@
   "name": "Stavros Halkias",
   "title": "Stand-up comedian and podcaster",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "episodes": [
+    {
+      "guid": "https://api.spreaker.com/episode/76581138",
+      "title": "Joe Rogan Experience Stavros Halkias",
+      "podcast_title": "Mythology podcast",
+      "description": null,
+      "feed_url": "https://www.spreaker.com/show/7157126/episodes/feed",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76581138/joe_rogan_experience_2072_stavros_halkias_m4a_128k.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/01/8b/40/018b4091-c201-6e7a-e194-8044167a9d98/mza_18402334283785507466.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/01/8b/40/018b4091-c201-6e7a-e194-8044167a9d98/mza_18402334283785507466.jpg/600x600bb.jpg",
+      "collection_id": 6829520999,
+      "duration": 9979,
+      "pub_date": "2026-12-14T12:00:02Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/joe-rogan-experience-stavros-halkias/id6829520999?i=1000807420138&uo=4",
+      "language": "en",
+      "itunes_id": 1000807420138,
+      "added_at": "2026-12-14T14:00:42.345693Z"
+    },
+    {
+      "guid": "cd07fe18-3933-4daa-9b3c-e371c8f8e705",
+      "title": "#211 - Blake Griffin",
+      "podcast_title": "Stavvy's World",
+      "description": "<p>Blake Griffin returns to the pod to discuss his new show The Stepback (Prime Video), all the ways his awesome life could still go wrong according to Stav, the humiliating toe injury that kept him off the court for six months, taking on as many jobs as possible in retirement, and much more. Blake and Stav help an aspiring coach whose entire family thinks is a loser, and a former escort who's wondering if she can ask her former client with early stage Alzheimer's for money.</p><p>Watch The Stepback with Blake Griffin on Prime Video: primevideo.com/detail/0NJEOYOBDGPM5NAAHL2UX617I5</p><p>Follow Blake Griffin on social media:</p><p>https://www.instagram.com/blakegriffin23/<br>https://x.com/blakegriffin23<br>https://www.tiktok.com/@blakegriffin23 &nbsp;</p><p>Thanks to our sponsors!!<br>Visible - https://www.visible.com/ SWITCH NOW!<br>Twisted Tea - https://www.twistedtea.com/locations Keep It Twisted!!</p><p>😏 Buy the Stavvy Baby 2027 calendar! https://shop.stavvy.biz/</p><p>☎️ Want to be a part of the show? Call 904-800-STAV and leave a voicemail to get advice!</p><p>🎤 Watch Uncle Stav on Netflix: https://www.netflix.com/title/82055929</p><p>‼️ Bonus episodes every week! Unlock exclusive, Patreon-only episodes at https://www.patreon.com/stavvysworld</p><p>🎟️ See Stavvy live!! https://stavvy.biz/ for tickets</p><br/> <p>Hosted by Simplecast, an AdsWizz company. See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for advertising.</p>",
+      "feed_url": "https://feeds.simplecast.com/Fa0PP4fl",
+      "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/65e3ad97-fa67-4afc-a458-4f704cb713fa/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=65e3ad97-fa67-4afc-a458-4f704cb713fa&feed=Fa0PP4fl",
+      "artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed",
+      "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed",
+      "duration": 7222,
+      "pub_date": "2026-12-14T11:00:00Z",
+      "episode_url": "https://siriusxm.com",
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-5874430",
+      "added_at": "2026-12-14T14:00:42.345693Z"
+    },
     {
       "guid": "767c7023-3dd2-442b-b48c-252f08ebbebe",
       "title": "Best Of The Comedians Pt. 2: Stavros Halkias, D.L. Hughley, Zarna Garg, Josh Johnson, Funny Marco & Sam Morril (Bonus Audio Drop)",
@@ -4026,5 +4059,5 @@
       "title": "Stavvy's World"
     }
   ],
-  "revision": "d3a21f55b3083a39119ba9038537400310931a6e4534479356507fbb9edc10ff"
+  "revision": "3495a98d205997732d15eb8eb8cca846ba595a2cf781ac9b02dfdbe58f0effd8"
 }

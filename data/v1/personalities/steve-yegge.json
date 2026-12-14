@@ -4,23 +4,42 @@
   "name": "Steve Yegge",
   "title": "Software engineer and technical writer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "episodes": [
+    {
+      "guid": "01a24141-6874-7399-a1d5-fe50c67ebe58",
+      "title": "Insights from Lauren Tan, Lydia Hallie, Steve Yegge: AI Coding Agents Got Faster. Can We Keep Up?",
+      "podcast_title": "Turing Post",
+      "description": "What did we learn at @aiDotEngineer ( https://studio.youtube.com/channel/UCLKPca3kwwd-B59HNr-_lvA ) Code Summit about the people building software with AI agents?I came back from AIE Code in San Francisco with a question: when agents can write code, ru...",
+      "feed_url": "https://rss.beehiiv.com/podcasts/01a1fd7d-bc69-7218-b92b-15451433ee97.xml",
+      "audio_url": "https://podcasts.beehiiv.com/c0879691-e34f-4a23-8b4b-b2d9c313d91d/01a1fd7d-bc69-7218-b92b-15451433ee97/01a24141-6874-7b76-aa62-ab830d06433d/01a24141-6a32-71e3-975c-0a7481ca0916.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg",
+      "collection_id": 1811089330,
+      "duration": 1247,
+      "pub_date": "2026-12-14T13:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/insights-from-lauren-tan-lydia-hallie-steve-yegge-ai/id1811089330?i=1000807429049&uo=4",
+      "language": "en",
+      "itunes_id": 1000807429049,
+      "added_at": "2026-12-14T14:00:42.345693Z"
+    },
     {
       "guid": "2513058a-c8e5-11f1-85d9-e70e556cfccd",
       "title": "Stanford Seminar - Google's Steve Yegge on GROK",
       "podcast_title": "Stanford Online: University Courses & Lectures",
-      "description": "<p>Steve Yegge, from Google, talks about the GROK Project - Large-Scale, Cross-Language source analysis.<br><br>Uploaded 24-10-12<br><br>Colloquium on Computer Systems Seminar Series (E380) presents the current research in design, implementation, analysis, and use of computer systems. Topics range from integrated circuits to operating systems and programming languages. It is free and open to the public, with new lectures each week.<br><br>Learn more: <a href=\"http://bit.ly/WinYX5\">http://bit.ly/WinYX5</a></p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
+      "description": "Steve Yegge, from Google, talks about the GROK Project - Large-Scale, Cross-Language source analysis.Uploaded 24-10-12Colloquium on Computer Systems Seminar Series (E380) presents the current research in design, implementation, analysis, and use of computer systems. Topics range from integrated circuits to operating systems and programming languages. It is free and open to the public, with new lectures each week.Learn more: http://bit.ly/WinYX5\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
       "feed_url": "https://feeds.megaphone.fm/stanford-online-university-courses-lectures",
       "audio_url": "https://traffic.megaphone.fm/VG8894290623.mp3",
-      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/2513058a-c8e5-11f1-85d9-e70e556cfccd/image/601fb245d5596cc81ebae38b9473ec97.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/39f9eff2-c6e9-11f1-8e41-afbb4b8ca458/image/6343bba7b1364ccd31cfb1ec731e718b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e5/e2/2f/e5e22fea-91be-6b50-015a-e9e2d076601d/mza_5434657202934537559.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/14/80/41/1480414c-a3f2-5c6d-1e51-e17ee2d85898/mza_14672469661243614167.jpg/600x600bb.jpg",
       "duration": 5263,
-      "pub_date": "2026-12-06T02:24:00Z",
-      "episode_url": "",
+      "pub_date": "2026-12-14T07:44:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/stanford-seminar-googles-steve-yegge-on-grok/id6823110045?i=1000804556083&uo=4",
       "language": "en",
       "podcastindex_id": 64234864211,
-      "added_at": "2026-11-29T13:33:44.871984Z"
+      "added_at": "2026-11-29T13:33:44.871984Z",
+      "collection_id": 6823110045,
+      "itunes_id": 1000804556083
     },
     {
       "guid": "2b37cacf-c1cc-4adc-9b36-f3cd4b470bb3",
@@ -713,5 +732,5 @@
       "added_at": "2026-11-29T13:33:44.871984Z"
     }
   ],
-  "revision": "2c0c5217eeabf8f7e6363392a018358c75ed4c20071fa5dbe9b45edd57735a26"
+  "revision": "47a5b7924818917c26942aac46fdd2e5b68703c51571ec4f3cf82b280969deab"
 }

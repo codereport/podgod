@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "languages": [
     "ca",
     "cs",
@@ -235,8 +235,8 @@
       "title": "Godfather of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
       "feed_url": "https://podgod.ca/data/v1/personalities/geoffrey-hinton.json",
-      "episode_count": 51,
-      "revision": "18c6453cec59ed78cece7a382388064b594ee60d1bbce728ff511163b1dbc355",
+      "episode_count": 52,
+      "revision": "35544b643c9242978f0185e6f112ef2094d2b7fd6cb005fa5e5a8ecf2b827504",
       "handle_entity_id": "geoffrey-hinton"
     },
     {
@@ -371,7 +371,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/josh-kerr.png?v=ec4a2138",
       "feed_url": "https://podgod.ca/data/v1/personalities/josh-kerr.json",
       "episode_count": 63,
-      "revision": "1e364ac5eb770a6d0513a122aa518460f5316bd70d76c26018866019af2b6970",
+      "revision": "d555b613ae722ffd6add264ee2414d9915bcf82bd03979e379c22de2034dbc5e",
       "handle_entity_id": null
     },
     {
@@ -396,7 +396,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "feed_url": "https://podgod.ca/data/v1/personalities/lisa-su.json",
       "episode_count": 30,
-      "revision": "668a6eedcffa072adefcc294dea99e9b4664eeec9add9b2939ff0687d58929c2",
+      "revision": "aaba832bb27389d1f265f4bbe70934ec906e59dc3d186364d7cbdb6000e4d89c",
       "handle_entity_id": null
     },
     {
@@ -407,7 +407,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
       "episode_count": 48,
-      "revision": "52aaffa27185eda58a6c828ff9aaffcd445505b12fbb9537b9c032ead1d33c3f",
+      "revision": "b607e55cbcbbe2d49347f3f5bdf7ebe5d81a005cb8cb0d83f7137249ce303493",
       "handle_entity_id": null
     },
     {
@@ -433,7 +433,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
       "feed_url": "https://podgod.ca/data/v1/personalities/palmer-luckey.json",
       "episode_count": 65,
-      "revision": "1157095a0e251a0148f62e1d8d0a97645ba2699d24c6c5617f19e36538ecf121",
+      "revision": "6c37b1cb3a7e7b77b0c1f7ead23d411cfad3fe5a8261f8a3bc5d933e9e48a44b",
       "handle_entity_id": null
     },
     {
@@ -527,8 +527,8 @@
       "title": "Stand-up comedian and podcaster",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "feed_url": "https://podgod.ca/data/v1/personalities/stavros-halkias.json",
-      "episode_count": 247,
-      "revision": "d3a21f55b3083a39119ba9038537400310931a6e4534479356507fbb9edc10ff",
+      "episode_count": 249,
+      "revision": "3495a98d205997732d15eb8eb8cca846ba595a2cf781ac9b02dfdbe58f0effd8",
       "handle_entity_id": null,
       "nickname": "Stavvy",
       "hosted_podcasts": [
@@ -545,8 +545,8 @@
       "title": "Software engineer and technical writer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
       "feed_url": "https://podgod.ca/data/v1/personalities/steve-yegge.json",
-      "episode_count": 44,
-      "revision": "2c0c5217eeabf8f7e6363392a018358c75ed4c20071fa5dbe9b45edd57735a26",
+      "episode_count": 45,
+      "revision": "47a5b7924818917c26942aac46fdd2e5b68703c51571ec4f3cf82b280969deab",
       "handle_entity_id": null
     },
     {
@@ -578,8 +578,8 @@
       "title": "Executive Chairman of AMI Labs",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
       "feed_url": "https://podgod.ca/data/v1/personalities/yann-lecun.json",
-      "episode_count": 67,
-      "revision": "36719db1c7563422088c5b7bd7c738eb3dfbfeaa68062fbcc0ecc529bd105eca",
+      "episode_count": 68,
+      "revision": "7fb970c13fc4a5eddaeb34df8034652f7aff1b6fddc101bb42daf7b4b556d71d",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {

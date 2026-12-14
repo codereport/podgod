@@ -4,8 +4,25 @@
   "name": "Geoffrey Hinton",
   "title": "Godfather of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "episodes": [
+    {
+      "guid": "bd11e8c6-6c91-40ea-b771-d84c59111640",
+      "title": "AI Predictions Put to the Test – Bill Gates, Ray Kurzweil, Geoffrey Hinton and Yann LeCun",
+      "podcast_title": "Taylor Tailored",
+      "description": "What would it take for an AI assistant to organise a trip to the cinema for a friend with a broken leg? The seating plan, the last train home and a faulty lift turn an ordinary evening into a surprisingly tough test for four famous ideas about the future.\n\nBill Gates gave personal assistants five years to change the way we use computers. Ray Kurzweil set a much higher bar for 2029. Geoffrey Hinton worries about losing control, while Yann LeCun has questioned how much a machine can learn about the world from language alone.\n\nFollow the booking from the sofa to the cinema door. Along the way, a tray of drinks and a little arithmetic explain why a customer could love a service that leaves the manager longing for the old days.",
+      "feed_url": "https://anchor.fm/s/10c687c18/podcast/rss",
+      "audio_url": "https://anchor.fm/s/10c687c18/podcast/play/131348382/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F25ce6a6f-33cb-8017-ed3a-28f996173396.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/22/46/6f/22466fbb-fc51-97df-0d62-09544a262b65/mza_12161449720104624805.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/22/46/6f/22466fbb-fc51-97df-0d62-09544a262b65/mza_12161449720104624805.jpg/600x600bb.jpg",
+      "collection_id": 6790565923,
+      "duration": 1380,
+      "pub_date": "2026-12-14T07:52:30Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/ai-predictions-put-to-the-test-bill-gates-ray/id6790565923?i=1000807388644&uo=4",
+      "language": "en",
+      "itunes_id": 1000807388644,
+      "added_at": "2026-12-14T14:00:42.345693Z"
+    },
     {
       "guid": "21b6d1a7-d594-484b-a1c0-6fc9453fcf7e",
       "title": "Racing to Superintelligence Is Nuclear Madness - Geoffrey Hinton",
@@ -889,5 +906,5 @@
       "language": "en"
     }
   ],
-  "revision": "18c6453cec59ed78cece7a382388064b594ee60d1bbce728ff511163b1dbc355"
+  "revision": "35544b643c9242978f0185e6f112ef2094d2b7fd6cb005fa5e5a8ecf2b827504"
 }

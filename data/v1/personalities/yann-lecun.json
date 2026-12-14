@@ -4,8 +4,42 @@
   "name": "Yann LeCun",
   "title": "Executive Chairman of AMI Labs",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "episodes": [
+    {
+      "guid": "bd11e8c6-6c91-40ea-b771-d84c59111640",
+      "title": "AI Predictions Put to the Test – Bill Gates, Ray Kurzweil, Geoffrey Hinton and Yann LeCun",
+      "podcast_title": "Taylor Tailored",
+      "description": "What would it take for an AI assistant to organise a trip to the cinema for a friend with a broken leg? The seating plan, the last train home and a faulty lift turn an ordinary evening into a surprisingly tough test for four famous ideas about the future.\n\nBill Gates gave personal assistants five years to change the way we use computers. Ray Kurzweil set a much higher bar for 2029. Geoffrey Hinton worries about losing control, while Yann LeCun has questioned how much a machine can learn about the world from language alone.\n\nFollow the booking from the sofa to the cinema door. Along the way, a tray of drinks and a little arithmetic explain why a customer could love a service that leaves the manager longing for the old days.",
+      "feed_url": "https://anchor.fm/s/10c687c18/podcast/rss",
+      "audio_url": "https://anchor.fm/s/10c687c18/podcast/play/131348382/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F25ce6a6f-33cb-8017-ed3a-28f996173396.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/22/46/6f/22466fbb-fc51-97df-0d62-09544a262b65/mza_12161449720104624805.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/22/46/6f/22466fbb-fc51-97df-0d62-09544a262b65/mza_12161449720104624805.jpg/600x600bb.jpg",
+      "collection_id": 6790565923,
+      "duration": 1380,
+      "pub_date": "2026-12-14T07:52:30Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/ai-predictions-put-to-the-test-bill-gates-ray/id6790565923?i=1000807388644&uo=4",
+      "language": "en",
+      "itunes_id": 1000807388644,
+      "added_at": "2026-12-14T14:00:42.345693Z"
+    },
+    {
+      "guid": "8b939106-bd43-11f1-a6c7-5be21225aa03",
+      "title": "What Is Yann LeCun Cooking? JEPA Explained Simply",
+      "podcast_title": "bycloud",
+      "description": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/bycloud",
+      "audio_url": "https://traffic.megaphone.fm/HD2694778645.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/4e/ab/c34eab51-ee60-ed87-27e8-f988fc6bf1ec/mza_368426196663533553.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/ce/6a/7fce6a8d-a6b2-4074-1b60-8b4a8a9ff54d/mza_10392899266061293025.jpg/600x600bb.jpg",
+      "collection_id": 6821751596,
+      "duration": 1655,
+      "pub_date": "2026-12-13T14:37:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/what-is-yann-lecun-cooking-jepa-explained-simply/id6821751596?i=1000795829246&uo=4",
+      "language": "en",
+      "itunes_id": 1000795829246,
+      "added_at": "2026-12-02T01:13:30.333440Z"
+    },
     {
       "guid": "ad4d5d5a-bccf-11f1-b70a-93809aeafad1",
       "title": "Yann Lecun Goes OFF On Elon Musks XAI \"They Are A FAILURE\"",
@@ -21,23 +55,6 @@
       "episode_url": "https://podcasts.apple.com/us/podcast/yann-lecun-goes-off-on-elon-musks-xai-they-are-a-failure/id6827029528?i=1000798135251&uo=4",
       "language": "en",
       "itunes_id": 1000798135251,
-      "added_at": "2026-12-02T01:13:30.333440Z"
-    },
-    {
-      "guid": "8b939106-bd43-11f1-a6c7-5be21225aa03",
-      "title": "What Is Yann LeCun Cooking? JEPA Explained Simply",
-      "podcast_title": "bycloud",
-      "description": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/bycloud",
-      "audio_url": "https://traffic.megaphone.fm/HD2694778645.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/4e/ab/c34eab51-ee60-ed87-27e8-f988fc6bf1ec/mza_368426196663533553.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/ce/6a/7fce6a8d-a6b2-4074-1b60-8b4a8a9ff54d/mza_10392899266061293025.jpg/600x600bb.jpg",
-      "collection_id": 6821751596,
-      "duration": 1655,
-      "pub_date": "2026-12-02T21:51:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/what-is-yann-lecun-cooking-jepa-explained-simply/id6821751596?i=1000795829246&uo=4",
-      "language": "en",
-      "itunes_id": 1000795829246,
       "added_at": "2026-12-02T01:13:30.333440Z"
     },
     {
@@ -1095,5 +1112,5 @@
       "title": "Informatique et sciences numériques (2015-2016) - Yann LeCun"
     }
   ],
-  "revision": "36719db1c7563422088c5b7bd7c738eb3dfbfeaa68062fbcc0ecc529bd105eca"
+  "revision": "7fb970c13fc4a5eddaeb34df8034652f7aff1b6fddc101bb42daf7b4b556d71d"
 }
