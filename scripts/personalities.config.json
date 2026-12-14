@@ -528,6 +528,16 @@
       ]
     },
     {
+      "id": "mitchell-hashimoto",
+      "name": "Mitchell Hashimoto",
+      "aliases": [],
+      "title": "Co-founder of HashiCorp, Creator of Ghostty",
+      "queries": [
+        "Mitchell Hashimoto"
+      ],
+      "review_pending": true
+    },
+    {
       "id": "noam-shazeer",
       "name": "Noam Shazeer",
       "aliases": [],
