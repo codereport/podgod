@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:05:50.083Z",
+  "updatedAt": "2026-12-14T18:09:29.581Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -997,20 +997,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "episodes": [
         {
-          "title": "Joe Rogan Experience Stavros Halkias",
-          "podcast_title": "Mythology podcast",
-          "episode_url": "https://podcasts.apple.com/us/podcast/joe-rogan-experience-stavros-halkias/id6829520999?i=1000807420138&uo=4",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76581138/joe_rogan_experience_2072_stavros_halkias_m4a_128k.mp3",
-          "pub_date": "2026-12-14T12:00:02Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/01/8b/40/018b4091-c201-6e7a-e194-8044167a9d98/mza_18402334283785507466.jpg/600x600bb.jpg"
-        },
-        {
           "title": "#211 - Blake Griffin",
           "podcast_title": "Stavvy's World",
           "episode_url": "https://siriusxm.com",
           "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/65e3ad97-fa67-4afc-a458-4f704cb713fa/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=65e3ad97-fa67-4afc-a458-4f704cb713fa&feed=Fa0PP4fl",
           "pub_date": "2026-12-14T11:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
+        },
+        {
+          "title": "Bonus #210 - McDade's Maniacs Vol. 16 w/ Alon Elian [PATREON PREVIEW]",
+          "podcast_title": "Stavvy's World",
+          "episode_url": "https://siriusxm.com",
+          "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/20e5cb34-040a-4e68-b86d-1a51c9d72e42/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=20e5cb34-040a-4e68-b86d-1a51c9d72e42&feed=Fa0PP4fl",
+          "pub_date": "2026-12-10T11:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
         }
