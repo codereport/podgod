@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T14:03:56.742Z",
+  "updatedAt": "2026-12-14T14:05:50.083Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -659,11 +659,11 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/josh-kerr.png?v=ec4a2138",
       "episodes": [
         {
-          "title": "Josh Kerr on SPOTY, world records and Elvis",
+          "title": "Josh Kerr on running, records and Elvis",
           "podcast_title": "Scotcast",
-          "episode_url": "https://podcasts.apple.com/us/podcast/josh-kerr-on-spoty-world-records-and-elvis/id1789080599?i=1000807000821&uo=4",
-          "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pss6d3.mp3",
-          "pub_date": "2026-12-11T17:19:00Z",
+          "episode_url": "https://podcasts.apple.com/us/podcast/josh-kerr-on-running-records-and-elvis/id1789080599?i=1000807000821&uo=4",
+          "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pt27t6.mp3",
+          "pub_date": "2026-12-13T20:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/14/d3/dc/14d3dc8c-c106-233e-4655-463ceb1da232/mza_11635426548618505629.jpg/600x600bb.jpg"
         },
@@ -711,6 +711,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "episodes": [
         {
+          "title": "How AMD's Lisa Su Views the Future of AI",
+          "podcast_title": "Harvard Business Review",
+          "episode_url": "https://podcasts.apple.com/us/podcast/how-amds-lisa-su-views-the-future-of-ai/id1886705492?i=1000756327576&uo=4",
+          "audio_url": "https://traffic.megaphone.fm/VG2323803785.mp3?updated=1778673018",
+          "pub_date": "2026-12-13T15:44:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/a1/c3/8ca1c339-1e99-5aa5-089a-9b1a512c3083/mza_1808301085359790020.jpg/600x600bb.jpg"
+        },
+        {
           "title": "Lisa Su Address to MIT Class of 2026",
           "podcast_title": "Billionaire Talks",
           "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000804682164&uo=4",
@@ -718,15 +727,6 @@
           "pub_date": "2026-12-11T10:44:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/45/4f/3a/454f3a36-2650-4940-76f8-6d6da1d66887/mza_15186216190381520201.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "How AMD's Lisa Su Views the Future of AI",
-          "podcast_title": "Harvard Business Review",
-          "episode_url": "https://podcasts.apple.com/us/podcast/how-amds-lisa-su-views-the-future-of-ai/id1886705492?i=1000756327576&uo=4",
-          "audio_url": "https://traffic.megaphone.fm/VG2323803785.mp3?updated=1778673018",
-          "pub_date": "2026-12-07T12:32:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/a1/c3/8ca1c339-1e99-5aa5-089a-9b1a512c3083/mza_1808301085359790020.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -997,20 +997,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "episodes": [
         {
-          "title": "Bonus #210 - McDade's Maniacs Vol. 16 w/ Alon Elian [PATREON PREVIEW]",
-          "podcast_title": "Stavvy's World",
-          "episode_url": "https://siriusxm.com",
-          "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/20e5cb34-040a-4e68-b86d-1a51c9d72e42/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=20e5cb34-040a-4e68-b86d-1a51c9d72e42&feed=Fa0PP4fl",
-          "pub_date": "2026-12-10T11:00:00Z",
+          "title": "Joe Rogan Experience Stavros Halkias",
+          "podcast_title": "Mythology podcast",
+          "episode_url": "https://podcasts.apple.com/us/podcast/joe-rogan-experience-stavros-halkias/id6829520999?i=1000807420138&uo=4",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76581138/joe_rogan_experience_2072_stavros_halkias_m4a_128k.mp3",
+          "pub_date": "2026-12-14T12:00:02Z",
           "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/01/8b/40/018b4091-c201-6e7a-e194-8044167a9d98/mza_18402334283785507466.jpg/600x600bb.jpg"
         },
         {
-          "title": "#210 - Kate Berlant",
+          "title": "#211 - Blake Griffin",
           "podcast_title": "Stavvy's World",
           "episode_url": "https://siriusxm.com",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/82f5c3c5-d3d7-4f39-9c33-33a6888cfaf1/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=82f5c3c5-d3d7-4f39-9c33-33a6888cfaf1&feed=Fa0PP4fl",
-          "pub_date": "2026-12-07T11:00:00Z",
+          "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/65e3ad97-fa67-4afc-a458-4f704cb713fa/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=65e3ad97-fa67-4afc-a458-4f704cb713fa&feed=Fa0PP4fl",
+          "pub_date": "2026-12-14T11:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
         }
@@ -1023,22 +1023,22 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
       "episodes": [
         {
-          "title": "Stanford Seminar - Google's Steve Yegge on GROK",
-          "podcast_title": "Stanford Online: University Courses & Lectures",
-          "episode_url": "",
-          "audio_url": "https://traffic.megaphone.fm/VG8894290623.mp3",
-          "pub_date": "2026-12-06T02:24:00Z",
+          "title": "Insights from Lauren Tan, Lydia Hallie, Steve Yegge: AI Coding Agents Got Faster. Can We Keep Up?",
+          "podcast_title": "Turing Post",
+          "episode_url": "https://podcasts.apple.com/us/podcast/insights-from-lauren-tan-lydia-hallie-steve-yegge-ai/id1811089330?i=1000807429049&uo=4",
+          "audio_url": "https://podcasts.beehiiv.com/c0879691-e34f-4a23-8b4b-b2d9c313d91d/01a1fd7d-bc69-7218-b92b-15451433ee97/01a24141-6874-7b76-aa62-ab830d06433d/01a24141-6a32-71e3-975c-0a7481ca0916.mp3",
+          "pub_date": "2026-12-14T13:00:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/39f9eff2-c6e9-11f1-8e41-afbb4b8ca458/image/6343bba7b1364ccd31cfb1ec731e718b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg"
         },
         {
-          "title": "#57 - Steve Yegge",
-          "podcast_title": "CSI Chat",
-          "episode_url": "https://csichat.podbean.com/e/57-steve-yegge/",
-          "audio_url": "https://mcdn.podbean.com/mf/web/abkd49ufduxiq4as/Steve_Yegge_Chat_-_Finalamqek.mp3",
-          "pub_date": "2026-11-24T11:00:00Z",
+          "title": "Stanford Seminar - Google's Steve Yegge on GROK",
+          "podcast_title": "Stanford Online: University Courses & Lectures",
+          "episode_url": "https://podcasts.apple.com/us/podcast/stanford-seminar-googles-steve-yegge-on-grok/id6823110045?i=1000804556083&uo=4",
+          "audio_url": "https://traffic.megaphone.fm/VG8894290623.mp3",
+          "pub_date": "2026-12-14T07:44:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://pbcdn1.podbean.com/imglogo/image-logo/17571052/Final.jpg"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/14/80/41/1480414c-a3f2-5c6d-1e51-e17ee2d85898/mza_14672469661243614167.jpg/600x600bb.jpg"
         }
       ]
     },
