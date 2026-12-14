@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T18:09:29.581Z",
+  "updatedAt": "2026-12-14T18:28:39.396Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -1023,15 +1023,6 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
       "episodes": [
         {
-          "title": "Insights from Lauren Tan, Lydia Hallie, Steve Yegge: AI Coding Agents Got Faster. Can We Keep Up?",
-          "podcast_title": "Turing Post",
-          "episode_url": "https://podcasts.apple.com/us/podcast/insights-from-lauren-tan-lydia-hallie-steve-yegge-ai/id1811089330?i=1000807429049&uo=4",
-          "audio_url": "https://podcasts.beehiiv.com/c0879691-e34f-4a23-8b4b-b2d9c313d91d/01a1fd7d-bc69-7218-b92b-15451433ee97/01a24141-6874-7b76-aa62-ab830d06433d/01a24141-6a32-71e3-975c-0a7481ca0916.mp3",
-          "pub_date": "2026-12-14T13:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg"
-        },
-        {
           "title": "Stanford Seminar - Google's Steve Yegge on GROK",
           "podcast_title": "Stanford Online: University Courses & Lectures",
           "episode_url": "https://podcasts.apple.com/us/podcast/stanford-seminar-googles-steve-yegge-on-grok/id6823110045?i=1000804556083&uo=4",
@@ -1039,6 +1030,15 @@
           "pub_date": "2026-12-14T07:44:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/14/80/41/1480414c-a3f2-5c6d-1e51-e17ee2d85898/mza_14672469661243614167.jpg/600x600bb.jpg"
+        },
+        {
+          "title": "#57 - Steve Yegge",
+          "podcast_title": "CSI Chat",
+          "episode_url": "https://csichat.podbean.com/e/57-steve-yegge/",
+          "audio_url": "https://mcdn.podbean.com/mf/web/abkd49ufduxiq4as/Steve_Yegge_Chat_-_Finalamqek.mp3",
+          "pub_date": "2026-11-24T11:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://pbcdn1.podbean.com/imglogo/image-logo/17571052/Final.jpg"
         }
       ]
     },
