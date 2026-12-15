@@ -4,7 +4,7 @@
   "name": "Lisa Su",
   "title": "AMD CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "episodes": [
     {
       "guid": "18d195ae-0e3f-11f1-ab00-2bf2035c5693",
@@ -31,7 +31,7 @@
       "feed_url": "https://feeds.megaphone.fm/greatest-business-money-talks",
       "audio_url": "https://traffic.megaphone.fm/PODAGEN1346448951.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ae/0a/a9/ae0aa9d9-4bea-90c0-bf46-6064d14d5199/mza_2028161963414764302.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/45/4f/3a/454f3a36-2650-4940-76f8-6d6da1d66887/mza_15186216190381520201.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/66/49/7366495c-be21-0995-8288-a4e6c5b59551/mza_4210197591951103779.jpg/600x600bb.jpg",
       "collection_id": 6829489125,
       "duration": 1243,
       "pub_date": "2026-12-11T10:44:00Z",
@@ -517,5 +517,5 @@
       "language": "en"
     }
   ],
-  "revision": "aaba832bb27389d1f265f4bbe70934ec906e59dc3d186364d7cbdb6000e4d89c"
+  "revision": "d88151dbb82f839c83e02bfb47165cc42e97fb956dbd3a3b2f3ccd34112088af"
 }

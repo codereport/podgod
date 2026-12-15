@@ -4,8 +4,25 @@
   "name": "Simon Willison",
   "title": "Software engineer and data journalist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "episodes": [
+    {
+      "guid": "01a24142-143e-7f5b-91dc-2e304924da7a",
+      "title": "Simon Willison: AI Agents Made Me More Productive. So Why Am I Working Harder?",
+      "podcast_title": "Turing Post",
+      "description": "Simon Willison has a problem. AI agents can now handle tasks that used to take him hours, and yet he has never worked harder. The easy decisions have disappeared, leaving him with a day full of the difficult ones.He also has a rule: every project he st...",
+      "feed_url": "https://rss.beehiiv.com/podcasts/01a1fd7d-bc69-7218-b92b-15451433ee97.xml",
+      "audio_url": "https://podcasts.beehiiv.com/c0879691-e34f-4a23-8b4b-b2d9c313d91d/01a1fd7d-bc69-7218-b92b-15451433ee97/01a24142-143e-787b-8b54-0a6130a4b133/01a24142-15c5-7c3a-829d-9c6d61a92ca5.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg",
+      "collection_id": 1811089330,
+      "duration": 1767,
+      "pub_date": "2026-12-15T13:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/simon-willison-ai-agents-made-me-more-productive-so/id1811089330?i=1000807642062&uo=4",
+      "language": "en",
+      "itunes_id": 1000807642062,
+      "added_at": "2026-12-15T14:00:50.793353Z"
+    },
     {
       "guid": "6b0fbbb31cf81347ed7de633",
       "title": "#851.Lenny｜Simon Willison：编程问题已解决时现在我们该做什么？",
@@ -683,5 +700,5 @@
       "added_at": "2026-12-01T13:01:09.259657Z"
     }
   ],
-  "revision": "d5e23d2f04cbcafb914677287993cb474998c87daded5eb00c12a8c856a2d180"
+  "revision": "fb27bbe1b3830150a75285e53079b293c8118206c3be1612a4465a2156125131"
 }

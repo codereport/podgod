@@ -4,7 +4,7 @@
   "name": "Sundar Pichai",
   "title": "Google and Alphabet CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "episodes": [
     {
       "guid": "fb8554d0-0634-11f0-9ac0-5ffb4fae06f2",
@@ -229,7 +229,7 @@
       "feed_url": "https://rss.buzzsprout.com/2189775.rss",
       "audio_url": "https://www.buzzsprout.com/2189775/episodes/19216788-sundar-pichai-on-agents-replacing-engineers-google-s-future-ai-s-flip-phone-moment-and-more.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/ad/d7/3cadd79d-01f1-e904-d0d7-d860fa3bd4a9/mza_6251890879681075729.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ae/96/17/ae96171a-dbb6-31f1-1ce5-4b7cf0ac8617/mza_8773890606151181206.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/27/ca/dd/27caddb2-f888-579e-0702-58bf15b82365/mza_15077206530148406782.jpg/600x600bb.jpg",
       "collection_id": 1689006106,
       "duration": 1152,
       "pub_date": "2026-05-21T15:00:00Z",
@@ -730,5 +730,5 @@
       "added_at": "2026-12-01T03:56:28.904565Z"
     }
   ],
-  "revision": "58328fb99ba53df3961e51001d744702419120852cf3a184055bf8e5dbbe4ca2"
+  "revision": "bb82e99b3bccd1462420b7d5205e5cfe87970763e6a5f60aa173048408a7b5b3"
 }
