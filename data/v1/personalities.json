@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "languages": [
     "ca",
     "cs",
@@ -408,6 +408,17 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
       "episode_count": 48,
       "revision": "b607e55cbcbbe2d49347f3f5bdf7ebe5d81a005cb8cb0d83f7137249ce303493",
+      "handle_entity_id": null
+    },
+    {
+      "id": "mitchell-hashimoto",
+      "name": "Mitchell Hashimoto",
+      "aliases": [],
+      "title": "Co-founder of HashiCorp, Creator of Ghostty",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/mitchell-hashimoto.png?v=5c421628",
+      "feed_url": "https://podgod.ca/data/v1/personalities/mitchell-hashimoto.json",
+      "episode_count": 41,
+      "revision": "6124499c241f5edf330574b0df54e5118bdeea5c6d849c58d9c8424bd2d674c8",
       "handle_entity_id": null
     },
     {
