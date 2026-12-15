@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T00:56:34.237Z",
+  "updatedAt": "2026-12-15T14:08:39.892Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -451,6 +451,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "episodes": [
         {
+          "title": "We aren't allowed to make jokes anymore! | Fear&",
+          "podcast_title": "Fear&",
+          "episode_url": null,
+          "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/433/claritaspod.com/measure/traffic.megaphone.fm/QCD5504080735.mp3",
+          "pub_date": "2026-12-14T17:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/30ed2f4e-54dd-11ef-ba13-9fdd3ef43b1c/image/58ee851ae035103237cd3bb54b2e9464.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        },
+        {
           "title": "Hasan Piker",
           "podcast_title": "One More Question with Zach Baron | GQ",
           "episode_url": "https://podcasts.apple.com/us/podcast/hasan-piker/id6805539515?i=1000805063610&uo=4",
@@ -458,15 +467,6 @@
           "pub_date": "2026-12-01T14:01:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0c/74/99/0c74992b-a4fc-e27a-1d8f-f9366404d5a0/mza_8709927726286773682.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Hasan Piker is a Political Force Democrats Can’t Ignore",
-          "podcast_title": "On with Kara Swisher",
-          "episode_url": null,
-          "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1353979454.mp3",
-          "pub_date": "2026-11-23T10:00:00.000Z",
-          "language": "en",
-          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/d8dd4b8a-02be-11ed-9562-6bb84220205a/image/b3ee21e8c248e16d651e5048036a9b2c.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
       ]
     },
@@ -726,7 +726,7 @@
           "audio_url": "https://traffic.megaphone.fm/PODAGEN1346448951.mp3",
           "pub_date": "2026-12-11T10:44:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/45/4f/3a/454f3a36-2650-4940-76f8-6d6da1d66887/mza_15186216190381520201.jpg/600x600bb.jpg"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/66/49/7366495c-be21-0995-8288-a4e6c5b59551/mza_4210197591951103779.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -986,7 +986,7 @@
           "audio_url": "https://www.buzzsprout.com/1501960/episodes/18304237-episode-263-the-sean-parent-origin-story.mp3",
           "pub_date": "2025-12-05T13:00:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2a/f2/41/2af241f8-302d-c20a-31cf-2a0899487f73/mza_1594774640294118633.jpg/600x600bb.jpg"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/47/9c/9f/479c9fe9-df5f-930f-873b-1cf4dae21f40/mza_6897496264039296729.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -997,6 +997,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
       "episodes": [
         {
+          "title": "Simon Willison: AI Agents Made Me More Productive. So Why Am I Working Harder?",
+          "podcast_title": "Turing Post",
+          "episode_url": "https://podcasts.apple.com/us/podcast/simon-willison-ai-agents-made-me-more-productive-so/id1811089330?i=1000807642062&uo=4",
+          "audio_url": "https://podcasts.beehiiv.com/c0879691-e34f-4a23-8b4b-b2d9c313d91d/01a1fd7d-bc69-7218-b92b-15451433ee97/01a24142-143e-787b-8b54-0a6130a4b133/01a24142-15c5-7c3a-829d-9c6d61a92ca5.mp3",
+          "pub_date": "2026-12-15T13:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg"
+        },
+        {
           "title": "2026 in LLMs (So Far) - Simon Willison",
           "podcast_title": "Coffee with Developers",
           "episode_url": "",
@@ -1004,15 +1013,6 @@
           "pub_date": "2026-11-30T14:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://storage.buzzsprout.com/km6q4y7f4ommt8195jn70g9964i6?.jpg"
-        },
-        {
-          "title": "Coding is solved—now what do we do? | Simon Willison",
-          "podcast_title": "Lenny's Podcast: Product | Career | Growth",
-          "episode_url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
-          "audio_url": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/225548309/dc87929fba18aa633872ebd6fd0aa58a.mp3",
-          "pub_date": "2026-11-29T13:31:32Z",
-          "language": "en",
-          "podcast_artwork_url": "https://substackcdn.com/feed/podcast/10845/6f98962f26f1b886bac3a845bb7ee00b.jpg"
         }
       ]
     },
