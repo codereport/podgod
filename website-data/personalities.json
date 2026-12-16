@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T14:06:54.722Z",
+  "updatedAt": "2026-12-16T14:45:32.430Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -226,13 +226,13 @@
           "podcast_artwork_url": "https://static.libsyn.com/p/assets/3/d/b/3/3db3f202156fdd1d16c3140a3186d450/Freetrail_Pod_Art_-_Artboard_3-6.png"
         },
         {
-          "title": "Courtney Dauwalter Interview, Tara Dower's PCT FKT, Brand Moves, & Trail Running Gift Guide",
-          "podcast_title": "The Freetrail Podcast with Dylan Bowman",
-          "episode_url": "https://thewellwithdylanbowman.libsyn.com/courtney-dauwalter-interview-tara-dowers-pct-fkt-brand-moves-trail-running-gift-guide",
-          "audio_url": "https://pscrb.fm/rss/p/traffic.libsyn.com/secure/thewellwithdylanbowman/RDl_1214.mp3?dest-id=1746794",
-          "pub_date": "2026-12-15T15:40:00Z",
+          "title": "Courtney Dauwalter, On Going for an OTQ at CIM 2026",
+          "podcast_title": "Ali on the Run Show",
+          "episode_url": "https://podcasts.apple.com/us/podcast/courtney-dauwalter-on-going-for-an-otq-at-cim-2026/id1204523870?i=1000805458505&uo=4",
+          "audio_url": "https://traffic.libsyn.com/secure/aliontherunshow/Ali-on-the-Run-Show-920-Courtney-Dauwalter.mp3?dest-id=659520",
+          "pub_date": "2026-12-03T11:27:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://static.libsyn.com/p/assets/4/3/a/1/43a1eb5807f5410ed959afa2a1bf1c87/Freetrail_Pod_Art_-_Artboard_6.png"
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/5e/79/ac/5e79ac7f-d59b-91bd-2425-2e7706c7717a/mza_1027828888206848333.jpg/600x600bb.jpg"
         }
       ]
     },
