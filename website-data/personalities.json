@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T17:17:01.157Z",
+  "updatedAt": "2026-12-16T17:19:01.554Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -252,13 +252,13 @@
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/0f/dd/390fdde6-be99-e9fe-10fe-3c363b192e7d/mza_118121173553925381.jpg/600x600bb.jpg"
         },
         {
-          "title": "Why the Agent Era Needs a New Operating System | DHH",
-          "podcast_title": "The a16z Show",
-          "episode_url": "https://podcasts.apple.com/us/podcast/why-the-agent-era-needs-a-new-operating-system-dhh/id842818711?i=1000803152201&uo=4",
-          "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/13bead27-85e5-4199-b0a3-a1bb43c05c4a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=13bead27-85e5-4199-b0a3-a1bb43c05c4a&feed=JGE3yC0V",
-          "pub_date": "2026-11-20T15:48:13Z",
+          "title": "The Future of Software & The Power Of One Person | DHH & Tobi Lütke",
+          "podcast_title": "David Senra",
+          "episode_url": "https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke",
+          "audio_url": "https://traffic.megaphone.fm/SCIM3652763348.mp3",
+          "pub_date": "2026-12-13T09:00:00.000Z",
           "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3e/04/91/3e049169-5b95-784c-2197-01cfff9f41eb/mza_10026788811025472218.jpg/600x600bb.jpg"
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/8b16cd38-6d85-11f0-a2d7-db4a5e80dc7f/image/77960282b487ee9819b36c32bb3dc109.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
       ]
     },
