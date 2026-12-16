@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T14:08:39.892Z",
+  "updatedAt": "2026-12-16T14:06:54.722Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -87,20 +87,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
       "episodes": [
         {
+          "title": "How to tell Children that the baby Jesus is another word for the Sun",
+          "podcast_title": "The Blindboy Podcast",
+          "episode_url": "https://www.spreaker.com/episode/how-to-tell-children-that-the-baby-jesus-is-another-word-for-the-sun--77086501",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77086501/media.mp3",
+          "pub_date": "2026-12-16T00:27:10Z",
+          "language": "en",
+          "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
+        },
+        {
           "title": "The connection between Trance music and the Worlds earliest Podcast from 29 BC",
           "podcast_title": "The Blindboy Podcast",
           "episode_url": "https://www.spreaker.com/episode/the-connection-between-trance-music-and-the-worlds-earliest-podcast-from-29-bc--76936164",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76936164/media.mp3",
           "pub_date": "2026-12-09T00:01:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
-        },
-        {
-          "title": "Ode to a scrapyard fire in the Limerick smog",
-          "podcast_title": "The Blindboy Podcast",
-          "episode_url": "https://www.spreaker.com/episode/ode-to-a-scrapyard-fire-in-the-limerick-smog--76752574",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76752574/media.mp3",
-          "pub_date": "2026-12-02T03:54:14Z",
           "language": "en",
           "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
         }
@@ -217,22 +217,22 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/courtney-dauwalter.png?v=63b0eb12",
       "episodes": [
         {
-          "title": "Courtney Dauwalter, On Going for an OTQ at CIM 2026",
-          "podcast_title": "Ali on the Run Show",
-          "episode_url": "https://podcasts.apple.com/us/podcast/courtney-dauwalter-on-going-for-an-otq-at-cim-2026/id1204523870?i=1000805458505&uo=4",
-          "audio_url": "https://traffic.libsyn.com/secure/aliontherunshow/Ali-on-the-Run-Show-920-Courtney-Dauwalter.mp3?dest-id=659520",
-          "pub_date": "2026-12-03T11:27:00Z",
+          "title": "Rest Day | Courtney Dauwalter Interview, Tara Dower's PCT FKT, Brand Moves, & Trail Running Gift Guide",
+          "podcast_title": "Freetrail Fam",
+          "episode_url": "https://8c433fab-6909-4414-b31a-386c79249fd4.libsyn.com/rest-day-courtney-dauwalter-interview-tara-dowers-pct-fkt-brand-moves-trail-running-gift-guide",
+          "audio_url": "https://traffic.libsyn.com/secure/8c433fab-6909-4414-b31a-386c79249fd4/RDL_no_ads_1214.mp3?dest-id=3595257",
+          "pub_date": "2026-12-15T15:51:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/5e/79/ac/5e79ac7f-d59b-91bd-2425-2e7706c7717a/mza_1027828888206848333.jpg/600x600bb.jpg"
+          "podcast_artwork_url": "https://static.libsyn.com/p/assets/3/d/b/3/3db3f202156fdd1d16c3140a3186d450/Freetrail_Pod_Art_-_Artboard_3-6.png"
         },
         {
-          "title": "Courtney Dauwalter and Chasing (Road) Standards",
-          "podcast_title": "Nobody Asked Us with Des & Kara",
-          "episode_url": "https://podcasts.apple.com/us/podcast/courtney-dauwalter-and-chasing-road-standards/id1664629953?i=1000805234537&uo=4",
-          "audio_url": "https://pscrb.fm/rss/p/traffic.libsyn.com/secure/59182682-80e0-43c9-81e0-0c35400a0254/Season_4_Episode_52_-_Audio.mp3?dest-id=3833748",
-          "pub_date": "2026-12-02T10:00:00Z",
+          "title": "Courtney Dauwalter Interview, Tara Dower's PCT FKT, Brand Moves, & Trail Running Gift Guide",
+          "podcast_title": "The Freetrail Podcast with Dylan Bowman",
+          "episode_url": "https://thewellwithdylanbowman.libsyn.com/courtney-dauwalter-interview-tara-dowers-pct-fkt-brand-moves-trail-running-gift-guide",
+          "audio_url": "https://pscrb.fm/rss/p/traffic.libsyn.com/secure/thewellwithdylanbowman/RDl_1214.mp3?dest-id=1746794",
+          "pub_date": "2026-12-15T15:40:00Z",
           "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b4/30/47/b43047d6-209a-cc41-a26f-9c56b25f1a2d/mza_9575668665558218070.png/600x600bb.jpg"
+          "podcast_artwork_url": "https://static.libsyn.com/p/assets/4/3/a/1/43a1eb5807f5410ed959afa2a1bf1c87/Freetrail_Pod_Art_-_Artboard_6.png"
         }
       ]
     },
@@ -247,7 +247,7 @@
           "podcast_title": "NetworkChuck",
           "episode_url": "https://podcasts.apple.com/us/podcast/is-linux-the-perfect-operating-system-omarchy/id6816954496?i=1000801873341&uo=4",
           "audio_url": "https://traffic.megaphone.fm/PODAGEN1774845514.mp3",
-          "pub_date": "2026-12-11T09:30:00Z",
+          "pub_date": "2026-12-16T09:30:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/0f/dd/390fdde6-be99-e9fe-10fe-3c363b192e7d/mza_118121173553925381.jpg/600x600bb.jpg"
         },
@@ -321,20 +321,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
       "episodes": [
         {
+          "title": "The Unlikely Coalition and Wild Deals That Beat Netanyahu",
+          "podcast_title": "The Ezra Klein Show",
+          "episode_url": "https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/ad77671a-2ecc-443a-b90f-33a47530c0db/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=ad77671a-2ecc-443a-b90f-33a47530c0db&feed=82FI35Px",
+          "pub_date": "2026-12-16T10:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+        },
+        {
           "title": "Barack Obama’s Advice to the Incoming Democrats",
           "podcast_title": "The Ezra Klein Show",
           "episode_url": "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/4ce29bcc-8cba-45e3-9d28-3149bbcf9de0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=4ce29bcc-8cba-45e3-9d28-3149bbcf9de0&feed=82FI35Px",
           "pub_date": "2026-12-09T10:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-        },
-        {
-          "title": "How to Help Hundreds of Billions of Animals",
-          "podcast_title": "The Ezra Klein Show",
-          "episode_url": "https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/aa2d4d63-8bb8-4122-be8d-9264bf671cfc/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=aa2d4d63-8bb8-4122-be8d-9264bf671cfc&feed=82FI35Px",
-          "pub_date": "2026-12-04T10:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
         }
@@ -997,6 +997,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
       "episodes": [
         {
+          "title": "Simon Willison's AI Setup and the Future of Programming Languages",
+          "podcast_title": "Behind the Commit",
+          "episode_url": "https://rss.com/podcasts/behindthecommit/3424950",
+          "audio_url": "https://content.rss.com/episodes/350929/3424950/behindthecommit/2026_12_15_17_06_23_6477d847-5f8b-4468-bf84-8c57b9b09b3d.mp3",
+          "pub_date": "2026-12-15T17:06:34Z",
+          "language": "en",
+          "podcast_artwork_url": "https://media.rss.com/behindthecommit/20251011_091034_3a96d8e4ee672aa98f040d4f187c360a.png"
+        },
+        {
           "title": "Simon Willison: AI Agents Made Me More Productive. So Why Am I Working Harder?",
           "podcast_title": "Turing Post",
           "episode_url": "https://podcasts.apple.com/us/podcast/simon-willison-ai-agents-made-me-more-productive-so/id1811089330?i=1000807642062&uo=4",
@@ -1004,15 +1013,6 @@
           "pub_date": "2026-12-15T13:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg"
-        },
-        {
-          "title": "2026 in LLMs (So Far) - Simon Willison",
-          "podcast_title": "Coffee with Developers",
-          "episode_url": "",
-          "audio_url": "https://www.buzzsprout.com/1863461/episodes/20200637-2026-in-llms-so-far-simon-willison.mp3",
-          "pub_date": "2026-11-30T14:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://storage.buzzsprout.com/km6q4y7f4ommt8195jn70g9964i6?.jpg"
         }
       ]
     },
