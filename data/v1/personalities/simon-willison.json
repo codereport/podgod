@@ -4,8 +4,24 @@
   "name": "Simon Willison",
   "title": "Software engineer and data journalist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "episodes": [
+    {
+      "guid": "5a07f283-c64b-46fa-bd29-d3026f34b67a",
+      "title": "Simon Willison's AI Setup and the Future of Programming Languages",
+      "podcast_title": "Behind the Commit",
+      "description": "<p>In this episode, I'm chatting with Simon Willison — co-creator of Django, creator of Datasette, maintainer of more than 400 packages on PyPI, PSF board member, and author of a widely read blog on AI for developers. Simon says only about 5% of his code is handwritten now, and he drives coding agents on his laptop from his phone while out walking his dog. We talk about why 20 years of Django stability make agents good at it, the lethal trifecta and how he sandboxed AI-built apps in Datasette with iframes and a CSP header, why he thinks FastAPI's popularity is really Starlette's, the AI-generated pull requests landing on his projects, and whether juniors should still learn to write code by hand.</p><p></p><p>Outline</p><p>0:00 Do agents write better Django than its co-creator?</p><p>1:21 Agents clone Django from GitHub and read the source</p><p>2:11 Batteries included in the age of agents</p><p>3:21 Only 5% of my code is handwritten now</p><p>4:33 Coding on a dog walk: phone, laptop and Tailscale</p><p>6:22 Reviewing every line vs. games with zero lines read</p><p>7:16 Models finding holes in code I wrote years ago</p><p>8:26 Is Django more secure now? The patching problem</p><p>10:00 Prompt injection and the lethal trifecta</p><p>11:52 Datasette Apps: iframe sandbox plus a CSP header</p><p>13:25 \"Just Starlette dressed up\": Django vs FastAPI</p><p>15:16 The biggest risk for Django and Python: performance</p><p>17:34 Programming languages only agents can read?</p><p>19:22 The PSF fundraiser (and a snake avatar generator)</p><p>20:05 436 packages on PyPI and a wave of AI pull requests</p><p>22:19 Hiring a junior: AI natives and side projects</p><p>23:42 Should juniors still write code by hand?</p><p>24:36 Why students shouldn't outsource writing to AI</p><p>25:29 Building Django today with swarms of agents</p><p>26:41 Where to find Simon, and the PyCon US 2027 CFP</p><p></p><p>Episode links</p><p>– Simon Willison's blog: <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://simonwillison.net/\">https://simonwillison.net/</a></p><p>– PSF annual fundraiser (and the snake avatar generator): <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://donate.python.org\">https://donate.python.org</a></p><p>– PyCon US 2027 call for proposals: <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://us.pycon.org/2027/speaking/guidelines/\">https://us.pycon.org/2027/speaking/guidelines/</a></p><p>– Simon's blog post on not writing code by hand: <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/\">https://simonwillison.net/2026/Nov/24/llm-inflection-points/</a></p><p>– The lethal trifecta: <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/\">https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/</a></p><p>– Prompt injection: <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://simonwillison.net/2022/Sep/12/prompt-injection/\">https://simonwillison.net/2022/Sep/12/prompt-injection/</a></p><p>– Content Security Policy (CSP): <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP\">https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP</a></p>",
+      "feed_url": "https://media.rss.com/behindthecommit/feed.xml",
+      "audio_url": "https://content.rss.com/episodes/350929/3424950/behindthecommit/2026_12_15_17_06_23_6477d847-5f8b-4468-bf84-8c57b9b09b3d.mp3",
+      "artwork_url": "https://media.rss.com/behindthecommit/ep_cover_20261215_170600_6dceee94fc76f5c72d9abf4653a63145.jpg",
+      "podcast_artwork_url": "https://media.rss.com/behindthecommit/20251011_091034_3a96d8e4ee672aa98f040d4f187c360a.png",
+      "duration": 1649,
+      "pub_date": "2026-12-15T17:06:34Z",
+      "episode_url": "https://rss.com/podcasts/behindthecommit/3424950",
+      "language": "en",
+      "podcastindex_id": 64690080040,
+      "added_at": "2026-12-16T14:00:50.803669Z"
+    },
     {
       "guid": "01a24142-143e-7f5b-91dc-2e304924da7a",
       "title": "Simon Willison: AI Agents Made Me More Productive. So Why Am I Working Harder?",
@@ -700,5 +716,5 @@
       "added_at": "2026-12-01T13:01:09.259657Z"
     }
   ],
-  "revision": "fb27bbe1b3830150a75285e53079b293c8118206c3be1612a4465a2156125131"
+  "revision": "552379fe09323105941b967bfe6808326b24be1b1ecd36beee4fdad4c83d81c4"
 }

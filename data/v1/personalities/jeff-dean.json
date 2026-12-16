@@ -4,7 +4,7 @@
   "name": "Jeff Dean",
   "title": "Google senior fellow and researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/jeff-dean.png?v=35e65948",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "episodes": [
     {
       "guid": "prompt-daily-ep053",
@@ -218,7 +218,7 @@
       "feed_url": "https://api.riverside.com/hosting/qVoTvSkW.rss",
       "audio_url": "https://api.riverside.com/hosting-analytics/media/6475214c69f2c852ac91c41329f035ca4fe194c68ae4634088b6919040e5b7e7/eyJlcGlzb2RlSWQiOiI4YzZkYzhjZi0xNzkyLTQyY2MtYjhmMS02NzM0YjFkMTNmYmUiLCJwb2RjYXN0SWQiOiJhYTZkOWZjNC05YzViLTQzYzYtYTJmYS0xMTgzY2I4ZGNjNTIiLCJhY2NvdW50SWQiOiI2NTI0MjA1YjExMzM0ODJkNzE3ZTNmMzQiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmE3YzdlYzdhMGIzYzJhZTg2ZTRjNjk1L2NocmlzLWFuZC1tYXJ0eS1hbmQtemFjaC1jb21wb3Nlci0yMDI2LTgtMTJfXzE2LTEwLTE1Lm1wMyJ9.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bb/6e/ea/bb6eeaa7-ae0b-6886-d623-7423894d6e4c/mza_1571066169474010534.png/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bb/6e/ea/bb6eeaa7-ae0b-6886-d623-7423894d6e4c/mza_1571066169474010534.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e2/f7/ac/e2f7ace8-678f-280a-8fb0-b3039f3119c0/mza_9510822144267678684.png/600x600bb.jpg",
       "collection_id": 6788140209,
       "duration": 3601,
       "pub_date": "2026-08-13T05:16:08Z",
@@ -517,5 +517,5 @@
       "added_at": "2026-08-14T17:11:57.250464Z"
     }
   ],
-  "revision": "d8235f486ecefaaec0e5209c4da2b68faba60459d044d38fa6c4cf658e5a284a"
+  "revision": "ae945e0b80c1f8fbc55132b47ca3b4a36c10ae04f980501a1975164af72ea3b1"
 }

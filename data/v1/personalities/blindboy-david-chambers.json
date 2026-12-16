@@ -4,8 +4,24 @@
   "name": "Blindboy (David Chambers)",
   "title": "Satirist and musician",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "episodes": [
+    {
+      "guid": "6b21dade63b71819360c2cc7",
+      "title": "How to tell Children that the baby Jesus is another word for the Sun",
+      "podcast_title": "The Blindboy Podcast",
+      "description": "How to tell Children that the baby Jesus is another word for the Sun<br /><br />Become a supporter of this podcast: <a href=\"https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support?utm_source=rss&utm_medium=rss&utm_campaign=rss\">https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support</a>.",
+      "feed_url": "https://www.spreaker.com/show/6887034/episodes/feed",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77086501/media.mp3",
+      "artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6e846e2eaab3a20e3023a5e5bcf0f1ed.jpg",
+      "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg",
+      "duration": 4013,
+      "pub_date": "2026-12-16T00:27:10Z",
+      "episode_url": "https://www.spreaker.com/episode/how-to-tell-children-that-the-baby-jesus-is-another-word-for-the-sun--77086501",
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-7722145",
+      "added_at": "2026-12-16T14:00:50.803669Z"
+    },
     {
       "guid": "6b188593fa0ed5bc975d8241",
       "title": "The connection between Trance music and the Worlds earliest Podcast from 29 BC",
@@ -1589,22 +1605,6 @@
       "language": "en",
       "hosted_podcast_id": "podcastindex-7722145",
       "added_at": "2026-11-29T13:06:38.970043Z"
-    },
-    {
-      "guid": "67749dd397bec40ae9b7f1ae",
-      "title": "Quantum Physics in Irish Mythology",
-      "podcast_title": "The Blindboy Podcast",
-      "description": "Quantum Physics in Irish Mythology <br /><br />Become a supporter of this podcast: <a href=\"https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support?utm_source=rss&utm_medium=rss&utm_campaign=rss\">https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support</a>.",
-      "feed_url": "https://www.spreaker.com/show/6887034/episodes/feed",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75416431/media.mp3",
-      "artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6e846e2eaab3a20e3023a5e5bcf0f1ed.jpg",
-      "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg",
-      "duration": 4274,
-      "pub_date": "2025-01-01T01:47:51Z",
-      "episode_url": "https://www.spreaker.com/episode/quantum-physics-in-irish-mythology--75416431",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-7722145",
-      "added_at": "2026-11-29T13:06:38.970043Z"
     }
   ],
   "hosted_podcasts": [
@@ -1613,5 +1613,5 @@
       "title": "The Blindboy Podcast"
     }
   ],
-  "revision": "c5a444313498ece991f767d25d8d35b76baa4631507d3d1601b14139c3f47959"
+  "revision": "3b92948401a6fae539c92df79265f4aaf52df4b1c1eb06371824fb65ef7ae5f3"
 }

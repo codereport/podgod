@@ -4,8 +4,42 @@
   "name": "Andrej Karpathy",
   "title": "AI researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "episodes": [
+    {
+      "guid": "02eb88f2-f931-11f1-9494-c320a7703f51",
+      "title": "How Vibe Coding Reshaped Indie Hackers and Engineering Teams Since Andrej Karpathy’s February 2025 Tweet — From Rapid Prototyping to Legal & Security Trade‑offs",
+      "podcast_title": "The Vibe Coding Podcast: AI-Assisted Coding, Prompt Engineering, Programming & Artificial Intelligence App Development",
+      "description": "After Andrej Karpathy coined ‘Vibe Coding’ in February 2025, developers split between rapid prototyping and cautious scrutiny. This episode traces how the term reshaped indie hackers and engineering teams, exploring legal liability, security risks, identity challenges, and the balance of speed versus rigorous review.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-vibe-coding-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN4351729061.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8b/ca/23/8bca2384-a0eb-74cd-3270-58037720dbdd/mza_18377404429411197847.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/95/a5/6d/95a56d97-e2c7-318e-9078-e6292cbc0e31/mza_1584240795456044605.png/600x600bb.jpg",
+      "collection_id": 6845316098,
+      "duration": 994,
+      "pub_date": "2026-12-16T09:18:35Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/how-vibe-coding-reshaped-indie-hackers-and/id6845316098?i=1000807807908&uo=4",
+      "language": "en",
+      "itunes_id": 1000807807908,
+      "added_at": "2026-12-16T14:00:50.803669Z"
+    },
+    {
+      "guid": "9add2b5c-f922-11f1-8e4d-23dfdfa2b2cc",
+      "title": "How Vibe Coding Began: Andrej Karpathy’s 2025 Tweet Sparked a Programming Paradigm Shift",
+      "podcast_title": "The Vibe Coding Podcast: AI-Assisted Coding, Prompt Engineering, Programming & Artificial Intelligence App Development",
+      "description": "In this episode we trace the origin of ‘Vibe Coding’ from an off‑hand tweet by Andrej Karpathy to the way developers now think about AI‑assisted coding. We unpack the term’s impact, the debate it sparked, and what that shift means for responsibility, tooling and industry practice.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-vibe-coding-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN2355062441.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/62/fc/34/62fc34a8-e2f3-388d-6b1e-3ef64c66e1e2/mza_12959675751788954054.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/95/a5/6d/95a56d97-e2c7-318e-9078-e6292cbc0e31/mza_1584240795456044605.png/600x600bb.jpg",
+      "collection_id": 6845316098,
+      "duration": 977,
+      "pub_date": "2026-12-16T07:35:28Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/how-vibe-coding-began-andrej-karpathys-2025-tweet-sparked/id6845316098?i=1000807793920&uo=4",
+      "language": "en",
+      "itunes_id": 1000807793920,
+      "added_at": "2026-12-16T14:00:50.803669Z"
+    },
     {
       "guid": "07def732-cc4e-11f1-9489-735b938fd15c",
       "title": "Building makemore Part 2: MLP",
@@ -1046,5 +1080,5 @@
       "language": "zh"
     }
   ],
-  "revision": "6e25b9de13069ca866a1d4baa533ddf454faf959003cd2e371b5369d9c6c43f7"
+  "revision": "c5a180e3e7c9815111fd745efb7ec3cda16516b75ed0e0eb77d1127014eee4aa"
 }

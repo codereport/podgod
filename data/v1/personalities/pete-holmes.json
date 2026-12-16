@@ -4,7 +4,7 @@
   "name": "Pete Holmes",
   "title": "Comedian and podcast host",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/pete-holmes.png?v=c467e8a6",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "episodes": [
     {
       "guid": "gid://art19-episode-locator/V0/ZEW5tfWQJDrGXIWeiddWooR29Fa2DZ1ZTklMgU-ZAm8",
@@ -116,7 +116,7 @@
       "feed_url": "https://feeds.megaphone.fm/GBLL4838001409",
       "audio_url": "https://s.gum.fm/s-6966bfc7c0f116a645814634/pscrb.fm/rss/p/mgln.ai/e/209/traffic.megaphone.fm/GBLL4566677952.mp3?updated=1776620172",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/cb/b7/41cbb7ab-2651-5485-b7e0-d8793e5ed2c1/mza_14267358547674747562.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/41/cb/b7/41cbb7ab-2651-5485-b7e0-d8793e5ed2c1/mza_14267358547674747562.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9d/14/f4/9d14f443-37a2-fe6d-20b3-e3ba9292f906/mza_12170659028852579185.jpeg/600x600bb.jpg",
       "collection_id": 527446250,
       "duration": 4291,
       "pub_date": "2026-04-20T12:00:00Z",
@@ -296,5 +296,5 @@
       "added_at": "2026-11-23T02:52:43.092044Z"
     }
   ],
-  "revision": "77c26976a714c798892714e44b2bbabc1815ba031ac3d3bee8c6d2597e63b1bb"
+  "revision": "f0e9f3ff241792db89f536ab97644413c4d01812a8317106ca8f533e3c9a9275"
 }
