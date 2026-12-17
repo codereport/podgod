@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T17:19:01.554Z",
+  "updatedAt": "2026-12-17T14:08:49.728Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -711,6 +711,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "episodes": [
         {
+          "title": "Lisa Su Address to MIT Class of 2026",
+          "podcast_title": "Billionaire Talks",
+          "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000807949106&uo=4",
+          "audio_url": "https://traffic.megaphone.fm/ATAAA6657522234.mp3",
+          "pub_date": "2026-12-17T02:24:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/66/49/7366495c-be21-0995-8288-a4e6c5b59551/mza_4210197591951103779.jpg/600x600bb.jpg"
+        },
+        {
           "title": "How AMD's Lisa Su Views the Future of AI",
           "podcast_title": "Harvard Business Review",
           "episode_url": "https://podcasts.apple.com/us/podcast/how-amds-lisa-su-views-the-future-of-ai/id1886705492?i=1000756327576&uo=4",
@@ -718,15 +727,6 @@
           "pub_date": "2026-12-13T15:44:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/a1/c3/8ca1c339-1e99-5aa5-089a-9b1a512c3083/mza_1808301085359790020.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Lisa Su Address to MIT Class of 2026",
-          "podcast_title": "Billionaire Talks",
-          "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000804682164&uo=4",
-          "audio_url": "https://traffic.megaphone.fm/PODAGEN1346448951.mp3",
-          "pub_date": "2026-12-11T10:44:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/66/49/7366495c-be21-0995-8288-a4e6c5b59551/mza_4210197591951103779.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -815,6 +815,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
       "episodes": [
         {
+          "title": "Anduril Founder Palmer Luckey Talks Countering Chinese Influence",
+          "podcast_title": "Bloomberg Talks",
+          "episode_url": "https://podcasts.apple.com/us/podcast/anduril-founder-palmer-luckey-talks-countering-chinese/id1690236827?i=1000807919685&uo=4",
+          "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/15e00369-eef2-4085-a194-b00d01137fde/aaa11e17-a094-4c53-bfdd-b522017114ec/audio.mp3?utm_source=Podcast&in_playlist=8f25e357-09d8-46db-a150-b00d0113ef63",
+          "pub_date": "2026-12-16T22:33:59Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/94/7f/57/947f5710-6890-2c0e-4555-ab63509d6176/mza_3438809990974300563.jpg/600x600bb.jpg"
+        },
+        {
           "title": "Palmer Luckey on War 2.0",
           "podcast_title": "New York Times Events: Conversations Shaping Markets",
           "episode_url": "https://podcasts.apple.com/us/podcast/palmer-luckey-on-war-2-0/id6837325032?i=1000803138852&uo=4",
@@ -822,15 +831,6 @@
           "pub_date": "2026-12-08T21:36:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/de/db/57dedbf6-3df7-e618-aed9-b630dc2fe65c/mza_11470894333246340198.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Palmer Luckey on War 2.0",
-          "podcast_title": "DealBook Summit",
-          "episode_url": "https://podcasts.apple.com/us/podcast/palmer-luckey-on-war-2-0/id1718472373?i=1000803772745&uo=4",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/nyt.simplecastaudio.com/baf61bef-dd03-4be4-bca0-94e63489aabb/episodes/3d040e82-ef6a-4a14-ae17-087d80ac0dd3/audio/128/default.mp3?aid=rss_feed&awCollectionId=baf61bef-dd03-4be4-bca0-94e63489aabb&awEpisodeId=3d040e82-ef6a-4a14-ae17-087d80ac0dd3&feed=HZtr0HV5",
-          "pub_date": "2026-11-24T11:05:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ff/bd/6b/ffbd6b6c-1f97-d6c4-534f-7eacf9ea48aa/mza_402313461866120222.jpg/600x600bb.jpg"
         }
       ]
     },
