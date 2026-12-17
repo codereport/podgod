@@ -4,8 +4,25 @@
   "name": "Palmer Luckey",
   "title": "Founder of Anduril & Oculus",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "episodes": [
+    {
+      "guid": "aaa11e17-a094-4c53-bfdd-b522017114ec",
+      "title": "Anduril Founder Palmer Luckey Talks Countering Chinese Influence",
+      "podcast_title": "Bloomberg Talks",
+      "description": "Erebor Bank, a startup launched by defense entrepreneur Palmer Luckey, is looking to counter the influence of China. The bank will work with Taiwan’s International Cooperation and Development Fund to give Taiwanese companies more access to American capital markets. Luckey is best known for running defense contractor Anduril Industries. He spoke to Bloomberg’s Ed Ludlow.\nSee omnystudio.com/listener for privacy information.",
+      "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/15e00369-eef2-4085-a194-b00d01137fde/8f25e357-09d8-46db-a150-b00d0113ef63/podcast.rss",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/15e00369-eef2-4085-a194-b00d01137fde/aaa11e17-a094-4c53-bfdd-b522017114ec/audio.mp3?utm_source=Podcast&in_playlist=8f25e357-09d8-46db-a150-b00d0113ef63",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/94/7f/57/947f5710-6890-2c0e-4555-ab63509d6176/mza_3438809990974300563.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/94/7f/57/947f5710-6890-2c0e-4555-ab63509d6176/mza_3438809990974300563.jpg/600x600bb.jpg",
+      "collection_id": 1690236827,
+      "duration": 682,
+      "pub_date": "2026-12-16T22:33:59Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/anduril-founder-palmer-luckey-talks-countering-chinese/id1690236827?i=1000807919685&uo=4",
+      "language": "en",
+      "itunes_id": 1000807919685,
+      "added_at": "2026-12-17T14:00:40.394434Z"
+    },
     {
       "guid": "b4fd2d7c-e44e-11f1-861a-5b048cae50d6",
       "title": "Palmer Luckey on War 2.0",
@@ -148,7 +165,7 @@
       "feed_url": "https://feeds.megaphone.fm/ISOS8597805585",
       "audio_url": "https://traffic.megaphone.fm/ISOS7629016415.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d3/cc/a5/d3cca5b4-2bb6-c5f3-4e38-d2fe9c69a936/mza_15287109378223282396.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d3/cc/a5/d3cca5b4-2bb6-c5f3-4e38-d2fe9c69a936/mza_15287109378223282396.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9a/f0/fd/9af0fd1a-9725-ef5c-728a-5fc31c9fa865/mza_732014070557661640.jpg/600x600bb.jpg",
       "collection_id": 6827490676,
       "duration": 1336,
       "pub_date": "2026-11-18T00:52:02Z",
@@ -1115,5 +1132,5 @@
       "language": "en"
     }
   ],
-  "revision": "6c37b1cb3a7e7b77b0c1f7ead23d411cfad3fe5a8261f8a3bc5d933e9e48a44b"
+  "revision": "d5b9de7418cb4fa19f7b2d8b845b74cc8e5916ec0e9095e10b44de10241f5c12"
 }

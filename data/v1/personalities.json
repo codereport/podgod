@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "languages": [
     "ca",
     "cs",
@@ -51,7 +51,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
       "episode_count": 65,
-      "revision": "c5a180e3e7c9815111fd745efb7ec3cda16516b75ed0e0eb77d1127014eee4aa",
+      "revision": "4ccc65b1b395ab52d6758bf4a228eab1f77dcae62e34e177898d52cf654875ba",
       "handle_entity_id": null
     },
     {
@@ -92,7 +92,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
       "episode_count": 57,
-      "revision": "4cc58d386c5f191d34e54a5fc73de1748614bed2be3b25b6437e69d885895ecf",
+      "revision": "9b91682fb02a9bcfee3f75830d4a7d15f777e9c8676a159755595ce97428e70a",
       "handle_entity_id": null
     },
     {
@@ -189,7 +189,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "revision": "eb14ab912969054e5a4db77138aa1eecab61ea5cbd5355df47d9fdd9410df0e6",
+      "revision": "ff8f54df518d56c700bf6819981090a6284ce4c6c523dc5e271719cd1da6d07b",
       "handle_entity_id": null
     },
     {
@@ -338,7 +338,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "93cf07d526c1dfd8eeeebc2181e98be36910acb204df1d5f3d51a5c987ded903",
+      "revision": "128f72060cdac1e292bd9ce2c81f45dd1a4175add01b4a55cb621d393232edb2",
       "handle_entity_id": null
     },
     {
@@ -395,8 +395,8 @@
       "title": "AMD CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "feed_url": "https://podgod.ca/data/v1/personalities/lisa-su.json",
-      "episode_count": 30,
-      "revision": "d88151dbb82f839c83e02bfb47165cc42e97fb956dbd3a3b2f3ccd34112088af",
+      "episode_count": 33,
+      "revision": "6a4549cd65625766f5d70562d6a498e7c34556c240e2ac21e28aa735b5980602",
       "handle_entity_id": null
     },
     {
@@ -443,8 +443,8 @@
       "title": "Founder of Anduril & Oculus",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
       "feed_url": "https://podgod.ca/data/v1/personalities/palmer-luckey.json",
-      "episode_count": 65,
-      "revision": "6c37b1cb3a7e7b77b0c1f7ead23d411cfad3fe5a8261f8a3bc5d933e9e48a44b",
+      "episode_count": 66,
+      "revision": "d5b9de7418cb4fa19f7b2d8b845b74cc8e5916ec0e9095e10b44de10241f5c12",
       "handle_entity_id": null
     },
     {
@@ -579,7 +579,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ta-nehisi-coates.png?v=742d7d8d",
       "feed_url": "https://podgod.ca/data/v1/personalities/ta-nehisi-coates.json",
       "episode_count": 20,
-      "revision": "3fe14f36e5e50ab20ee6953c987a82cfcbcdf213d77efce0787994d2a2d3f3d5",
+      "revision": "4f676dd086e199468aabaf5699f2168802dda24f43e1335985ca74053bc98ac0",
       "handle_entity_id": null
     },
     {
@@ -589,8 +589,8 @@
       "title": "Executive Chairman of AMI Labs",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
       "feed_url": "https://podgod.ca/data/v1/personalities/yann-lecun.json",
-      "episode_count": 68,
-      "revision": "fee191b001d1e01523d91ecf626eb36943a46004dde5410ed33b68adcbd78724",
+      "episode_count": 70,
+      "revision": "6636e77ff2dbce79d9b87c8cfec7575141eddb9aff688cf7c310a0589f32e729",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {

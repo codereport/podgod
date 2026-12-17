@@ -4,8 +4,59 @@
   "name": "Lisa Su",
   "title": "AMD CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "episodes": [
+    {
+      "guid": "94a618ba-f5a7-4a69-b54f-e9dbd9aa66e9",
+      "title": "How Lisa Su Took AMD ($AMD) From $1.61 to $700B to Challenge Nvidia ($NVDA)",
+      "podcast_title": "On The Table: AI, Compute & Market Mechanics",
+      "description": "On July 27, 2015, shares of Advanced Micro Devices ($AMD) fell to $1.61—a 46-year-old chipmaker trading like a penny stock on the brink of bankruptcy. Eleven years later, MIT semiconductor engineer Lisa Su has rebuilt AMD into a ~$700B AI powerhouse racing her first cousin once removed, Nvidia ($NVDA) CEO Jensen Huang.\nThis episode unpacks the engineering and capital discipline behind one of Silicon Valley's greatest turnarounds: from Lisa Su's copper-interconnect breakthrough at IBM and the Freescale leveraged-buyout crucible, to betting the entire company on Zen chiplets, TSMC's leading nodes, and 12GW of AI accelerator deals with OpenAI and Meta.\nKey Topics & Primary Sources:• The $1.61 bankruptcy brink: cutting distractions (SeaMicro, K12 ARM) while protecting Zen R&D.• The chiplet judo move: why Intel mocked EPYC as \"glued-together dies\" and lost the data center yield curve.• The $NVDA cousin rivalry: Tainan family roots vs. ROCm 7, Helios rack-scale systems, and the 2026 AI GPU race.\nChapters:00:00 July 2015: AMD at $1.61 & The Bankruptcy Brink03:06 IBM Copper Interconnects & The Freescale Crucible05:46 Betting the Company on Zen & Slashing Distractions07:55 Chiplet Architecture vs. Intel's Monolithic Yield Wall11:02 ROCm 7, 12GW AI Deals & Chasing Nvidia ($NVDA)\nDisclaimer: This podcast is for informational and educational purposes only, based on public filings, technical papers, and market reporting. It is not investment advice.\nOriginal research by JR, voiced by our studio AI.",
+      "feed_url": "https://anchor.fm/s/11ac1dd40/podcast/rss",
+      "audio_url": "https://anchor.fm/s/11ac1dd40/podcast/play/131515109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F16fac571-ec40-f0af-0bc4-bafa4b98934f.m4a",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ad/a1/53/ada153b1-5cbf-3bf9-34d9-1295b3314bd0/mza_4865313759602977926.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/64/dc/aa/64dcaaed-ae9d-7fef-df33-ca2848ad9349/mza_10256763190414824470.jpg/600x600bb.jpg",
+      "collection_id": 6840558879,
+      "duration": 829,
+      "pub_date": "2026-12-17T08:22:22Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/how-lisa-su-took-amd-%24amd-from-%241-61-to-%24700b-to-challenge/id6840558879?i=1000808000245&uo=4",
+      "language": "en",
+      "itunes_id": 1000808000245,
+      "added_at": "2026-12-17T14:00:40.394434Z"
+    },
+    {
+      "guid": "a40612e2-f9e6-11f1-8db6-9ffe0a69b44b",
+      "title": "Lisa Su and AMD - Turning the Tide: How AI Pioneers Reshaped High-Performance Computing and Sparked a Global Semiconductor Renaissance",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore how Lisa Su's leadership turned AMD from near insolvency into a trillion-dollar powerhouse, reshaping high‑performance computing and sparking a new era of semiconductor-driven artificial intelligence. This episode examines her strategic pivots, the Zen architecture, Xilinx acquisition, ESG challenges, and the lasting impact on AI workloads.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN5583264537.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/54/77/c4/5477c42c-7787-1305-798c-fba5f8679e77/mza_17249114666974269745.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 933,
+      "pub_date": "2026-12-17T06:58:44Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-and-amd-turning-the-tide-how-ai-pioneers/id6845368268?i=1000807990209&uo=4",
+      "language": "en",
+      "itunes_id": 1000807990209,
+      "added_at": "2026-12-17T14:00:40.394434Z"
+    },
+    {
+      "guid": "ed7613cc-f820-11f1-b0ff-4b99eb1619c6",
+      "title": "Lisa Su Address to MIT Class of 2026",
+      "podcast_title": "Billionaire Talks",
+      "description": "Lisa Su ’90, SM ’91, PhD ’94, a leading executive in the semiconductor industry and head of the company Advanced Micro Devices (AMD), delivers the address at the OneMIT Commencement Ceremony on Thursday, May 28, 2026.Watch more videos from MIT: http://www.youtube.com/user/MITNewsOffice?sub_confirmation=1The Massachusetts Institute of Technology is an independent, coeducational, privately endowed university in Cambridge, Massachusetts. Our mission is to advance knowledge; to educate students in science, engineering, technology, humanities and social sciences; and to tackle the most pressing problems facing the world today. We are a community of hands-on problem-solvers in love with fundamental science and eager to make the world a better place. The MIT YouTube channel features videos about all types of MIT research, including the robot cheetah, LIGO, gravitational waves, mathematics, and bombardier beetles, as well as videos on origami, time capsules, and other aspects of life and culture on the MIT campus. Our goal is to open the doors of MIT and bring the Institute to the world through video. Learn more about your ad choices. Visit megaphone.fm/adchoices\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/greatest-business-money-talks",
+      "audio_url": "https://traffic.megaphone.fm/ATAAA6657522234.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/61/e5/57/61e557a5-1624-5ac7-4064-6433787996aa/mza_4494493667686550056.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/66/49/7366495c-be21-0995-8288-a4e6c5b59551/mza_4210197591951103779.jpg/600x600bb.jpg",
+      "collection_id": 6829489125,
+      "duration": 1243,
+      "pub_date": "2026-12-17T02:24:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000807949106&uo=4",
+      "language": "en",
+      "itunes_id": 1000807949106,
+      "added_at": "2026-12-17T14:00:40.394434Z"
+    },
     {
       "guid": "18d195ae-0e3f-11f1-ab00-2bf2035c5693",
       "title": "How AMD's Lisa Su Views the Future of AI",
@@ -517,5 +568,5 @@
       "language": "en"
     }
   ],
-  "revision": "d88151dbb82f839c83e02bfb47165cc42e97fb956dbd3a3b2f3ccd34112088af"
+  "revision": "6a4549cd65625766f5d70562d6a498e7c34556c240e2ac21e28aa735b5980602"
 }

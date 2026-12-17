@@ -4,7 +4,7 @@
   "name": "Ta-Nehisi Coates",
   "title": "Author and journalist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/ta-nehisi-coates.png?v=742d7d8d",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "episodes": [
     {
       "guid": "thepalfestpodcast.podbean.com/27ba0bbf-9504-3bbe-bb31-d81b15e83f54",
@@ -82,7 +82,7 @@
       "feed_url": "https://feeds.megaphone.fm/LEME9724073142",
       "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/491/traffic.megaphone.fm/LEME4023363923.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/74/a0/71/74a07107-6309-8941-d924-fba6d1e2508d/mza_17518697021478840515.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e9/4e/e3/e94ee377-12aa-f83b-69a1-1543c9d499eb/mza_14028363342725956467.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a3/49/69/a3496981-4183-5ca1-71c0-9d5ac9cc7e33/mza_12614398231062626580.jpg/600x600bb.jpg",
       "collection_id": 1756014574,
       "duration": 4433,
       "pub_date": "2026-08-05T08:00:00Z",
@@ -341,5 +341,5 @@
       "added_at": "2026-08-07T20:05:28.441349Z"
     }
   ],
-  "revision": "3fe14f36e5e50ab20ee6953c987a82cfcbcdf213d77efce0787994d2a2d3f3d5"
+  "revision": "4f676dd086e199468aabaf5699f2168802dda24f43e1335985ca74053bc98ac0"
 }

@@ -4,8 +4,42 @@
   "name": "Yann LeCun",
   "title": "Executive Chairman of AMI Labs",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "episodes": [
+    {
+      "guid": "01a24143-cbcf-7de9-b6b3-b56430caa4d7",
+      "title": "Yann LeCun's JEPA Just Hit the Limit of Offline AI (Here's What Comes Next)",
+      "podcast_title": "Turing Post",
+      "description": "Two brand-new JEPA papers published on November 18, 2026 by Yann LeCun and his collaborators at AMI Labs, NYU, and Brown University push world models into new territory – from learning cognitive street maps with no GPS, to reasoning about \"what if\" in ...",
+      "feed_url": "https://rss.beehiiv.com/podcasts/01a1fd7d-bc69-7218-b92b-15451433ee97.xml",
+      "audio_url": "https://podcasts.beehiiv.com/c0879691-e34f-4a23-8b4b-b2d9c313d91d/01a1fd7d-bc69-7218-b92b-15451433ee97/01a24143-cbcf-7d73-98af-8569dc6bef82/01a24143-ce4c-7c50-9285-8640e0dc526e.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg",
+      "collection_id": 1811089330,
+      "duration": 1288,
+      "pub_date": "2026-12-17T13:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/yann-lecuns-jepa-just-hit-the-limit-of-offline-ai/id1811089330?i=1000808038850&uo=4",
+      "language": "en",
+      "itunes_id": 1000808038850,
+      "added_at": "2026-12-17T14:00:40.394434Z"
+    },
+    {
+      "guid": "https://media.bilingualpodcastplayer.com/notebooklm/2026/installing-world-model-for-ai-yann-lecun-key-paper-summary.m4a",
+      "title": "给AI装上世界模型，图灵奖得主Yann LeCun世界模型开山论文A Path Towards Autonomous Machine解读",
+      "podcast_title": "NotebookLM看世界",
+      "description": "给AI装上世界模型，图灵奖得主Yann LeCun世界模型开山论文A Path Towards Autonomous Machine解读",
+      "feed_url": "https://bilingualpodcastplayer.com/static/notebooklm/index.xml",
+      "audio_url": "https://media.bilingualpodcastplayer.com/notebooklm/2026/installing-world-model-for-ai-yann-lecun-key-paper-summary.m4a",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/79/ab/04/79ab0448-63e6-5699-91bb-648dae0f9092/mza_15636450678444311187.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/79/ab/04/79ab0448-63e6-5699-91bb-648dae0f9092/mza_15636450678444311187.jpg/600x600bb.jpg",
+      "collection_id": 1851201187,
+      "duration": null,
+      "pub_date": "2026-12-17T00:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/%E7%BB%99ai%E8%A3%85%E4%B8%8A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B-%E5%9B%BE%E7%81%B5%E5%A5%96%E5%BE%97%E4%B8%BByann-lecun%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%BC%80%E5%B1%B1%E8%AE%BA%E6%96%87a-path-towards-autonomous/id1851201187?i=1000807940279&uo=4",
+      "language": "en",
+      "itunes_id": 1000807940279,
+      "added_at": "2026-12-17T14:00:40.394434Z"
+    },
     {
       "guid": "ad4d5d5a-bccf-11f1-b70a-93809aeafad1",
       "title": "Yann Lecun Goes OFF On Elon Musks XAI \"They Are A FAILURE\"",
@@ -1112,5 +1146,5 @@
       "title": "Informatique et sciences numériques (2015-2016) - Yann LeCun"
     }
   ],
-  "revision": "fee191b001d1e01523d91ecf626eb36943a46004dde5410ed33b68adcbd78724"
+  "revision": "6636e77ff2dbce79d9b87c8cfec7575141eddb9aff688cf7c310a0589f32e729"
 }
