@@ -4,8 +4,25 @@
   "name": "Simon Willison",
   "title": "Software engineer and data journalist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "episodes": [
+    {
+      "guid": "1a861aa8-9ef2-4a28-8f29-dbf79793ff1b",
+      "title": "Simon Willison: Evolving Skills for AI-Assisted Python Development",
+      "podcast_title": "The Real Python Podcast",
+      "description": "How are AI coding agents changing the way we build software, and what skills still matter when models write most of the code? This week on the show, Simon Willison returns to share his thoughts on the evolving landscape of AI-assisted development.",
+      "feed_url": "https://realpython.com/podcasts/rpp/feed",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/files.realpython.com/podcasts/RPP_E323_03_Simon.32fbf2b7d669.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ad/ed/a5/adeda53e-ec32-a06f-91e7-07f8099c4d1e/mza_8493396149088597099.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/3b/e2/6e/3be26e50-eb10-aee7-fd82-63d351127c77/mza_3921033404436162939.png/600x600bb.jpg",
+      "collection_id": 1501905538,
+      "duration": 4640,
+      "pub_date": "2026-12-18T12:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/simon-willison-evolving-skills-for-ai-assisted-python/id1501905538?i=1000808216423&uo=4",
+      "language": "en",
+      "itunes_id": 1000808216423,
+      "added_at": "2026-12-18T14:00:46.749893Z"
+    },
     {
       "guid": "5a07f283-c64b-46fa-bd29-d3026f34b67a",
       "title": "Simon Willison's AI Setup and the Future of Programming Languages",
@@ -716,5 +733,5 @@
       "added_at": "2026-12-01T13:01:09.259657Z"
     }
   ],
-  "revision": "552379fe09323105941b967bfe6808326b24be1b1ecd36beee4fdad4c83d81c4"
+  "revision": "fe9d0faa877717989b3beb2827b15c077b0975bb5aa101d24948c8ed411d81a4"
 }

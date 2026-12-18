@@ -4,8 +4,25 @@
   "name": "Andrej Karpathy",
   "title": "AI researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "episodes": [
+    {
+      "guid": "770eafd8-fad1-11f1-8868-ab1f55df2f0f",
+      "title": "Vibe Coding Revisited: Unpacking Andrej Karpathy’s 2025 Vision of Surrender, Supervision, and Practical Consequences",
+      "podcast_title": "The Vibe Coding Podcast: AI-Assisted Coding, Prompt Engineering, Programming & Artificial Intelligence App Development",
+      "description": "In this episode we trace Andrej Karpathy’s original tweet that coined “Vibe Coding” and explore the dual themes of surrender and supervision he identified. We unpack what his concept means for AI‑assisted programming workflows, how it shapes responsibilities around code review and testing, and why the term has become a shorthand for debating freedom versus accountability in coding with large language models.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-vibe-coding-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN6635177047.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/02/7e/98/027e9806-d37d-1314-dc9f-2d354d654b69/mza_15373987604233629300.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/95/a5/6d/95a56d97-e2c7-318e-9078-e6292cbc0e31/mza_1584240795456044605.png/600x600bb.jpg",
+      "collection_id": 6845316098,
+      "duration": 983,
+      "pub_date": "2026-12-18T10:59:41Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/vibe-coding-revisited-unpacking-andrej-karpathys-2025/id6845316098?i=1000808206277&uo=4",
+      "language": "en",
+      "itunes_id": 1000808206277,
+      "added_at": "2026-12-18T14:00:46.749893Z"
+    },
     {
       "guid": "07def732-cc4e-11f1-9489-735b938fd15c",
       "title": "Building makemore Part 2: MLP",
@@ -1080,5 +1097,5 @@
       "language": "zh"
     }
   ],
-  "revision": "4ccc65b1b395ab52d6758bf4a228eab1f77dcae62e34e177898d52cf654875ba"
+  "revision": "4e918616f05bea64449b9a21254d30eccf213ffaa7d1c21afe0ed788bc4ccf16"
 }

@@ -4,8 +4,25 @@
   "name": "Jeff Dean",
   "title": "Google senior fellow and researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/jeff-dean.png?v=35e65948",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "episodes": [
+    {
+      "guid": "cb45c9a7-bfc5-42dc-b288-ab826797abe0",
+      "title": "Jeff Dean: la LEYENDA que Google no pudo retener",
+      "podcast_title": "ia_bro",
+      "description": "Ve a https://surfshark.com/iabro o usa el código IABRO al pagar para obtener 4 meses adicionales de Surfshark VPN.\n\nEl hombre que construyó Google por dentro se marchó después de 27 años. Este es el documental de su vida.\n\nEn agosto de 2026, Jeff Dean dejó Google para fundar Discovery Loop con Sanjay Ghemawat, Quoc Le y Oriol Vinyals. Recorremos su vida: de un niño que cambió once veces de colegio a salvar Google cuando su buscador dejó de actualizarse en el año 2000, MapReduce, el gato de Google Brain, la subasta de Lago Tahoe, las TPU, Gemini… y el bucle que le hizo irse.\n\nCAPÍTULOS\n0:00 El secreto\n8:47 Siempre el chico nuevo\n15:25 Un millón de veces más\n21:10 La caravana y la heladería\n27:04 Google deja de ver la web\n33:09 Dos amigos y un teclado\n40:45 El gato\n46:55 La subasta\n53:38 Necesitamos otro Google\n59:17 El precio de mandar\n1:04:15 La fusión\n1:10:36 El bucle",
+      "feed_url": "https://anchor.fm/s/10a3c02ac/podcast/rss",
+      "audio_url": "https://anchor.fm/s/10a3c02ac/podcast/play/131671273/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439782143-44100-2-165971b911f458.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/2f/09/122f098e-4e37-7bc9-879f-fb0d5676aaa6/mza_10452132963101210212.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/2f/09/122f098e-4e37-7bc9-879f-fb0d5676aaa6/mza_10452132963101210212.jpg/600x600bb.jpg",
+      "collection_id": 6841006783,
+      "duration": 4625,
+      "pub_date": "2026-12-18T07:55:18Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/jeff-dean-la-leyenda-que-google-no-pudo-retener/id6841006783?i=1000808180779&uo=4",
+      "language": "es",
+      "itunes_id": 1000808180779,
+      "added_at": "2026-12-18T14:00:46.749893Z"
+    },
     {
       "guid": "prompt-daily-ep053",
       "title": "Jeff Dean's $1.2 Billion Seed Round",
@@ -517,5 +534,5 @@
       "added_at": "2026-08-14T17:11:57.250464Z"
     }
   ],
-  "revision": "ae945e0b80c1f8fbc55132b47ca3b4a36c10ae04f980501a1975164af72ea3b1"
+  "revision": "bba20693b19ae80f2f67c36008566d9776609712d96e491e563a2d17c938141c"
 }

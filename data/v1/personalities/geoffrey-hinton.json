@@ -4,8 +4,76 @@
   "name": "Geoffrey Hinton",
   "title": "Godfather of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "episodes": [
+    {
+      "guid": "87280970-fade-11f1-9755-d30ebe511496",
+      "title": "Geoffrey Hinton and the Neural Network Revolution — The Rise of One of the Most Influential AI Pioneers",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore Geoffrey Hinton's groundbreaking work that turned neural networks from academic curiosities into practical engines for deep learning. This episode traces his innovations—from backpropagation to dropout—and examines how he balanced theory, computation, and ethical considerations in shaping modern AI.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN7129298945.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/68/45/06/68450698-7cd1-022c-5a05-9cb87f13e535/mza_17322422078391302913.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 1170,
+      "pub_date": "2026-12-18T12:33:11Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/geoffrey-hinton-and-the-neural-network-revolution/id6845368268?i=1000808219401&uo=4",
+      "language": "en",
+      "itunes_id": 1000808219401,
+      "added_at": "2026-12-18T14:00:46.749893Z"
+    },
+    {
+      "guid": "16b8e278-2761-4733-b320-3f81c33f13f7",
+      "title": "Geoffrey Hinton: the three ways AI could put humanity in danger",
+      "podcast_title": "Ways to Change the World with Krishnan Guru-Murthy",
+      "description": "Geoffrey Hinton helped create the technology that could change humanity forever. But now the Nobel Prize-winning scientist, known as the ‘Godfather of AI’, fears we are losing control of what we've unleashed.\n\nCould artificial intelligence become smarter than humans and ultimately wipe us out? And is it already too late to stop the dangers?\n\nIn this episode Krishnan Guru-Murthy and Geoffrey Hinton discuss the threat of superintelligence and AI-powered cyberattacks and the race between Silicon Valley giants. Hinton delivers a stark warning about the future of humanity, and explains why he believes we might have been better off never developing AI at all.",
+      "feed_url": "https://anchor.fm/s/1057629b4/podcast/rss",
+      "audio_url": "https://anchor.fm/s/1057629b4/podcast/play/131470253/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439505664-44100-2-fd4abed8d4604.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e7/1c/c0/e71cc037-f1c5-bd9a-549e-87655b0590ed/mza_8683640528249808169.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e7/1c/c0/e71cc037-f1c5-bd9a-549e-87655b0590ed/mza_8683640528249808169.jpg/600x600bb.jpg",
+      "collection_id": 1359195562,
+      "duration": 2299,
+      "pub_date": "2026-12-18T12:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/geoffrey-hinton-the-three-ways-ai-could-put-humanity/id1359195562?i=1000808214589&uo=4",
+      "language": "en",
+      "itunes_id": 1000808214589,
+      "added_at": "2026-12-18T14:00:46.749893Z"
+    },
+    {
+      "guid": "df45caa6-fab7-11f1-b739-5796cce138ae",
+      "title": "Geoffrey Hinton and AI Pioneers: The Rise of Distributed Representations, Backpropagation, and the Deep Learning Revolution",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "This episode delves into Geoffrey Hinton’s pivotal contributions to backpropagation, distributed representations, and embeddings—foundations that have shaped modern deep learning. We trace his early academic work, key collaborations, hardware breakthroughs, and his ongoing influence on AI safety and industry practices.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN8360899831.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0d/36/96/0d369666-27e1-67e9-efb8-b7e154ec12b0/mza_14371697414156255046.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 808,
+      "pub_date": "2026-12-18T07:56:27Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/geoffrey-hinton-and-ai-pioneers-the-rise/id6845368268?i=1000808182043&uo=4",
+      "language": "en",
+      "itunes_id": 1000808182043,
+      "added_at": "2026-12-18T14:00:46.749893Z"
+    },
+    {
+      "guid": "ad97cf00-fab6-11f1-b557-132eac799c6d",
+      "title": "Geoffrey Hinton and Backpropagation — How AI Pioneers Sparked the Deep Learning Revolution",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "This episode traces Geoffrey Hinton’s seminal work on backpropagation, a method that turned neural networks from theoretical curiosities into powerful, data‑driven engines of modern artificial intelligence. We explore his early experiments, his collaborations with Rumelhart and Williams, and how their breakthroughs laid the groundwork for the deep learning boom that reshaped technology across industries.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN2250937184.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4f/0b/1d/4f0b1d99-8f32-5295-5ad9-b6b5f32cd66b/mza_13578271268890409702.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 887,
+      "pub_date": "2026-12-18T07:47:55Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/geoffrey-hinton-and-backpropagation-how-ai-pioneers/id6845368268?i=1000808182304&uo=4",
+      "language": "en",
+      "itunes_id": 1000808182304,
+      "added_at": "2026-12-18T14:00:46.749893Z"
+    },
     {
       "guid": "03b06b8e-a4a6-11f1-8eb6-435fc18ed9d9",
       "title": "Proof that AI Understands? 👀 Andrew Ng on LLMs building mental models, Othello GPT,  Geoffrey Hinton",
@@ -922,5 +990,5 @@
       "language": "en"
     }
   ],
-  "revision": "2033e42f6b3c14003275df17631e5b5f8709ed1a324b95409241208dd3ba43f7"
+  "revision": "4ff4b31e824bda2b672394badb6e159a010405b0944d8eeee93655c49ad1e224"
 }

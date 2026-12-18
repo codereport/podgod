@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "languages": [
     "ca",
     "cs",
@@ -50,8 +50,8 @@
       "title": "AI researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
-      "episode_count": 65,
-      "revision": "4ccc65b1b395ab52d6758bf4a228eab1f77dcae62e34e177898d52cf654875ba",
+      "episode_count": 66,
+      "revision": "4e918616f05bea64449b9a21254d30eccf213ffaa7d1c21afe0ed788bc4ccf16",
       "handle_entity_id": null
     },
     {
@@ -102,8 +102,8 @@
       "title": "Oxide CTO and software engineer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/bryan-cantrill.png?v=a8355a27",
       "feed_url": "https://podgod.ca/data/v1/personalities/bryan-cantrill.json",
-      "episode_count": 71,
-      "revision": "44c320434643d281d16357f2aaf2073a47d5e5a865574c94b5eeedc3ae4719e0",
+      "episode_count": 72,
+      "revision": "377f1e7000536f2a0a1b769cde8fcb0c1bc2449f803da8f21a768942fa36eea9",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -189,7 +189,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "revision": "ff8f54df518d56c700bf6819981090a6284ce4c6c523dc5e271719cd1da6d07b",
+      "revision": "2fec40debf0e0f48c30ad391d92eabfd6e88ec58489eba7b0faab9af8170104c",
       "handle_entity_id": null
     },
     {
@@ -235,8 +235,8 @@
       "title": "Godfather of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
       "feed_url": "https://podgod.ca/data/v1/personalities/geoffrey-hinton.json",
-      "episode_count": 53,
-      "revision": "2033e42f6b3c14003275df17631e5b5f8709ed1a324b95409241208dd3ba43f7",
+      "episode_count": 57,
+      "revision": "4ff4b31e824bda2b672394badb6e159a010405b0944d8eeee93655c49ad1e224",
       "handle_entity_id": "geoffrey-hinton"
     },
     {
@@ -246,8 +246,8 @@
       "title": "Software engineer and hacker",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/george-hotz.png?v=f93a4e6c",
       "feed_url": "https://podgod.ca/data/v1/personalities/george-hotz.json",
-      "episode_count": 65,
-      "revision": "01786430b270c579fd76173d92e96f312ec6426ce86d6d950a1d5fc3ecd2ca6f",
+      "episode_count": 66,
+      "revision": "123a62221bf0c8ff166bff6a0a650a98e5a17748db31b96282c8050abdee7864",
       "handle_entity_id": null
     },
     {
@@ -271,7 +271,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "feed_url": "https://podgod.ca/data/v1/personalities/hasan-piker.json",
       "episode_count": 100,
-      "revision": "3aadeb3de508e003e0519cd30f5c7c21ae5c281548124dfac34ba79616bcb58f",
+      "revision": "8868bda26693f5a7d2b28c75e5b18389aa6e8226cc15ee26616433a6c303b55a",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -323,8 +323,8 @@
       "title": "Google senior fellow and researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jeff-dean.png?v=35e65948",
       "feed_url": "https://podgod.ca/data/v1/personalities/jeff-dean.json",
-      "episode_count": 30,
-      "revision": "ae945e0b80c1f8fbc55132b47ca3b4a36c10ae04f980501a1975164af72ea3b1",
+      "episode_count": 31,
+      "revision": "bba20693b19ae80f2f67c36008566d9776609712d96e491e563a2d17c938141c",
       "handle_entity_id": null
     },
     {
@@ -360,7 +360,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/john-carmack.png?v=bb8b5faa",
       "feed_url": "https://podgod.ca/data/v1/personalities/john-carmack.json",
       "episode_count": 69,
-      "revision": "54389b472ea5fc40c77d30269acbc61a553c07edd3d3981f2f53c55a1786929e",
+      "revision": "17b70771a6e14e482bacab20e6f3cad5f4375d66fa4dfdbb8f76edf0e6a1e2bb",
       "handle_entity_id": null
     },
     {
@@ -525,8 +525,8 @@
       "title": "Software engineer and data journalist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
       "feed_url": "https://podgod.ca/data/v1/personalities/simon-willison.json",
-      "episode_count": 44,
-      "revision": "552379fe09323105941b967bfe6808326b24be1b1ecd36beee4fdad4c83d81c4",
+      "episode_count": 45,
+      "revision": "fe9d0faa877717989b3beb2827b15c077b0975bb5aa101d24948c8ed411d81a4",
       "handle_entity_id": null
     },
     {
@@ -538,8 +538,8 @@
       "title": "Stand-up comedian and podcaster",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "feed_url": "https://podgod.ca/data/v1/personalities/stavros-halkias.json",
-      "episode_count": 249,
-      "revision": "3495a98d205997732d15eb8eb8cca846ba595a2cf781ac9b02dfdbe58f0effd8",
+      "episode_count": 250,
+      "revision": "5920d80f90b9091452787f82a6690a18cae155f8477908b643ac2709e0b24785",
       "handle_entity_id": null,
       "nickname": "Stavvy",
       "hosted_podcasts": [
@@ -590,7 +590,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
       "feed_url": "https://podgod.ca/data/v1/personalities/yann-lecun.json",
       "episode_count": 70,
-      "revision": "6636e77ff2dbce79d9b87c8cfec7575141eddb9aff688cf7c310a0589f32e729",
+      "revision": "861811c5bc82d074ff7f54d072c1bfe6d71f11dbebe7e92f156c415c46b36604",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {

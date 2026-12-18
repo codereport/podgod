@@ -4,7 +4,7 @@
   "name": "Elon Musk",
   "title": "Tesla & SpaceX CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "episodes": [
     {
       "guid": "gid://art19-episode-locator/V0/eaYSV_1E2W25o64lQHeq8EIblx8GNf2kd117SkeWA-E",
@@ -1100,7 +1100,7 @@
       "feed_url": "https://rss.buzzsprout.com/2603567.rss",
       "audio_url": "https://www.buzzsprout.com/2603567/episodes/19983591-elon-musk-ki-rechenzentren-im-orbit-spacex-gesprach-auf-deutsch.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8e/a9/77/8ea9771e-1e27-4906-703b-0fc5d25b6b7f/mza_223566009463725368.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/44/60/9b446094-00e9-9bd2-d296-1f35bb87c77e/mza_187078685944368497.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/PodcastContent221/v4/ed/b1/32/edb132e3-9533-c691-3fc0-7f1b0d8ade2e/AIS_11208863450770489654.jpg/600x600bb.jpg",
       "collection_id": 1885621764,
       "duration": 952,
       "pub_date": "2026-11-03T10:00:00Z",
@@ -1705,5 +1705,5 @@
       "added_at": "2026-10-16T17:45:38.664939Z"
     }
   ],
-  "revision": "ff8f54df518d56c700bf6819981090a6284ce4c6c523dc5e271719cd1da6d07b"
+  "revision": "2fec40debf0e0f48c30ad391d92eabfd6e88ec58489eba7b0faab9af8170104c"
 }

@@ -4,8 +4,24 @@
   "name": "Bryan Cantrill",
   "title": "Oxide CTO and software engineer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/bryan-cantrill.png?v=a8355a27",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "episodes": [
+    {
+      "guid": "67f86a12-456e-4280-9b4f-8eb64a35ca09",
+      "title": "Worldwide Oxide",
+      "podcast_title": "Oxide and Friends",
+      "description": "<p>At Oxide, we've been shipping racks (hundreds of them!) in the United States, but what does it take to ship it internationally? Long before it boards a plane, there are many steps to make sure a product complies with all the requirements for the destination country. Members of the Oxide operations team joined Bryan and Adam to talk about just what it takes to ship the Oxide Cloud Computer around the world.</p><p>In addition to <a href=\"https://bsky.app/profile/bcantrill.bsky.social\">Bryan Cantrill</a> and <a href=\"https://bsky.app/profile/ahl.bsky.social\">Adam Leventhal</a>, we were joined by Oxide colleagues, CJ Mendes, Vivienne Gao, Kirstin Neira, and Erik Anderson.</p><p>Previously, on Oxide and Friends:</p><ul><li><a href=\"https://oxide-and-friends.transistor.fm/episodes/oxide-and-the-chamber-of-mysteries\">OxF s03e04 - Oxide and the Chamber of Mysteries</a></li><li><a href=\"https://oxide-and-friends.transistor.fm/episodes/the-return-to-the-chamber-of-mysteries\">OxF s06e18 - The Return to the Chamber of Mysteries</a></li><li><a href=\"https://oxide-and-friends.transistor.fm/episodes/dead-printers-tell-no-tales\">OxF s06e24 - Dead Printers Tell No Tales</a></li><li><a href=\"https://oxide-and-friends.transistor.fm/episodes/theranos-silicon-valley-and-the-march-madness-of-tech-fraud-2021-09-20\">OxF s01e15 - Theranos, Silicon Valley, and the March Madness of Tech Fraud</a></li><li><a href=\"https://oxide-and-friends.transistor.fm/episodes/tales-from-manufacturing-shipping-rack-1\">OxF s03e20 - Tales from Manufacturing: Shipping Rack 1</a></li></ul><p>Some of the topics we hit on, in the order that we hit them:</p><ul><li><a href=\"https://youtu.be/UFi8izwCg-o\">Pebblebed VC: Why Hasn't AI Given Us Amazing Software Yet? | Adam Leventhal (Oxide)</a></li><li><a href=\"https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html\">The Hacker News: HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</a></li><li><a href=\"https://bob.ibm.com/\">IBM Bob</a></li><li><a href=\"https://en.wikipedia.org/wiki/Microsoft_Bob\">Wikipedia: Microsoft Bob</a></li><li><a href=\"https://en.wikipedia.org/wiki/Restriction_of_Hazardous_Substances_Directive\">Wikipedia: Restriction of Hazardous Substances Directive (RoHS)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Registration,_Evaluation,_Authorisation_and_Restriction_of_Chemicals\">Wikipedia: Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Packaging_and_packaging_waste_directive\">Wikipedia: Packaging and packaging waste directive (PPWR)</a></li><li><a href=\"https://www.bis.gov/licensing/classify-your-item/commodity-classification-automated-tracking-system-ccats\">BIS: Commodity Classification Automated Tracking System (CCATS)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Export_Administration_Regulations\">Wikipedia: Export Administration Regulations (EAR)</a></li><li><a href=\"https://en.wikipedia.org/wiki/CE_marking\">Wikipedia: CE marking</a></li><li><a href=\"https://techcrunch.com/2026/03/22/delve-accused-of-misleading-customers-with-fake-compliance/\">TechCrunch: Delve accused of misleading customers with fake compliance</a></li><li><a href=\"https://isbnsearch.org/isbn/9781668053379\">Apple in China</a></li><li><a href=\"https://en.wikipedia.org/wiki/Waste_Electrical_and_Electronic_Equipment_Directive\">Wikipedia: Waste Electrical and Electronic Equipment Directive (WEEE)</a></li></ul><p>If we got something wrong or missed something, please file a PR! Our next show will likely be on Monday at 5p Pacific Time on our Discord server; stay tuned to our Mastodon feeds for details, or <a href=\"https://calendar.google.com/calendar/ical/c_318925f4185aa71c4524d0d6127f31058c9e21f29f017d48a0fca6f564969cd0%40group.calendar.google.com/public/basic.ics\">subscribe to this calendar</a>. We'd love to have you join us, as we always love to hear from new speakers!</p>",
+      "feed_url": "https://feeds.transistor.fm/oxide-and-friends",
+      "audio_url": "https://media.transistor.fm/d6996c65/32780278.mp3",
+      "artwork_url": "https://img.transistorcdn.com/anRjAsbyGVSmnm8t3hkagpZotd6XbdjrOtcKMmcYIvw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8yNTI1/ODQ4Y2ZmNDhjMTFi/ZGZlYjgzZWI0ZjEz/ZmMwYS5wbmc.jpg",
+      "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg",
+      "duration": 4953,
+      "pub_date": "2026-12-17T15:00:00Z",
+      "episode_url": "https://share.transistor.fm/s/d6996c65",
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-5250129",
+      "added_at": "2026-12-18T14:00:46.749893Z"
+    },
     {
       "guid": "62b1ce29-bcc1-4622-9a86-ce1839f7a918",
       "title": "People Who Are Really Serious About Packets Should Make Their Own NICs",
@@ -1156,5 +1172,5 @@
       "title": "Oxide and Friends"
     }
   ],
-  "revision": "44c320434643d281d16357f2aaf2073a47d5e5a865574c94b5eeedc3ae4719e0"
+  "revision": "377f1e7000536f2a0a1b769cde8fcb0c1bc2449f803da8f21a768942fa36eea9"
 }
