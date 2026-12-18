@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T14:08:49.728Z",
+  "updatedAt": "2026-12-18T14:05:22.635Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -139,6 +139,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/bryan-cantrill.png?v=a8355a27",
       "episodes": [
         {
+          "title": "Worldwide Oxide",
+          "podcast_title": "Oxide and Friends",
+          "episode_url": "https://share.transistor.fm/s/d6996c65",
+          "audio_url": "https://media.transistor.fm/d6996c65/32780278.mp3",
+          "pub_date": "2026-12-17T15:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg"
+        },
+        {
           "title": "People Who Are Really Serious About Packets Should Make Their Own NICs",
           "podcast_title": "Oxide and Friends",
           "episode_url": "https://share.transistor.fm/s/99a1e968",
@@ -146,15 +155,6 @@
           "pub_date": "2026-12-03T15:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg"
-        },
-        {
-          "title": "Why this $6B computer company pays everyone the same salary | Bryan Cantrill & Steve Tuck (Oxide)",
-          "podcast_title": "The Eric Ries Show",
-          "episode_url": "https://podcasts.apple.com/us/podcast/why-this-%246b-computer-company-pays-everyone-the-same/id1744818044?i=1000805474948&uo=4",
-          "audio_url": "https://anchor.fm/s/f51132a8/podcast/play/130407775/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F438035686-44100-2-0bf39900d484d.mp3",
-          "pub_date": "2026-12-03T13:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/48/fa/f6/48faf60f-012d-1f14-3439-c28e21d15d58/mza_7114072606405145321.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -373,6 +373,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
       "episodes": [
         {
+          "title": "Geoffrey Hinton: the three ways AI could put humanity in danger",
+          "podcast_title": "Ways to Change the World with Krishnan Guru-Murthy",
+          "episode_url": "https://podcasts.apple.com/us/podcast/geoffrey-hinton-the-three-ways-ai-could-put-humanity/id1359195562?i=1000808214589&uo=4",
+          "audio_url": "https://anchor.fm/s/1057629b4/podcast/play/131470253/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439505664-44100-2-fd4abed8d4604.mp3",
+          "pub_date": "2026-12-18T12:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e7/1c/c0/e71cc037-f1c5-bd9a-549e-87655b0590ed/mza_8683640528249808169.jpg/600x600bb.jpg"
+        },
+        {
           "title": "Racing to Superintelligence Is Nuclear Madness - Geoffrey Hinton",
           "podcast_title": "Future of Life Institute Podcast",
           "episode_url": "https://podcasts.apple.com/us/podcast/racing-to-superintelligence-is-nuclear-madness-geoffrey/id1170991978?i=1000806962578&uo=4",
@@ -380,15 +389,6 @@
           "pub_date": "2026-12-11T13:04:43Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/c2/24/09c224e2-b2fe-5784-2d88-51eeecbd310b/mza_6769889003506547070.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "The Most Productive Hour You’ll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton",
-          "podcast_title": "I've Got Questions with Sinead Bovell",
-          "episode_url": "https://podcasts.apple.com/us/podcast/the-most-productive-hour-youll-spend-on-ai-its/id1841491246?i=1000803769453&uo=4",
-          "audio_url": "https://traffic.megaphone.fm/LLAAY9502537971.mp3",
-          "pub_date": "2026-11-24T11:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ce/34/ee/ce34eea2-62c0-3f76-7323-7887cb46f520/mza_6579371249322004423.png/600x600bb.jpg"
         }
       ]
     },
@@ -451,6 +451,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "episodes": [
         {
+          "title": "The Return of FRENEMIES With Hasan Piker and AustinShow! | Just Trish",
+          "podcast_title": "Just Trish",
+          "episode_url": "https://podcasts.apple.com/us/podcast/the-return-of-frenemies-with-hasan-piker/id1698564262?i=1000808061790&uo=4",
+          "audio_url": "https://pdst.fm/e/mgln.ai/e/94/claritaspod.com/measure/verifi.podscribe.com/rss/p/pfx.vpixl.com/j0JIg/arttrk.com/p/MMN23/traffic.megaphone.fm/TPC7253152620.mp3",
+          "pub_date": "2026-12-17T16:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/49/8c/6d498c67-1f9b-5965-d8a4-188b3dc141ad/mza_13952737868569168750.jpeg/600x600bb.jpg"
+        },
+        {
           "title": "We aren't allowed to make jokes anymore! | Fear&",
           "podcast_title": "Fear&",
           "episode_url": null,
@@ -458,15 +467,6 @@
           "pub_date": "2026-12-14T17:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/30ed2f4e-54dd-11ef-ba13-9fdd3ef43b1c/image/58ee851ae035103237cd3bb54b2e9464.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-        },
-        {
-          "title": "Hasan Piker",
-          "podcast_title": "One More Question with Zach Baron | GQ",
-          "episode_url": "https://podcasts.apple.com/us/podcast/hasan-piker/id6805539515?i=1000805063610&uo=4",
-          "audio_url": "https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/uJwtcKQUPuqBQPfusm59/traffic.megaphone.fm/CNE3144780149.mp3",
-          "pub_date": "2026-12-01T14:01:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0c/74/99/0c74992b-a4fc-e27a-1d8f-f9366404d5a0/mza_8709927726286773682.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -997,6 +997,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
       "episodes": [
         {
+          "title": "Simon Willison: Evolving Skills for AI-Assisted Python Development",
+          "podcast_title": "The Real Python Podcast",
+          "episode_url": "https://podcasts.apple.com/us/podcast/simon-willison-evolving-skills-for-ai-assisted-python/id1501905538?i=1000808216423&uo=4",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/files.realpython.com/podcasts/RPP_E323_03_Simon.32fbf2b7d669.mp3",
+          "pub_date": "2026-12-18T12:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/3b/e2/6e/3be26e50-eb10-aee7-fd82-63d351127c77/mza_3921033404436162939.png/600x600bb.jpg"
+        },
+        {
           "title": "Simon Willison's AI Setup and the Future of Programming Languages",
           "podcast_title": "Behind the Commit",
           "episode_url": "https://rss.com/podcasts/behindthecommit/3424950",
@@ -1004,15 +1013,6 @@
           "pub_date": "2026-12-15T17:06:34Z",
           "language": "en",
           "podcast_artwork_url": "https://media.rss.com/behindthecommit/20251011_091034_3a96d8e4ee672aa98f040d4f187c360a.png"
-        },
-        {
-          "title": "Simon Willison: AI Agents Made Me More Productive. So Why Am I Working Harder?",
-          "podcast_title": "Turing Post",
-          "episode_url": "https://podcasts.apple.com/us/podcast/simon-willison-ai-agents-made-me-more-productive-so/id1811089330?i=1000807642062&uo=4",
-          "audio_url": "https://podcasts.beehiiv.com/c0879691-e34f-4a23-8b4b-b2d9c313d91d/01a1fd7d-bc69-7218-b92b-15451433ee97/01a24142-143e-787b-8b54-0a6130a4b133/01a24142-15c5-7c3a-829d-9c6d61a92ca5.mp3",
-          "pub_date": "2026-12-15T13:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg"
         }
       ]
     },
