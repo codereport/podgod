@@ -403,6 +403,17 @@
       "handle_entity_id": null
     },
     {
+      "id": "leonardo-de-moura",
+      "name": "Leonardo de Moura",
+      "aliases": [],
+      "title": "Creator of Lean theorem prover",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/leonardo-de-moura.png?v=d9dbeaaf",
+      "feed_url": "https://podgod.ca/data/v1/personalities/leonardo-de-moura.json",
+      "episode_count": 6,
+      "revision": "aac47fa0626c52a0e496b18ac4dd663d0a78f0590099b7461c4c319b9a909ef1",
+      "handle_entity_id": null
+    },
+    {
       "id": "lisa-su",
       "name": "Lisa Su",
       "aliases": [
