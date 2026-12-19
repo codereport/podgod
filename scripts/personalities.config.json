@@ -195,6 +195,26 @@
       ]
     },
     {
+      "id": "cory-doctorow",
+      "name": "Cory Doctorow",
+      "aliases": [],
+      "title": "Author and technology activist",
+      "queries": [
+        "Cory Doctorow"
+      ],
+      "review_pending": true,
+      "hosted_podcasts": [
+        {
+          "id": "podcastindex-201090",
+          "title": "Podcast – Cory Doctorow's craphound.com",
+          "feed_urls": [
+            "https://craphound.com/feed/doctorow_podcast"
+          ],
+          "artwork_url": "http://craphound.com/images/Craphound300.png"
+        }
+      ]
+    },
+    {
       "id": "courtney-dauwalter",
       "name": "Courtney Dauwalter",
       "aliases": [
