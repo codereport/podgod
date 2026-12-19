@@ -4,7 +4,7 @@
   "name": "Mark Zuckerberg",
   "title": "Meta CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "episodes": [
     {
       "guid": "13c3fcac-0a1a-11f0-8a82-eba2b10e99df",
@@ -16,11 +16,28 @@
       "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/13c3fcac-0a1a-11f0-8a82-eba2b10e99df/image/3cd3170517ca84f8cdce2696dbc90923.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/7fe5e1be-0a0d-11f0-befa-03cea238b1fb/image/c8a8520f95c939a7832c83b64606aae4.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "duration": 625,
-      "pub_date": "2026-12-15T05:30:00Z",
+      "pub_date": "2026-12-19T02:30:00Z",
       "episode_url": "",
       "language": "en",
       "podcastindex_id": 63876659654,
       "added_at": "2026-12-11T14:00:40.843003Z"
+    },
+    {
+      "guid": "fb4f16e9-5c40-4e6e-91a9-616eeb79ed90",
+      "title": "Amanda Batula and West Wilson Tiktok Wins Fans, Mark Zuckerberg Welcomes Son, Leo. Good American is Unethical",
+      "podcast_title": "The P-Valley Podcast",
+      "description": "Khloe Kardashian's Good American company fired a terminally ill employee for wanting to work from home while fatigued, allegedly, and they're fighting the $9 million setttlement.\n Amanda Batula and West Wilson are trash and that will always be my stance.\n Nicky Hilton keeps trying to do damage control.\n And Mark Zuckerberg finally has a son, three daughters later.",
+      "feed_url": "https://feeds.libsyn.com/636797/rss",
+      "audio_url": "https://pscrb.fm/rss/p/traffic.libsyn.com/secure/edf8c118-059e-4ebb-a11b-6adbf8b9f030/Amanda_Batula_Tiktok.mp3?dest-id=5628377",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fd/43/14/fd431483-edd6-6708-416a-76794cfac33a/mza_8886680320002318419.jpeg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fd/43/14/fd431483-edd6-6708-416a-76794cfac33a/mza_8886680320002318419.jpeg/600x600bb.jpg",
+      "collection_id": 1537454924,
+      "duration": 1451,
+      "pub_date": "2026-12-18T17:53:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/amanda-batula-and-west-wilson-tiktok-wins-fans-mark/id1537454924?i=1000808300579&uo=4",
+      "language": "en",
+      "itunes_id": 1000808300579,
+      "added_at": "2026-12-19T14:00:45.203458Z"
     },
     {
       "guid": "6ea88f46-1033-11f1-b65a-7ba14c6912ec",
@@ -808,5 +825,5 @@
       "added_at": "2026-08-11T01:53:22.509792Z"
     }
   ],
-  "revision": "c20b578bbc150ac493e83087fac8c1ebfe173af020238c1ecd568f36c90b8d9e"
+  "revision": "4b42af4b4f6674c09c6d35dc2014a5ab9fddf129bfdbf72a195d61b483d81727"
 }

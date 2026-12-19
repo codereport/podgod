@@ -4,7 +4,7 @@
   "name": "John Carmack",
   "title": "Software engineer and game developer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/john-carmack.png?v=bb8b5faa",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "episodes": [
     {
       "guid": "653bd8e6-a485-11f1-9854-e3052ff66497",
@@ -986,7 +986,7 @@
       "feed_url": "https://feeds.megaphone.fm/GLT1412515089",
       "audio_url": "https://traffic.megaphone.fm/GLT1273753483.mp3?updated=1707795530",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/97/bf/d897bfdd-73ea-6a4e-5c3e-02ab30707f2b/mza_8607972238001778397.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/97/bf/d897bfdd-73ea-6a4e-5c3e-02ab30707f2b/mza_8607972238001778397.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ed/2c/28/ed2c28d6-d22d-e888-f961-03c8f0e54998/mza_14998430693762801306.jpg/600x600bb.jpg",
       "collection_id": 360084272,
       "duration": 9646,
       "pub_date": "2019-08-28T00:00:00Z",
@@ -1125,5 +1125,5 @@
       "added_at": "2026-11-29T02:22:06.676595Z"
     }
   ],
-  "revision": "17b70771a6e14e482bacab20e6f3cad5f4375d66fa4dfdbb8f76edf0e6a1e2bb"
+  "revision": "84db3f85446e6a330a3f350e228fa87612484edb3a124f201e9033ee4730ab93"
 }

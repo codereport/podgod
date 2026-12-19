@@ -4,7 +4,7 @@
   "name": "Bernard Jackman",
   "title": "Rugby analyst and former player",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/bernard-jackman.png?v=4e4f5b3c",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "episodes": [
     {
       "guid": "1500f62e-a866-11f1-a9e0-83f28e15d199",
@@ -150,7 +150,7 @@
       "feed_url": "https://feeds.megaphone.fm/NTETP9866243971",
       "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ENZL4321038175.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0c/3e/56/0c3e569f-97f6-8866-464e-140febeb768e/mza_16767459665194840722.jpeg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0c/3e/56/0c3e569f-97f6-8866-464e-140febeb768e/mza_16767459665194840722.jpeg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/12/26/3e/12263e1b-5e3f-c61e-cb70-edab51c5fa3d/mza_9105628175937217988.png/600x600bb.jpg",
       "collection_id": 1577108862,
       "duration": 692,
       "pub_date": "2026-01-29T18:42:00Z",
@@ -534,5 +534,5 @@
       "added_at": "2026-11-28T02:38:11.606212Z"
     }
   ],
-  "revision": "28a02348a4a9ae7fc6418e7cf384b688f72f7d8c6d52a3b0b024bcf36a5aee6f"
+  "revision": "771c1c44d4a5c105f3494dee14f7bd1b377893b1136492eabba68ba04284eda6"
 }

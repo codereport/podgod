@@ -50,8 +50,8 @@
       "title": "AI researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
-      "episode_count": 66,
-      "revision": "4e918616f05bea64449b9a21254d30eccf213ffaa7d1c21afe0ed788bc4ccf16",
+      "episode_count": 67,
+      "revision": "62a9e2e04abf4bb0292db6656d06a1c62bd06eaa7c12b8abd1826f820352f052",
       "handle_entity_id": null
     },
     {
@@ -62,7 +62,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/bernard-jackman.png?v=4e4f5b3c",
       "feed_url": "https://podgod.ca/data/v1/personalities/bernard-jackman.json",
       "episode_count": 31,
-      "revision": "28a02348a4a9ae7fc6418e7cf384b688f72f7d8c6d52a3b0b024bcf36a5aee6f",
+      "revision": "771c1c44d4a5c105f3494dee14f7bd1b377893b1136492eabba68ba04284eda6",
       "handle_entity_id": null
     },
     {
@@ -288,7 +288,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "feed_url": "https://podgod.ca/data/v1/personalities/hasan-piker.json",
       "episode_count": 100,
-      "revision": "8868bda26693f5a7d2b28c75e5b18389aa6e8226cc15ee26616433a6c303b55a",
+      "revision": "3873260a769a27a651827c767ad73286cb5dfc4755187c64dcf80be855fab491",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -355,7 +355,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "128f72060cdac1e292bd9ce2c81f45dd1a4175add01b4a55cb621d393232edb2",
+      "revision": "de570a583620aab7d55b4b0b06b9b4a6d2188ecc4ce6180bb328f42bab831982",
       "handle_entity_id": null
     },
     {
@@ -377,7 +377,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/john-carmack.png?v=bb8b5faa",
       "feed_url": "https://podgod.ca/data/v1/personalities/john-carmack.json",
       "episode_count": 69,
-      "revision": "17b70771a6e14e482bacab20e6f3cad5f4375d66fa4dfdbb8f76edf0e6a1e2bb",
+      "revision": "84db3f85446e6a330a3f350e228fa87612484edb3a124f201e9033ee4730ab93",
       "handle_entity_id": null
     },
     {
@@ -424,7 +424,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "feed_url": "https://podgod.ca/data/v1/personalities/lisa-su.json",
       "episode_count": 33,
-      "revision": "6a4549cd65625766f5d70562d6a498e7c34556c240e2ac21e28aa735b5980602",
+      "revision": "6b53939a2b6fb5108c704590057cab26aa90434598621376775c339274a74b53",
       "handle_entity_id": null
     },
     {
@@ -434,8 +434,8 @@
       "title": "Meta CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
-      "episode_count": 48,
-      "revision": "c20b578bbc150ac493e83087fac8c1ebfe173af020238c1ecd568f36c90b8d9e",
+      "episode_count": 49,
+      "revision": "4b42af4b4f6674c09c6d35dc2014a5ab9fddf129bfdbf72a195d61b483d81727",
       "handle_entity_id": null
     },
     {
@@ -483,7 +483,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/pete-holmes.png?v=c467e8a6",
       "feed_url": "https://podgod.ca/data/v1/personalities/pete-holmes.json",
       "episode_count": 17,
-      "revision": "f0e9f3ff241792db89f536ab97644413c4d01812a8317106ca8f533e3c9a9275",
+      "revision": "f17318fabde8ed6313ba07b0158474c9abe03166d105228ecd13782e52eeff58",
       "handle_entity_id": null
     },
     {
