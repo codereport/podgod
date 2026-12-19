@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T02:15:31.171Z",
+  "updatedAt": "2026-12-19T02:28:03.489Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -727,6 +727,32 @@
           "pub_date": "2023-06-07T06:05:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/50a6855a-3ab0-11f1-a246-2718e52e0cfd/image/2500423e81801d72f9d9547537690c9b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        }
+      ]
+    },
+    {
+      "id": "leonardo-de-moura",
+      "name": "Leonardo de Moura",
+      "title": "Creator of Lean theorem prover",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/leonardo-de-moura.png?v=d9dbeaaf",
+      "episodes": [
+        {
+          "title": "Who Checks a Proof No Human Can Read? — Leo de Moura",
+          "podcast_title": "Machine Learning Street Talk (MLST)",
+          "episode_url": "https://podcasters.spotify.com/pod/show/machinelearningstreettalk/episodes/Who-Checks-a-Proof-No-Human-Can-Read---Leo-de-Moura-e3pjhg5",
+          "audio_url": "https://traffic.megaphone.fm/APO7003577346.mp3",
+          "pub_date": "2026-09-30T03:19:37Z",
+          "language": "en",
+          "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/4981699/4981699-1757416025703-f026fa81b6d04.jpg"
+        },
+        {
+          "title": "Creator of Lean: Handwritten Math Will Change Dramatically | Leonardo de Moura",
+          "podcast_title": "The Peterman Pod",
+          "episode_url": "https://podcasters.spotify.com/pod/show/peterman-pod/episodes/Creator-of-Lean-Handwritten-Math-Will-Change-Dramatically--Leonardo-de-Moura-e3n173b",
+          "audio_url": "https://anchor.fm/s/106346b90/podcast/play/123820587/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-5%2F429289053-44100-2-283d434190e17.mp3",
+          "pub_date": "2026-08-10T10:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43890660/43890660-1750171258338-d13681b2f534f.jpg"
         }
       ]
     },
