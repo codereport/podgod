@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T00:13:49.719Z",
+  "updatedAt": "2026-12-19T02:01:07.562Z",
   "personalities": [
     {
       "id": "andrei-alexandrescu",
@@ -207,6 +207,32 @@
           "pub_date": "2026-02-12T10:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/5d/39/1e/5d391e5b-a91c-d893-0c6b-043cd70b6c7b/mza_4170689982978637299.jpg/600x600bb.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cory-doctorow",
+      "name": "Cory Doctorow",
+      "title": "Author and technology activist",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/cory-doctorow.png?v=61a18f3c",
+      "episodes": [
+        {
+          "title": "Daddy-Daughter Podcast, 2026 Edition",
+          "podcast_title": "Podcast – Cory Doctorow's craphound.com",
+          "episode_url": "https://craphound.com/news/2026/12/13/daddy-daughter-podcast-2026-edition/",
+          "audio_url": "https://ia601008.us.archive.org/12/items/Cory_Doctorow_Podcast_530/Cory_Doctorow_Podcast_530_Daddy-Daughter_Podcast_2026_Edition.mp3",
+          "pub_date": "2026-12-13T20:23:46Z",
+          "language": "en",
+          "podcast_artwork_url": "http://craphound.com/images/Craphound300.png"
+        },
+        {
+          "title": "Personal computing",
+          "podcast_title": "Podcast – Cory Doctorow's craphound.com",
+          "episode_url": "https://craphound.com/news/2026/12/06/personal-computing/",
+          "audio_url": "https://ia600606.us.archive.org/4/items/Cory_Doctorow_Podcast_529/Cory_Doctorow_Podcast_529_Personal_computing.mp3",
+          "pub_date": "2026-12-06T18:13:11Z",
+          "language": "en",
+          "podcast_artwork_url": "http://craphound.com/images/Craphound300.png"
         }
       ]
     },
