@@ -138,6 +138,23 @@
       "handle_entity_id": null
     },
     {
+      "id": "cory-doctorow",
+      "name": "Cory Doctorow",
+      "aliases": [],
+      "title": "Author and technology activist",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/cory-doctorow.png?v=61a18f3c",
+      "feed_url": "https://podgod.ca/data/v1/personalities/cory-doctorow.json",
+      "episode_count": 100,
+      "revision": "6df3408de70264c4d24d87c35239b8510114052868fd8aebe83e8e7e9e5a6e89",
+      "handle_entity_id": null,
+      "hosted_podcasts": [
+        {
+          "id": "podcastindex-201090",
+          "title": "Podcast – Cory Doctorow's craphound.com"
+        }
+      ]
+    },
+    {
       "id": "courtney-dauwalter",
       "name": "Courtney Dauwalter",
       "aliases": [
