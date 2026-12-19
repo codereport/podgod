@@ -518,6 +518,24 @@
       ]
     },
     {
+      "id": "leonardo-de-moura",
+      "name": "Leonardo de Moura",
+      "aliases": [],
+      "title": "Creator of Lean theorem prover",
+      "queries": [
+        "Leonardo de Moura"
+      ],
+      "review_pending": true,
+      "potentially_common_name": true,
+      "required_context_keywords": [
+        "Lean",
+        "theorem",
+        "programming",
+        "proof",
+        "prover"
+      ]
+    },
+    {
       "id": "lisa-su",
       "name": "Lisa Su",
       "aliases": [
