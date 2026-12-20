@@ -1,7 +1,33 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:47:05.784Z",
+  "updatedAt": "2026-12-20T12:49:02.767Z",
   "personalities": [
+    {
+      "id": "andreas-kling",
+      "name": "Andreas Kling",
+      "title": "SerenityOS and Ladybird creator",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/andreas-kling.png?v=e56b4bb7",
+      "episodes": [
+        {
+          "title": "Ladybird Browser Is In For A Rusty Future | Andreas Kling",
+          "podcast_title": "Tech Over Tea",
+          "episode_url": "https://podcasts.apple.com/us/podcast/ladybird-browser-is-in-for-a-rusty-future-andreas-kling/id1501727953?i=1000755172546&uo=4",
+          "audio_url": "https://anchor.fm/s/149fd51c/podcast/play/116854787/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-13%2F419924644-44100-2-39b04f1f56615.mp3",
+          "pub_date": "2026-03-13T21:05:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/4b/7c/c8/4b7cc8cc-71ea-2a00-2893-15bab45ecfde/mza_4117531074600580052.jpg/600x600bb.jpg"
+        },
+        {
+          "title": "Andreas Kling on Ladybird Browser, SerenityOS, and Powerlifting",
+          "podcast_title": "Software Unscripted",
+          "episode_url": "https://podcasts.apple.com/us/podcast/andreas-kling-on-ladybird-browser-serenityos-and/id1602572955?i=1000724393126&uo=4",
+          "audio_url": "https://sphinx.acast.com/p/open/s/664fde3eda02bb0012bad909/e/68b59d1587128a4176b3fca2/media.mp3",
+          "pub_date": "2025-09-01T13:18:13Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/95/3c/0a/953c0a41-0740-16ef-a95a-7790c936d06a/mza_7310709930937832253.jpg/600x600bb.jpg"
+        }
+      ]
+    },
     {
       "id": "andrei-alexandrescu",
       "name": "Andrei Alexandrescu",
