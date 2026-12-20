@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:49:02.767Z",
+  "updatedAt": "2026-12-20T14:04:27.866Z",
   "personalities": [
     {
       "id": "andreas-kling",
@@ -299,7 +299,7 @@
           "podcast_title": "NetworkChuck",
           "episode_url": "https://podcasts.apple.com/us/podcast/is-linux-the-perfect-operating-system-omarchy/id6816954496?i=1000801873341&uo=4",
           "audio_url": "https://traffic.megaphone.fm/PODAGEN1774845514.mp3",
-          "pub_date": "2026-12-16T09:30:00Z",
+          "pub_date": "2026-12-20T09:30:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/0f/dd/390fdde6-be99-e9fe-10fe-3c363b192e7d/mza_118121173553925381.jpg/600x600bb.jpg"
         },
