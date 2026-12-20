@@ -4,8 +4,42 @@
   "name": "Sundar Pichai",
   "title": "Google and Alphabet CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "episodes": [
+    {
+      "guid": "99a6b446-fc25-11f1-b126-5faafe7a4423",
+      "title": "Sundar Pichai and the AI Pioneers Behind Gemini: From Search Engine Leadership to Generative AI Dominance",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore Sundar Pichai’s journey from material‑science student to Google CEO, and how he steered the company’s shift toward generative AI with Gemini. The episode examines his strategy of unifying research teams, embedding AI across Gmail and Maps, and negotiating regulatory landscapes to launch a unified assistant.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN8883471963.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/49/a4/eb/49a4eb7d-0fc3-b0c3-bcf0-f4ed543bfccb/mza_18026414186114437440.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 1263,
+      "pub_date": "2026-12-20T03:34:27Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/sundar-pichai-and-the-ai-pioneers-behind-gemini/id6845368268?i=1000808467174&uo=4",
+      "language": "en",
+      "itunes_id": 1000808467174,
+      "added_at": "2026-12-20T14:00:40.144447Z"
+    },
+    {
+      "guid": "cf063f60-fbb9-11f1-9c87-8390a174b4d4",
+      "title": "Sundar Pichai and AI Pioneers: Consolidating Alphabet’s Research Labs — A Deep Dive into Strategy, Tradeoffs, and Uncertain Outcomes",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore how Sundar Pichai navigated the patchwork of Alphabet’s AI units—from DeepMind to Google Brain—restructuring them into a unified, metric‑driven ecosystem. This episode examines the tradeoffs between innovation and corporate governance, the launch of Gemini as a dual research–commercial platform, and the establishment of an AI Safety & Governance Office amid geopolitical pressure. Listeners learn how these moves shaped both Alphabet’s product roadmap and broader industry norms.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN1439285179.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/1f/be/be1fbef7-8b30-a2cf-a46d-0f618525fc75/mza_9754914240072548486.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 825,
+      "pub_date": "2026-12-19T14:42:52Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/sundar-pichai-and-ai-pioneers-consolidating-alphabets/id6845368268?i=1000808404926&uo=4",
+      "language": "en",
+      "itunes_id": 1000808404926,
+      "added_at": "2026-12-20T14:00:40.144447Z"
+    },
     {
       "guid": "fb8554d0-0634-11f0-9ac0-5ffb4fae06f2",
       "title": "Why Investors Want Sundar Pichai Fired | Logically Answered",
@@ -730,5 +764,5 @@
       "added_at": "2026-12-01T03:56:28.904565Z"
     }
   ],
-  "revision": "bb82e99b3bccd1462420b7d5205e5cfe87970763e6a5f60aa173048408a7b5b3"
+  "revision": "a1302c9bde5dd562f37e6fa6538ff93e0e5ff3278e122de85762c1bdd01a6e2e"
 }

@@ -4,8 +4,25 @@
   "name": "Andrej Karpathy",
   "title": "AI researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "episodes": [
+    {
+      "guid": "96e03664-fc44-11f1-99a9-97f1578318c4",
+      "title": "How Andrej Karpathy's February 2025 Vibe Coding Coinage Rewired Independent Builders and Engineering Teams",
+      "podcast_title": "The Vibe Coding Podcast: AI-Assisted Coding, Prompt Engineering, Programming & Artificial Intelligence App Development",
+      "description": "Explore the origins of the term \"Vibe Coding\" coined by Andrej Karpathy in February 2025 and how it sparked a new workflow where developers tell AI what they need and let it write code. This episode examines the promises and perils—from speed versus correctness, ownership concerns, to security implications—and what independent builders and engineering teams are learning from this cultural shift.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-vibe-coding-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN8034500289.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1f/9f/6b/1f9f6b39-d5af-b324-7337-61b5e8d95153/mza_7115823529877209727.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/95/a5/6d/95a56d97-e2c7-318e-9078-e6292cbc0e31/mza_1584240795456044605.png/600x600bb.jpg",
+      "collection_id": 6845316098,
+      "duration": 941,
+      "pub_date": "2026-12-20T07:16:17Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/how-andrej-karpathys-february-2025-vibe-coding-coinage/id6845316098?i=1000808486989&uo=4",
+      "language": "en",
+      "itunes_id": 1000808486989,
+      "added_at": "2026-12-20T14:00:40.144447Z"
+    },
     {
       "guid": "11ad9112-fb8b-11f1-ab80-bb6cb774b26c",
       "title": "From Late‑Night Coding Jokes to Market Disruption: How Andrej Karpathy’s Feb 2025 Tweet Coined Vibe Coding and Shaped Builders’ Futures",
@@ -1116,5 +1133,5 @@
       "language": "zh"
     }
   ],
-  "revision": "62a9e2e04abf4bb0292db6656d06a1c62bd06eaa7c12b8abd1826f820352f052"
+  "revision": "2e5081478e64eac4b4875fba6f61a8b8b6f07a29c4f35a1192dd03b1ddd8c65b"
 }

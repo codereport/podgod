@@ -4,8 +4,25 @@
   "name": "Jensen Huang",
   "title": "NVIDIA CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "episodes": [
+    {
+      "guid": "510d561e-2376-4143-bb21-a323a5de4259",
+      "title": "Jensen Huang Won’t Be Forced Out Again | Calder McHugh",
+      "podcast_title": "MTS",
+      "description": "Politico technology reporter Calder McHugh breaks down how Washington is reacting to the Jensen Huang and Howard Lutnick congressional hearings, why AI pacing mechanisms and RSI bans are more likely to emerge from state legislatures than Congress, and how evangelical and Catholic voters are fracturing the GOP coalition over AI. He also tracks where post-IPO Anthropic wealth is headed through Effective Altruism-linked groups and dark money 501(c)(4) super PACs.\nCheck out our sponsor Lovable: https://lovable.dev. Turn ideas into software people love.\n--\nhttps://x.com/calder_mchugh\n\nMTS chronicles the singularity, live. Monitoring the situation of tech and AI.\nFollow MTS: \nX | ⁠https://twitter.com/MTSlive⁠\nYouTube | ⁠https://www.youtube.com/@mtsituation⁠\nSpotify | ⁠https://open.spotify.com/show/4HUNNmV1pjV7CW6Lphm1rM⁠ \nApple | ⁠https://podcasts.apple.com/us/podcast/mts/id1891088763⁠ \nSubstack | ⁠https://mtslive.substack.com/⁠\n–\nBrought to you by:\nMongo DB - Anyone can prototype an agent. Learn how to get them into production on September 30th in New York - register at https://www.mongodb.com/events/mongodb-local/nyc\nChargebee - Billing and monetization infrastructure for the AI era. https://www.chargebee.com/\nLovable - Turn ideas into software people love with Lovable. Start today at https://lovable.dev/\nElevenLabs -  AI that communicates at human level across every channel and modality. https://elevenlabs.io/mts\nFactory - A 24/7 system turning signals into production software. Visit https://factory.com/\nNeon (by Databricks) - Scale your startup on Neon. The Postgres backend for apps and agents. Built by Databricks. ⁠https://neon.com/mts⁠\nToday’s stream is sponsored by VCX, the public ticker for private tech. Head over to http://getvcx.com  to learn more\nKong - The AI connectivity platform. Connect APIs, LLMs, agents, and systems with serious security and governance. https://konghq.com\nLarridin - Finally prove what your AI investment is worth. Head to https://larridin.com/ today to start measuring your AI’s bottom line.\nBlitzy - Autonomous software development for enterprise codebases. Ship 5x faster. https://blitzy.com\nArena - Measuring AI performance in the real world. ⁠https://arena.ai/⁠\nAdQuick - Make your brand a billboard. Out-of-home advertising as easy to scale as digital. https://adquick.com\nClickhouse - The real-time database that keeps up with all of it. https://clickhouse.com/\nHorizon3 - Don't assume you're secure. Prove it. Go hack yourself with AI. https://horizon3.ai/nodezero/\nSRS Acquiom -  Delivering shareholder rep, payments, and escrow solutions that streamline how deals get done https://www.srsacquiom.com/mts\n–\nTimestamps:\n(00:00) Introduction\n(01:01) The Jensen Huang & Lutnick Saga\n(06:26) State Lawsuits Against AI Labs\n(08:50) State vs. Federal AI Pacing\n(11:08) How DC and SF View AI\n(13:33) Evangelical Voters and AI Anxiety\n(16:24) The Catholic Church’s AI Push\n(18:24) Anthropic IPO Wealth and Dark Money\n–\nNote: This podcast is not investment, legal, or tax advice, and is intended for informational and entertainment purposes only. Hosts and guests may hold positions in the companies and securities discussed; do your own research before acting on anything you hear.",
+      "feed_url": "https://anchor.fm/s/1110125e0/podcast/rss",
+      "audio_url": "https://anchor.fm/s/1110125e0/podcast/play/131780282/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F439933946-44100-2-715ccf2ae24f4.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/db/72/2b/db722bca-175a-24c2-1797-b316158a9427/mza_14611771067891131993.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/db/72/2b/db722bca-175a-24c2-1797-b316158a9427/mza_14611771067891131993.jpg/600x600bb.jpg",
+      "collection_id": 1891088763,
+      "duration": 1465,
+      "pub_date": "2026-12-19T21:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/jensen-huang-wont-be-forced-out-again-calder-mchugh/id1891088763?i=1000808438268&uo=4",
+      "language": "en",
+      "itunes_id": 1000808438268,
+      "added_at": "2026-12-20T14:00:40.144447Z"
+    },
     {
       "guid": "80b602e5-9604-41ac-ba66-a40458441ea7",
       "title": "Nvidia's board tells Booker it had no successor for Jensen Huang, as Commerce blacklists a Megaspeed unit and the House sets Monday chip votes",
@@ -1685,24 +1702,7 @@
       "language": "en",
       "itunes_id": 1000804572339,
       "added_at": "2026-11-29T14:00:37.849612Z"
-    },
-    {
-      "guid": "S2gL6MUhVLe9izROLpplxpt6wyI9N1oR",
-      "title": "A Delaware Chancery Judge is More Powerful than Trump when it comes to Nvidia and Jensen Huang!",
-      "podcast_title": "The Intersection with Michael Popok",
-      "description": "Popok breaks down how a Delaware Chancery Court Judge could override Trump and JD Vance and throw Jensen Huang out of Nvidia along with the compromised board of directors, and how new reporting proves that Nvidia’s most powerful “weapons grade” AI chips ended up in China through Nvidia and Jensen’s affair with a Chinese Sex spy.\nSubscribe: https://www.youtube.com/@LegalAFMTN?sub_confirmation=1\nBecome a member of Legal AF YouTube community: https://www.youtube.com/channel/UCJgZJZZbnLFPr5GJdCuIwpA/join\nBecome a member of the Legal AF Substack: https://michaelpopok.substack.com/20off\nFollow Legal AF on Bluesky: https://bsky.app/profile/legalafmtn.bsky.social\nFollow Michael Popok on Bluesky: https://bsky.app/profile/mspopok.bsky.social\nSubscribe to the Legal AF podcast feed here: https://podcasts.apple.com/us/podcast/legal-af-by-meidastouch/id1580828595\nSubscribe to the Intersection with Michael Popok podcast feed here: https://podcasts.apple.com/us/podcast/the-intersection-with-michael-popok/id1818863274\nSubscribe to Unprecedented with Michael Popok and Dina Doll podcast feed here: https://podcasts.apple.com/us/podcast/unprecedented-by-legal-af/id1867023089\nSubscribe to Court of History with Sidney Blumenthal and Sean Wilentz podcast feed here: https://podcasts.apple.com/us/podcast/the-court-of-history/id1867022920",
-      "feed_url": "https://rss.amperwave.net/v2/feed/audacynetwork/cb6a625d6a84b632042389b4a378ac31",
-      "audio_url": "https://pscrb.fm/rss/p/clrtpod.com/m/serve.castfire.com/audio/8695796/8695796_2026-09-25-211236.192.mp3?rssID=6707",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2e/03/40/2e03402e-24e3-21cc-dd87-42f6a5dc51f8/mza_6512564827830095273.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2e/03/40/2e03402e-24e3-21cc-dd87-42f6a5dc51f8/mza_6512564827830095273.jpg/600x600bb.jpg",
-      "collection_id": 1818863274,
-      "duration": 753,
-      "pub_date": "2026-11-28T17:00:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/a-delaware-chancery-judge-is-more-powerful-than/id1818863274?i=1000804571967&uo=4",
-      "language": "en",
-      "itunes_id": 1000804571967,
-      "added_at": "2026-11-29T14:00:37.849612Z"
     }
   ],
-  "revision": "de570a583620aab7d55b4b0b06b9b4a6d2188ecc4ce6180bb328f42bab831982"
+  "revision": "4ff917de9fc1895e68c4dee70beb6378b7ecc831d9e5048e7d7b80d9e9f28eb2"
 }

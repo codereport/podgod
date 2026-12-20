@@ -61,8 +61,8 @@
       "title": "AI researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
-      "episode_count": 67,
-      "revision": "62a9e2e04abf4bb0292db6656d06a1c62bd06eaa7c12b8abd1826f820352f052",
+      "episode_count": 68,
+      "revision": "2e5081478e64eac4b4875fba6f61a8b8b6f07a29c4f35a1192dd03b1ddd8c65b",
       "handle_entity_id": null
     },
     {
@@ -156,7 +156,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/cory-doctorow.png?v=61a18f3c",
       "feed_url": "https://podgod.ca/data/v1/personalities/cory-doctorow.json",
       "episode_count": 100,
-      "revision": "6df3408de70264c4d24d87c35239b8510114052868fd8aebe83e8e7e9e5a6e89",
+      "revision": "1d353465eb4344b12b3f5b4d5be39c9b263b32970fd89f44b8f16a20fdfd7385",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -189,7 +189,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
       "feed_url": "https://podgod.ca/data/v1/personalities/david-heinemeier-hansson.json",
       "episode_count": 38,
-      "revision": "fd946404ba28bdded86635f3b1eb855cf5dafdc1ea83d5adecd2d68227afcb59",
+      "revision": "9d3397afa2e881ff72a5a072559653adbf1cf84eadffc9716dc82b8ba00fcfc4",
       "handle_entity_id": null,
       "nickname": "DHH"
     },
@@ -263,8 +263,8 @@
       "title": "Godfather of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
       "feed_url": "https://podgod.ca/data/v1/personalities/geoffrey-hinton.json",
-      "episode_count": 57,
-      "revision": "4ff4b31e824bda2b672394badb6e159a010405b0944d8eeee93655c49ad1e224",
+      "episode_count": 58,
+      "revision": "4fec22149e8126cc756d3d83e4c1bc34689da6511d45c5f9813dedb98ad02f50",
       "handle_entity_id": "geoffrey-hinton"
     },
     {
@@ -329,8 +329,8 @@
       "title": "AI researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
-      "episode_count": 39,
-      "revision": "f36ce19f0578b917cc747f0873031bf04b5a30167f050ba267c3d3c66c855ad5",
+      "episode_count": 40,
+      "revision": "320f4d7ca9529d90ba40e7476be228212a73dae19093cd6ab35037388698bf12",
       "handle_entity_id": null
     },
     {
@@ -366,7 +366,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "de570a583620aab7d55b4b0b06b9b4a6d2188ecc4ce6180bb328f42bab831982",
+      "revision": "4ff917de9fc1895e68c4dee70beb6378b7ecc831d9e5048e7d7b80d9e9f28eb2",
       "handle_entity_id": null
     },
     {
@@ -434,8 +434,8 @@
       "title": "AMD CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "feed_url": "https://podgod.ca/data/v1/personalities/lisa-su.json",
-      "episode_count": 33,
-      "revision": "6b53939a2b6fb5108c704590057cab26aa90434598621376775c339274a74b53",
+      "episode_count": 35,
+      "revision": "4e30f440193c90be15a40236ae2180d2963beab52c546d77b8fd100abd07c8f3",
       "handle_entity_id": null
     },
     {
@@ -606,8 +606,8 @@
       "title": "Google and Alphabet CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
       "feed_url": "https://podgod.ca/data/v1/personalities/sundar-pichai.json",
-      "episode_count": 44,
-      "revision": "bb82e99b3bccd1462420b7d5205e5cfe87970763e6a5f60aa173048408a7b5b3",
+      "episode_count": 46,
+      "revision": "a1302c9bde5dd562f37e6fa6538ff93e0e5ff3278e122de85762c1bdd01a6e2e",
       "handle_entity_id": null
     },
     {

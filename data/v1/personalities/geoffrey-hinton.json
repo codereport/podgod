@@ -4,8 +4,25 @@
   "name": "Geoffrey Hinton",
   "title": "Godfather of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "episodes": [
+    {
+      "guid": "1704c9bc-fc64-11f1-8ae2-1b5c4a2f201c",
+      "title": "Geoffrey Hinton and the Neural Network Revolution — From Backpropagation to Deep Belief Networks, an AI Pioneers Legacy",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore Geoffrey Hinton's pivotal role in turning theoretical gradients into a practical training algorithm that powered modern neural networks. This episode traces his early work on backpropagation, deep belief networks, and the broader impact of his research on today’s machine learning landscape.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN5170489266.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/33/fe/da/33feda97-1207-3956-1842-e6c1033dca3e/mza_2914952421001067304.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 778,
+      "pub_date": "2026-12-20T11:01:45Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/geoffrey-hinton-and-the-neural-network-revolution/id6845368268?i=1000808507431&uo=4",
+      "language": "en",
+      "itunes_id": 1000808507431,
+      "added_at": "2026-12-20T14:00:40.144447Z"
+    },
     {
       "guid": "87280970-fade-11f1-9755-d30ebe511496",
       "title": "Geoffrey Hinton and the Neural Network Revolution — The Rise of One of the Most Influential AI Pioneers",
@@ -990,5 +1007,5 @@
       "language": "en"
     }
   ],
-  "revision": "4ff4b31e824bda2b672394badb6e159a010405b0944d8eeee93655c49ad1e224"
+  "revision": "4fec22149e8126cc756d3d83e4c1bc34689da6511d45c5f9813dedb98ad02f50"
 }

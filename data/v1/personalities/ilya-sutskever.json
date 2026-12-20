@@ -4,8 +4,25 @@
   "name": "Ilya Sutskever",
   "title": "AI researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "episodes": [
+    {
+      "guid": "38593602-fc55-11f1-a7fe-5bc31a61ccc9",
+      "title": "Ilya Sutskever and the Encoder–Decoder Revolution — The AI Pioneers Behind Modern Neural Machine Translation",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore Ilya Sutskever’s 2014 encoder–decoder paper that transformed machine translation, introduced attention mechanisms, and laid groundwork for transformers and today’s large‑language models. This episode traces his career from Google to OpenAI and the lasting influence of sequence‑to‑sequence learning.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN7081536962.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/21/b8/8a/21b88ac3-9286-756a-6d21-d1d1040df2bc/mza_9929743273200531187.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 743,
+      "pub_date": "2026-12-20T09:15:19Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/ilya-sutskever-and-the-encoder-decoder-revolution/id6845368268?i=1000808495871&uo=4",
+      "language": "en",
+      "itunes_id": 1000808495871,
+      "added_at": "2026-12-20T14:00:40.144447Z"
+    },
     {
       "guid": "6260001c-a8f8-11f1-a08b-87906656882b",
       "title": "Ilya Sutskever on AI mental models | Hearing AI Voices | Visualizing Neural Nets | GNOME makes mats",
@@ -671,5 +688,5 @@
       "language": "en"
     }
   ],
-  "revision": "f36ce19f0578b917cc747f0873031bf04b5a30167f050ba267c3d3c66c855ad5"
+  "revision": "320f4d7ca9529d90ba40e7476be228212a73dae19093cd6ab35037388698bf12"
 }

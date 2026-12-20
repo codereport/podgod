@@ -4,8 +4,25 @@
   "name": "Cory Doctorow",
   "title": "Author and technology activist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/cory-doctorow.png?v=61a18f3c",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "episodes": [
+    {
+      "guid": "8212c8d7-2b92-4aeb-aa5e-b51e016ea52a",
+      "title": "CZM Rewind: CZM Book Club: \"Party Discipline\" by Cory Doctorow, Part Two",
+      "podcast_title": "Cool People Who Did Cool Stuff",
+      "description": "Margaret continues to read Robert Evans a novella about the near future of tech, surveillance, and teenage rebellion.\n Original Air Date: June 15th, 2024\nSee omnystudio.com/listener for privacy information.",
+      "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/45bcda9a-4724-45c0-82ca-ae7f00e1dd18/f21245f2-a297-42f7-a016-ae7f00e390c4/podcast.rss",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/8212c8d7-2b92-4aeb-aa5e-b51e016ea52a/audio.mp3?utm_source=Podcast&in_playlist=f21245f2-a297-42f7-a016-ae7f00e390c4",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/81/f1/5e/81f15e06-d3c8-da7e-343f-5f26d75ed944/mza_4604851547838251210.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/48/aa/91/48aa9130-f795-bf5f-a00b-aed60fcfbacf/mza_14716879842823548197.jpg/600x600bb.jpg",
+      "collection_id": 1620562792,
+      "duration": 1714,
+      "pub_date": "2026-12-20T05:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/czm-rewind-czm-book-club-party-discipline-by-cory-doctorow/id1620562792?i=1000808473914&uo=4",
+      "language": "en",
+      "itunes_id": 1000808473914,
+      "added_at": "2026-12-20T14:00:40.144447Z"
+    },
     {
       "guid": "https://craphound.com/?p=12825",
       "title": "Daddy-Daughter Podcast, 2026 Edition",
@@ -1625,22 +1642,6 @@
       "language": "en",
       "hosted_podcast_id": "podcastindex-201090",
       "added_at": "2026-12-19T00:02:23.933421Z"
-    },
-    {
-      "guid": "https://craphound.com/?p=11761",
-      "title": "No One Is the Enshittifier of Their Own Story",
-      "podcast_title": "Podcast – Cory Doctorow's craphound.com",
-      "description": "No One Is the Enshittifier of Their Own Story Today for my podcast, I read No One Is the Enshittifier of Their Own Story , my latest Locus Magazine column, about the microfoundations of enshittification: Therein lies the tale. The same people, running the same companies, are all suddenly behaving very differently. They haven’t all...  &lt;a href=&quot;https://craphound.com/news/2024/05/19/no-one-is-the-enshittifier-of-their-own-story/&quot; class=&quot;more-link&quot; title=&quot;Read No One Is the Enshittifier of Their Own Story&quot;&gt;more &lt;i class=&quot;fa fa-chevron-right&quot;&gt;&lt;/i&gt;&lt;/a&gt;",
-      "feed_url": "https://craphound.com/feed/doctorow_podcast",
-      "audio_url": "https://archive.org/download/Cory_Doctorow_Podcast_467/Cory_Doctorow_Podcast_467_-_No_One_Is_the_Enshittifier_of_Their_Own_Story%20.mp3",
-      "artwork_url": "http://craphound.com/images/Craphound300.png",
-      "podcast_artwork_url": "http://craphound.com/images/Craphound300.png",
-      "duration": null,
-      "pub_date": "2024-05-19T21:36:24Z",
-      "episode_url": "https://craphound.com/news/2024/05/19/no-one-is-the-enshittifier-of-their-own-story/",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-201090",
-      "added_at": "2026-12-19T00:02:23.933421Z"
     }
   ],
   "hosted_podcasts": [
@@ -1649,5 +1650,5 @@
       "title": "Podcast – Cory Doctorow's craphound.com"
     }
   ],
-  "revision": "6df3408de70264c4d24d87c35239b8510114052868fd8aebe83e8e7e9e5a6e89"
+  "revision": "1d353465eb4344b12b3f5b4d5be39c9b263b32970fd89f44b8f16a20fdfd7385"
 }

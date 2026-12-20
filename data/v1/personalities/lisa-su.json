@@ -4,8 +4,42 @@
   "name": "Lisa Su",
   "title": "AMD CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "episodes": [
+    {
+      "guid": "3317cfac-fc44-11f1-ba33-7bf3eecdcb20",
+      "title": "AMD and Lisa Su — AI Pioneers Steering the Semiconductor Renaissance",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore how AMD, under Lisa Su’s leadership, revived from near collapse to become a cornerstone of modern AI infrastructure by pioneering Zen CPUs, GPU integration, and the Xilinx acquisition. The episode examines her engineering discipline, strategic decisions, and partnership with OpenAI that shaped high‑performance computing for machine learning.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN6308914196.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/be/6e/bf/be6ebf0d-3aad-8fb9-2ec9-6fe6d73f5b58/mza_8907505292189707781.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 683,
+      "pub_date": "2026-12-20T07:13:30Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/amd-and-lisa-su-ai-pioneers-steering-the/id6845368268?i=1000808486456&uo=4",
+      "language": "en",
+      "itunes_id": 1000808486456,
+      "added_at": "2026-12-20T14:00:40.144447Z"
+    },
+    {
+      "guid": "870e697c-fbd1-11f1-b1b6-db8521fe5899",
+      "title": "Lisa Su and the Strategic Vision that Made AMD a Modern AI Pioneer — How AI Pioneers Reshaped Semiconductor Leadership",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "This episode examines how Lisa Su’s leadership turned around AMD, driving CPU innovation with Zen, revitalizing its GPU line, and positioning the company as a key player in the silicon infrastructure behind modern artificial intelligence. It explores her decisions, challenges, and the lasting impact on both enterprise computing and AI‑driven workloads.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN4820715124.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/02/50/7c/02507cce-997e-5b4d-c8a3-b891455327ea/mza_9658021220167697423.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 1281,
+      "pub_date": "2026-12-19T17:32:39Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-and-the-strategic-vision-that-made-amd-a/id6845368268?i=1000808419598&uo=4",
+      "language": "en",
+      "itunes_id": 1000808419598,
+      "added_at": "2026-12-20T14:00:40.144447Z"
+    },
     {
       "guid": "ed7613cc-f820-11f1-b0ff-4b99eb1619c6",
       "title": "Lisa Su Address to MIT Class of 2026",
@@ -568,5 +602,5 @@
       "language": "en"
     }
   ],
-  "revision": "6b53939a2b6fb5108c704590057cab26aa90434598621376775c339274a74b53"
+  "revision": "4e30f440193c90be15a40236ae2180d2963beab52c546d77b8fd100abd07c8f3"
 }
