@@ -68,9 +68,9 @@ jobs:
           ONLY: ${{ github.event.inputs.only || '' }}
         run: |
           if [ -n "$ONLY" ]; then
-            python scripts/refresh_personalities.py --since "$SINCE" --only "$ONLY"
+            python scripts/refresh_personalities.py --since "$SINCE" --only "$ONLY" --error-report "$RUNNER_TEMP/discovery-report.json"
           else
-            python scripts/refresh_personalities.py --since "$SINCE"
+            python scripts/refresh_personalities.py --since "$SINCE" --error-report "$RUNNER_TEMP/discovery-report.json"
           fi
 
       - name: Commit updated feeds

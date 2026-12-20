@@ -22,3 +22,17 @@ running discovery:
 ```bash
 python scripts/personality_revision.py
 ```
+
+## Discovery diagnostics
+
+Daily updates and personality creation/history searches retain successful
+results when a catalog or podcast feed request fails. Each invocation emits a
+`Podcast discovery report` GitHub annotation: red errors for failed requests,
+or a notice confirming zero errors. The annotation includes the total count,
+provider, personality, search query, HTTP status, and `Retry-After` when supplied.
+It does not change the script's successful exit status for partial discovery.
+Empty searches caused by request errors remain drafts for review.
+
+`--error-report PATH` additionally saves the full version-1 JSON report outside
+the public feeds. The workflows use a file in `RUNNER_TEMP`; no diagnostic
+fields are added to the `/data/v1/` feed contract.

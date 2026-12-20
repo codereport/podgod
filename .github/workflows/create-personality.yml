@@ -96,15 +96,17 @@ jobs:
           PODGOD_ACTIVITY_JOB_ID: ${{ inputs.job_id }}
           PODCASTINDEX_KEY: ${{ secrets.PODCASTINDEX_KEY }}
           PODCASTINDEX_SECRET: ${{ secrets.PODCASTINDEX_SECRET }}
-        run: python scripts/refresh_personalities.py --since "$PERSONALITY_SINCE" --only "$PERSONALITY_ID"
+        run: python scripts/refresh_personalities.py --since "$PERSONALITY_SINCE" --only "$PERSONALITY_ID" --error-report "$RUNNER_TEMP/discovery-report.json"
 
-      - name: Require at least one qualifying episode
+      - name: Validate episodes or retain incomplete discovery for review
         run: >-
           python -c 'import json,os,pathlib,sys;
           p=pathlib.Path("data/v1/personalities")/(os.environ["PERSONALITY_ID"]+".json");
           n=len(json.loads(p.read_text())["episodes"]);
+          errors=json.loads((pathlib.Path(os.environ["RUNNER_TEMP"])/"discovery-report.json").read_text())["errorCount"];
           print(f"Validated {n} qualifying episode(s)");
-          sys.exit(0 if n else "No qualifying podcast episodes were found")'
+          print(f"Discovery reported {errors} error(s); retain partial results for review" if errors else "Discovery completed without provider errors");
+          sys.exit(0 if n or errors else "No qualifying podcast episodes were found")'
 
       - name: Commit the completed personality
         run: |

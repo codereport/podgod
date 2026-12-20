@@ -75,7 +75,7 @@ jobs:
           PODCASTINDEX_SECRET: ${{ secrets.PODCASTINDEX_SECRET }}
           PERSONALITY_ID: ${{ inputs.personality_id }}
           SINCE: ${{ inputs.since }}
-        run: python scripts/refresh_personalities.py --since "$SINCE" --only "$PERSONALITY_ID"
+        run: python scripts/refresh_personalities.py --since "$SINCE" --only "$PERSONALITY_ID" --error-report "$RUNNER_TEMP/discovery-report.json"
 
       - name: Commit extended feed
         uses: stefanzweifel/git-auto-commit-action@v5

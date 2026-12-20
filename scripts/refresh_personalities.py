@@ -43,8 +43,10 @@ import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
+from http import HTTPStatus
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 import requests
 
@@ -98,6 +100,69 @@ FEED_VERSION = 1
 # PodcastIndex caps page size at 1000; iTunes caps at 200.
 PI_MAX_RESULTS = 1000
 ITUNES_MAX_RESULTS = 200
+
+
+class DiscoverySession(requests.Session):
+    """Keep partial discovery usable while recording every failed request."""
+
+    def __init__(self):
+        super().__init__()
+        self.errors: list[dict[str, Any]] = []
+        self.personality_id = ""
+        self.personality_name = ""
+        self.query = ""
+        self.last_url = ""
+
+    def record_error(self, url: str, reason: str, status: int | None = None,
+                     retry_after: str | None = None) -> None:
+        try:
+            host = urlsplit(url).hostname or "unknown host"
+        except ValueError:
+            host = "invalid URL"
+        provider = ("Apple Podcasts" if host == "itunes.apple.com" else
+                    "Podcast Index" if host == "api.podcastindex.org" else f"Podcast feed ({host})")
+        self.errors.append({"personalityId": self.personality_id, "personalityName": self.personality_name,
+                            "provider": provider, "query": self.query, "status": status,
+                            "reason": reason, "retryAfter": retry_after})
+
+    def request(self, method, url, **kwargs):
+        self.last_url = str(url)
+        try:
+            response = super().request(method, url, **kwargs)
+        except requests.RequestException as error:
+            reason = "Request timed out" if isinstance(error, requests.Timeout) else "Network request failed"
+            self.record_error(url, reason)
+            raise
+        if response.status_code >= 400:
+            try:
+                reason = HTTPStatus(response.status_code).phrase
+            except ValueError:
+                reason = "HTTP error"
+            self.record_error(url, reason, response.status_code, response.headers.get("Retry-After"))
+        return response
+
+    def record_parse_error(self, error: Exception) -> None:
+        if isinstance(error, (ET.ParseError, ValueError)):
+            self.record_error(self.last_url, "Invalid RSS/XML response" if isinstance(error, ET.ParseError) else "Invalid provider response")
+
+    def report(self, output: Path | None = None) -> None:
+        if output:
+            output.parent.mkdir(parents=True, exist_ok=True)
+            output.write_text(json.dumps({"version": 1, "errorCount": len(self.errors), "errors": self.errors},
+                                         ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        noun = "error" if len(self.errors) == 1 else "errors"
+        lines = [f"{len(self.errors)} podcast discovery {noun}. Successful results were kept."]
+        for error in self.errors[:40]:
+            detail = f"HTTP {error['status']} — {error['reason']}" if error["status"] else error["reason"]
+            context = f" · Search: {error['query']}" if error["query"] else ""
+            retry = f" · Retry-After: {error['retryAfter']}" if error["retryAfter"] else ""
+            lines.append(f"{error['personalityName'] or error['personalityId']}: {error['provider']}: {detail}{context}{retry}")
+        if len(self.errors) > 40:
+            lines.append(f"Another {len(self.errors)-40} errors are recorded in the workflow logs and discovery report.")
+        message = "\n".join(lines).replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+        # An error annotation is visible in red but does not change exit status.
+        level = "error" if self.errors else "notice"
+        print(f"::{level} title=Podcast discovery report::{message}")
 
 
 def parse_since(value: str) -> int:
@@ -413,6 +478,8 @@ def discover_hosted_podcast_feeds(
                 for episode in episodes:
                     discovered.setdefault(episode_key(episode), episode)
             except (requests.RequestException, ET.ParseError) as exc:
+                if isinstance(session, DiscoverySession):
+                    session.record_parse_error(exc)
                 print(f"  ! hosted RSS fetch failed for {feed_url}: {exc}", file=sys.stderr)
     return list(discovered.values())
 
@@ -488,6 +555,8 @@ def fetch_itunes_collection_art(session: requests.Session, collection_ids: set[A
                 if cid and img:
                     art[str(cid)] = img
         except requests.RequestException as exc:
+            if isinstance(session, DiscoverySession):
+                session.record_parse_error(exc)
             print(f"  ! collection art lookup failed: {exc}", file=sys.stderr)
     return art
 
@@ -681,6 +750,8 @@ def feed_confirms_guest(
             response.raise_for_status()
             cache[feed_url] = ET.fromstring(response.content)
         except (requests.RequestException, ET.ParseError) as exc:
+            if isinstance(session, DiscoverySession):
+                session.record_parse_error(exc)
             print(f"  ! RSS guest verification failed for {feed_url}: {exc}", file=sys.stderr)
             cache[feed_url] = None
     root = cache[feed_url]
@@ -724,9 +795,13 @@ def discover(
     guest_feed_cache: dict[str, ET.Element | None] = {}
     for label, fetcher, match_scope in backends:
         for query, query_scope, require_rss_guest in discovery_queries(label, person, match_scope):
+            if isinstance(session, DiscoverySession):
+                session.query = query
             try:
                 candidates = fetcher(query)
-            except requests.RequestException as exc:
+            except (requests.RequestException, ValueError) as exc:
+                if isinstance(session, DiscoverySession):
+                    session.record_parse_error(exc)
                 print(f"  ! [{label}] query '{query}' failed: {exc}", file=sys.stderr)
                 continue
             for ep, texts in candidates:
@@ -847,6 +922,9 @@ def main() -> int:
         help="Limit to one or more personality ids (repeatable). Useful for backfilling a newly added person.",
     )
     parser.add_argument(
+        "--error-report", type=Path, help="Write structured discovery errors without failing partial results.",
+    )
+    parser.add_argument(
         "--source",
         choices=["auto", "itunes", "podcastindex"],
         default="auto",
@@ -859,7 +937,7 @@ def main() -> int:
     cutoff_ts = int(time.time()) - cutoff_seconds if cutoff_seconds > 0 else 0
 
     source = resolve_source(args.source)
-    session = requests.Session()
+    session = DiscoverySession()
     # Build the ordered backend list. PodcastIndex first so its richer metadata
     # wins on dedup; iTunes second for coverage. Scopes: byperson is already
     # person-accurate (match leniently across all text); iTunes term search is
@@ -896,6 +974,9 @@ def main() -> int:
 
     for person in people:
         pid = person["id"]
+        session.personality_id = pid
+        session.personality_name = person["name"]
+        session.query = ""
         set_personality(pid)
         feed_path = PERSON_DIR / f"{pid}.json"
         feed = load_json(feed_path)
@@ -914,6 +995,7 @@ def main() -> int:
         searched_fresh = discover(
             backends, person, defaults, cutoff_ts, now_iso, session=session
         )
+        session.query = ""
         fresh_by_key: dict[str, dict[str, Any]] = {}
         # Prefer the confirmed RSS copy: it carries the hosted-show id and is
         # independent of person-search indexing quality.
@@ -1025,6 +1107,7 @@ def main() -> int:
     if write_json(INDEX_PATH, index_payload):
         changed = True
 
+    session.report(args.error_report)
     print("Done." + ("" if changed else " No changes."))
     return 0
 
