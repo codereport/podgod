@@ -58,6 +58,24 @@
       "review_pending": true
     },
     {
+      "id": "andreas-kling",
+      "name": "Andreas Kling",
+      "aliases": [],
+      "title": "SerenityOS and Ladybird creator",
+      "queries": [
+        "Andreas Kling"
+      ],
+      "review_pending": true,
+      "potentially_common_name": true,
+      "required_context_keywords": [
+        "LadyBird",
+        "SerentiyOS",
+        "c++",
+        "software",
+        "programmer"
+      ]
+    },
+    {
       "id": "andrei-alexandrescu",
       "name": "Andrei Alexandrescu",
       "aliases": [],
