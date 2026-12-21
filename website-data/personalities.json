@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T14:04:27.866Z",
+  "updatedAt": "2026-12-21T14:08:17.778Z",
   "personalities": [
     {
       "id": "andreas-kling",
@@ -139,6 +139,15 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "episodes": [
         {
+          "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+          "podcast_title": "Lex Fridman Podcast",
+          "episode_url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+          "audio_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
+          "pub_date": "2026-12-20T22:41:25Z",
+          "language": "en",
+          "podcast_artwork_url": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg"
+        },
+        {
           "title": "In Conversation with Boris Cherny, Creator of Claude Code",
           "podcast_title": "Decoding Tech",
           "episode_url": "https://podcasters.spotify.com/pod/show/computer-history-museum/episodes/In-Conversation-with-Boris-Cherny--Creator-of-Claude-Code-e3pll9c",
@@ -146,15 +155,6 @@
           "pub_date": "2026-09-30T22:15:29Z",
           "language": "en",
           "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42791212/42791212-1738703611710-04aae1e723303.jpg"
-        },
-        {
-          "title": "Boris Cherny: Building Claude Code",
-          "podcast_title": "Y Combinator Startup Podcast",
-          "episode_url": "https://podcasts.apple.com/us/podcast/boris-cherny-building-claude-code/id1236907421?i=1000778651350&uo=4",
-          "audio_url": "https://anchor.fm/s/8c1524bc/podcast/play/123415216/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-28%2F428743828-44100-2-eb65dd355d011.mp3",
-          "pub_date": "2026-07-28T05:17:01Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/65/d1/1e/65d11ed6-914f-e163-bc7a-d1ea5eda5b79/mza_2184580866640883071.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -1101,20 +1101,20 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "episodes": [
         {
+          "title": "#212 - Oops All Santas! Christmas Special Vol. 2 w/ Zach Cherry and Doughboys",
+          "podcast_title": "Stavvy's World",
+          "episode_url": "https://siriusxm.com",
+          "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/367cc0da-6096-400a-98d4-43f13e02b5f4/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=367cc0da-6096-400a-98d4-43f13e02b5f4&feed=Fa0PP4fl",
+          "pub_date": "2026-12-21T11:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
+        },
+        {
           "title": "#211 - Blake Griffin",
           "podcast_title": "Stavvy's World",
           "episode_url": "https://siriusxm.com",
           "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/65e3ad97-fa67-4afc-a458-4f704cb713fa/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=65e3ad97-fa67-4afc-a458-4f704cb713fa&feed=Fa0PP4fl",
           "pub_date": "2026-12-14T11:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
-        },
-        {
-          "title": "Bonus #210 - McDade's Maniacs Vol. 16 w/ Alon Elian [PATREON PREVIEW]",
-          "podcast_title": "Stavvy's World",
-          "episode_url": "https://siriusxm.com",
-          "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/20e5cb34-040a-4e68-b86d-1a51c9d72e42/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=20e5cb34-040a-4e68-b86d-1a51c9d72e42&feed=Fa0PP4fl",
-          "pub_date": "2026-12-10T11:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
         }
