@@ -4,8 +4,25 @@
   "name": "Lisa Su",
   "title": "AMD CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "episodes": [
+    {
+      "guid": "84524eb4-fcd6-11f1-a8a3-c7dcfd3a9e2c",
+      "title": "Lisa Su, AMD’s High‑Performance AI Accelerator Journey — AI Pioneers",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore Lisa Su’s rise from IBM to CEO of AMD and her leadership in bringing high‑performance AI accelerators like Helios, MI300X, and the upcoming MI500 into production. This episode traces how she has steered AMD through a hardware renaissance that positions it as a cornerstone provider for generative AI services.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN9680951380.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/db/6f/8b/db6f8b64-8e91-2b3a-e6c2-549cbd32b52d/mza_7528647060926811103.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 701,
+      "pub_date": "2026-12-21T00:40:52Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-amds-high-performance-ai-accelerator-journey/id6845368268?i=1000808588504&uo=4",
+      "language": "en",
+      "itunes_id": 1000808588504,
+      "added_at": "2026-12-21T14:00:43.434093Z"
+    },
     {
       "guid": "3317cfac-fc44-11f1-ba33-7bf3eecdcb20",
       "title": "AMD and Lisa Su — AI Pioneers Steering the Semiconductor Renaissance",
@@ -602,5 +619,5 @@
       "language": "en"
     }
   ],
-  "revision": "4e30f440193c90be15a40236ae2180d2963beab52c546d77b8fd100abd07c8f3"
+  "revision": "3211c86ac8b2713b1d01ba1efcea07a59c6d2f7d70e7461a50c19de9bd844638"
 }

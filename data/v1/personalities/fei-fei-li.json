@@ -4,8 +4,25 @@
   "name": "Fei-Fei Li",
   "title": "Godmother of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/fei-fei-li.png?v=cff843d0",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "episodes": [
+    {
+      "guid": "c706b514-fcbe-11f1-af5e-079c2b851f75",
+      "title": "Fei-Fei Li and ImageNet — AI Pioneers Who Redefined Computer Vision Training Pipelines",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore Fei-Fei Li’s pivotal role in creating the ImageNet dataset that became a benchmark for modern deep learning, and how her work reshaped computer vision research. The episode traces her journey from academia to industry leadership, highlighting the human-centered approach she championed.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN3245387600.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/60/be/db/60bedbf3-618a-bc9b-bd89-f47156757394/mza_6204853960769150256.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 1357,
+      "pub_date": "2026-12-20T21:50:55Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/fei-fei-li-and-imagenet-ai-pioneers-who-redefined/id6845368268?i=1000808566522&uo=4",
+      "language": "en",
+      "itunes_id": 1000808566522,
+      "added_at": "2026-12-21T14:00:43.434093Z"
+    },
     {
       "guid": "https://jp.giants.best/book/the-worlds-i-see.html",
       "title": "【要約】私が見てきた世界 ー AIの夜明けを切り開いた科学者の物語 — Fei-Fei Li",
@@ -636,5 +653,5 @@
       "language": "en"
     }
   ],
-  "revision": "86260165d250507bb12c1f92415b93604c7fbd01d5e1a68989f508904aee1f05"
+  "revision": "e83d4b3ecaef9d9e30b9aec3785c3ff690793b99656272cb98ea2967224bdb88"
 }

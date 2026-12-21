@@ -4,8 +4,75 @@
   "name": "Ilya Sutskever",
   "title": "AI researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "episodes": [
+    {
+      "guid": "89b9971a-a95f-11f1-bcd0-bf242f31bc66",
+      "title": "BREAKING: OpenAI Reveals the TRUTH About Elon Musk's Lawsuit | Sam Altman, Ilya Sutskever and more.",
+      "podcast_title": "Wes Roth",
+      "description": "Learn AI With Me:https://www.skool.com/natural20/aboutJoin my community and classroom to learn AI and get ready for the new world.#openai #ai #llm LINKS:https://openai.com/blog/openai-elon-muskhttp://slatestarcodex.com/2015/12/17/should-ai-be-open/BUSINESS, MEDIA & SPONSORSHIPS:Wes Roth Business @ Gmail . comwesrothbusiness@gmail.com\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/wes-roth",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN3679320722.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/dc/b3/26/dcb326bd-a7e4-e781-0052-14b5b02107d4/mza_14585283376893206590.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/33/32/a533321e-3da2-7668-11a6-df02fa3ec885/mza_17236256653718592941.jpg/600x600bb.jpg",
+      "collection_id": 6806726491,
+      "duration": 1666,
+      "pub_date": "2026-12-21T08:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/breaking-openai-reveals-the-truth-about-elon-musks/id6806726491?i=1000800837683&uo=4",
+      "language": "en",
+      "itunes_id": 1000800837683,
+      "added_at": "2026-11-17T14:00:42.293066Z"
+    },
+    {
+      "guid": "890cb004-fcc0-11f1-b660-57fe57756ad7",
+      "title": "Ilya Sutskever and Safe Superintelligence Inc — How AI Pioneers Are Building an Aligned Superintelligence",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "This episode traces Ilya Sutskever’s arc from AlexNet pioneer to GPT architect, his departure from OpenAI, and the founding of Safe Superintelligence. It examines how his work has reshaped generative modeling, governance in AI labs, and the emerging discipline of alignment engineering.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN4529319240.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/e2/c1/b1e2c13a-40e7-523e-9b54-4e382a73b135/mza_6451852651248142931.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 633,
+      "pub_date": "2026-12-20T22:03:31Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/ilya-sutskever-and-safe-superintelligence-inc-how-ai/id6845368268?i=1000808568500&uo=4",
+      "language": "en",
+      "itunes_id": 1000808568500,
+      "added_at": "2026-12-21T14:00:43.434093Z"
+    },
+    {
+      "guid": "215450a6-fcbc-11f1-bac2-9bd6223f2bfe",
+      "title": "Ilya Sutskever, The Architect Behind GPT‑3 Scaling—AI Pioneers Shaping Generative Language Intelligence",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore how Ilya Sutskever’s pioneering work on transformer scaling laws and large language models turned OpenAI from a research lab into the dominant force in generative AI. This episode traces his career from early neural nets to GPT‑3, delving into the science, strategy, and ethical debates that have defined modern machine learning.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN6406531188.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/87/d5/f7/87d5f753-8fc9-57d4-4acc-e4db490ac63c/mza_4989443853070849217.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 961,
+      "pub_date": "2026-12-20T21:32:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/ilya-sutskever-the-architect-behind-gpt-3-scaling-ai/id6845368268?i=1000808565485&uo=4",
+      "language": "en",
+      "itunes_id": 1000808565485,
+      "added_at": "2026-12-21T14:00:43.434093Z"
+    },
+    {
+      "guid": "42c1dcf6-fc97-11f1-bb50-ffc28047e1b6",
+      "title": "Ilya Sutskever and AlexNet — How AI Pioneers Re‑engineered Convolutional Networks Under GPU Constraints to Dominate ImageNet in 2012",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators Shaping the Future of Technology",
+      "description": "<p>Explore how Ilya Sutskever’s work with Alex Krizhevsky and Geoffrey Hinton reshaped deep learning through architectural choices, data augmentation, and innovative use of dual GPUs. The episode unpacks the trade‑offs that guided the team from modest hand‑crafted pipelines to the first high‑depth convolutional network that won ImageNet. It also examines how these decisions echoed through Sutskever’s later ventures and the broader AI landscape.</p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN4400627926.mp3",
+      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/42c1dcf6-fc97-11f1-bb50-ffc28047e1b6/image/733faa96eb04f3dcfc64540a06c56bda.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/63fd68aa-f449-11f1-8a76-73d1aa1ec16e/image/733faa96eb04f3dcfc64540a06c56bda.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "duration": 868,
+      "pub_date": "2026-12-20T17:08:04Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 64940532274,
+      "added_at": "2026-12-21T14:00:43.434093Z"
+    },
     {
       "guid": "38593602-fc55-11f1-a7fe-5bc31a61ccc9",
       "title": "Ilya Sutskever and the Encoder–Decoder Revolution — The AI Pioneers Behind Modern Neural Machine Translation",
@@ -104,23 +171,6 @@
       "language": "en",
       "itunes_id": 1000800366483,
       "added_at": "2026-11-07T14:00:41.116406Z"
-    },
-    {
-      "guid": "89b9971a-a95f-11f1-bcd0-bf242f31bc66",
-      "title": "BREAKING: OpenAI Reveals the TRUTH About Elon Musk's Lawsuit | Sam Altman, Ilya Sutskever and more.",
-      "podcast_title": "Wes Roth",
-      "description": "Learn AI With Me:https://www.skool.com/natural20/aboutJoin my community and classroom to learn AI and get ready for the new world.#openai #ai #llm LINKS:https://openai.com/blog/openai-elon-muskhttp://slatestarcodex.com/2015/12/17/should-ai-be-open/BUSINESS, MEDIA & SPONSORSHIPS:Wes Roth Business @ Gmail . comwesrothbusiness@gmail.com\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/wes-roth",
-      "audio_url": "https://traffic.megaphone.fm/PODAGEN3679320722.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/dc/b3/26/dcb326bd-a7e4-e781-0052-14b5b02107d4/mza_14585283376893206590.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/33/32/a533321e-3da2-7668-11a6-df02fa3ec885/mza_17236256653718592941.jpg/600x600bb.jpg",
-      "collection_id": 6806726491,
-      "duration": 1666,
-      "pub_date": "2026-12-02T01:30:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/breaking-openai-reveals-the-truth-about-elon-musks/id6806726491?i=1000800837683&uo=4",
-      "language": "en",
-      "itunes_id": 1000800837683,
-      "added_at": "2026-11-17T14:00:42.293066Z"
     },
     {
       "guid": "6e482c18-a8e6-11f1-814f-ab32b9b784dc",
@@ -688,5 +738,5 @@
       "language": "en"
     }
   ],
-  "revision": "320f4d7ca9529d90ba40e7476be228212a73dae19093cd6ab35037388698bf12"
+  "revision": "b83674c2f1ea534fef65755dc4a227269e816754b29d4a309adafe66da63f594"
 }

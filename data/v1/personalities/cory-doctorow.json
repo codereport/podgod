@@ -4,23 +4,23 @@
   "name": "Cory Doctorow",
   "title": "Author and technology activist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/cory-doctorow.png?v=61a18f3c",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "episodes": [
     {
       "guid": "8212c8d7-2b92-4aeb-aa5e-b51e016ea52a",
       "title": "CZM Rewind: CZM Book Club: \"Party Discipline\" by Cory Doctorow, Part Two",
-      "podcast_title": "Cool People Who Did Cool Stuff",
+      "podcast_title": "It Could Happen Here",
       "description": "Margaret continues to read Robert Evans a novella about the near future of tech, surveillance, and teenage rebellion.\n Original Air Date: June 15th, 2024\nSee omnystudio.com/listener for privacy information.",
-      "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/45bcda9a-4724-45c0-82ca-ae7f00e1dd18/f21245f2-a297-42f7-a016-ae7f00e390c4/podcast.rss",
-      "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/8212c8d7-2b92-4aeb-aa5e-b51e016ea52a/audio.mp3?utm_source=Podcast&in_playlist=f21245f2-a297-42f7-a016-ae7f00e390c4",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/81/f1/5e/81f15e06-d3c8-da7e-343f-5f26d75ed944/mza_4604851547838251210.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/48/aa/91/48aa9130-f795-bf5f-a00b-aed60fcfbacf/mza_14716879842823548197.jpg/600x600bb.jpg",
-      "collection_id": 1620562792,
+      "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/bc7f369b-dce6-43c2-897e-ae2d0145ca12/podcast.rss",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/8212c8d7-2b92-4aeb-aa5e-b51e016ea52a/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/00/fa/18/00fa186b-20f5-7e82-2882-5c6d4d0feedc/mza_13814382296146294027.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/00/fa/18/00fa186b-20f5-7e82-2882-5c6d4d0feedc/mza_13814382296146294027.jpg/600x600bb.jpg",
+      "collection_id": 1449762156,
       "duration": 1714,
       "pub_date": "2026-12-20T05:00:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/czm-rewind-czm-book-club-party-discipline-by-cory-doctorow/id1620562792?i=1000808473914&uo=4",
+      "episode_url": "https://podcasts.apple.com/us/podcast/czm-rewind-czm-book-club-party-discipline-by-cory-doctorow/id1449762156?i=1000808473904&uo=4",
       "language": "en",
-      "itunes_id": 1000808473914,
+      "itunes_id": 1000808473904,
       "added_at": "2026-12-20T14:00:40.144447Z"
     },
     {
@@ -1650,5 +1650,5 @@
       "title": "Podcast – Cory Doctorow's craphound.com"
     }
   ],
-  "revision": "1d353465eb4344b12b3f5b4d5be39c9b263b32970fd89f44b8f16a20fdfd7385"
+  "revision": "99d5a6d6b2b1d1d6dc4c2ed8983b7bc72e4a9ac02e38af5c8ba50f4894e4a9fd"
 }

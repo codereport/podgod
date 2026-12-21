@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "languages": [
     "ca",
     "cs",
@@ -102,8 +102,8 @@
       "title": "Creator of Claude Code",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
-      "episode_count": 57,
-      "revision": "9b91682fb02a9bcfee3f75830d4a7d15f777e9c8676a159755595ce97428e70a",
+      "episode_count": 58,
+      "revision": "c686ebc185121085a58b666fe553f7bfcd5e6c00fa3431223acad55fe5698497",
       "handle_entity_id": null
     },
     {
@@ -156,7 +156,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/cory-doctorow.png?v=61a18f3c",
       "feed_url": "https://podgod.ca/data/v1/personalities/cory-doctorow.json",
       "episode_count": 100,
-      "revision": "1d353465eb4344b12b3f5b4d5be39c9b263b32970fd89f44b8f16a20fdfd7385",
+      "revision": "99d5a6d6b2b1d1d6dc4c2ed8983b7bc72e4a9ac02e38af5c8ba50f4894e4a9fd",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -249,8 +249,8 @@
       "title": "Godmother of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/fei-fei-li.png?v=cff843d0",
       "feed_url": "https://podgod.ca/data/v1/personalities/fei-fei-li.json",
-      "episode_count": 37,
-      "revision": "86260165d250507bb12c1f92415b93604c7fbd01d5e1a68989f508904aee1f05",
+      "episode_count": 38,
+      "revision": "e83d4b3ecaef9d9e30b9aec3785c3ff690793b99656272cb98ea2967224bdb88",
       "handle_entity_id": null
     },
     {
@@ -299,7 +299,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "feed_url": "https://podgod.ca/data/v1/personalities/hasan-piker.json",
       "episode_count": 100,
-      "revision": "3873260a769a27a651827c767ad73286cb5dfc4755187c64dcf80be855fab491",
+      "revision": "3bad7906e40a122feda964a03acc7e38a9356624a03f678da8b8482a2d448aa7",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -329,8 +329,8 @@
       "title": "AI researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
-      "episode_count": 40,
-      "revision": "320f4d7ca9529d90ba40e7476be228212a73dae19093cd6ab35037388698bf12",
+      "episode_count": 43,
+      "revision": "b83674c2f1ea534fef65755dc4a227269e816754b29d4a309adafe66da63f594",
       "handle_entity_id": null
     },
     {
@@ -366,7 +366,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "revision": "4ff917de9fc1895e68c4dee70beb6378b7ecc831d9e5048e7d7b80d9e9f28eb2",
+      "revision": "c18bf67d55bc324a9f48290cae43842537ebc0173efeab7b3b9eac08f7832552",
       "handle_entity_id": null
     },
     {
@@ -434,8 +434,8 @@
       "title": "AMD CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "feed_url": "https://podgod.ca/data/v1/personalities/lisa-su.json",
-      "episode_count": 35,
-      "revision": "4e30f440193c90be15a40236ae2180d2963beab52c546d77b8fd100abd07c8f3",
+      "episode_count": 36,
+      "revision": "3211c86ac8b2713b1d01ba1efcea07a59c6d2f7d70e7461a50c19de9bd844638",
       "handle_entity_id": null
     },
     {
@@ -446,7 +446,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
       "episode_count": 49,
-      "revision": "4b42af4b4f6674c09c6d35dc2014a5ab9fddf129bfdbf72a195d61b483d81727",
+      "revision": "565bc983c0310aafb371ed4be18bb794092971a36d2ae079927e1c145f0fe949",
       "handle_entity_id": null
     },
     {
@@ -578,7 +578,7 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "feed_url": "https://podgod.ca/data/v1/personalities/stavros-halkias.json",
       "episode_count": 250,
-      "revision": "5920d80f90b9091452787f82a6690a18cae155f8477908b643ac2709e0b24785",
+      "revision": "7c7fcacaa89e75830a912783d774a0bfb0c2dd2d3984a6c429546f41ae98c566",
       "handle_entity_id": null,
       "nickname": "Stavvy",
       "hosted_podcasts": [
@@ -595,8 +595,8 @@
       "title": "Software engineer and technical writer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
       "feed_url": "https://podgod.ca/data/v1/personalities/steve-yegge.json",
-      "episode_count": 45,
-      "revision": "47a5b7924818917c26942aac46fdd2e5b68703c51571ec4f3cf82b280969deab",
+      "episode_count": 46,
+      "revision": "df77174dfd5c0ed3bf30e00d41a40ae5ae1948f6cb2d8b36532983708f649369",
       "handle_entity_id": null
     },
     {
@@ -628,8 +628,8 @@
       "title": "Executive Chairman of AMI Labs",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
       "feed_url": "https://podgod.ca/data/v1/personalities/yann-lecun.json",
-      "episode_count": 70,
-      "revision": "861811c5bc82d074ff7f54d072c1bfe6d71f11dbebe7e92f156c415c46b36604",
+      "episode_count": 73,
+      "revision": "c3c10fb8668990ca9d3a4587cd89601a4b863d203cb4c0066e917c489f702a39",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {

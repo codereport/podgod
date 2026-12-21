@@ -4,7 +4,7 @@
   "name": "Boris Cherny",
   "title": "Creator of Claude Code",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "episodes": [
     {
       "guid": "4a4eec18-cc4d-11f1-96a5-93bc9e9fad78",
@@ -17,11 +17,27 @@
       "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/02/c9/f2/02c9f21d-3a5b-31e6-04ce-9e1434057515/mza_8005243559396660476.jpg/600x600bb.jpg",
       "collection_id": 6826126224,
       "duration": 2385,
-      "pub_date": "2026-12-17T08:05:00Z",
+      "pub_date": "2026-12-21T08:05:00Z",
       "episode_url": "https://podcasts.apple.com/us/podcast/agent-threads-how-to-ship-like-boris-cherny-ralph-wiggum/id6826126224?i=1000804065019&uo=4",
       "language": "en",
       "itunes_id": 1000804065019,
       "added_at": "2026-11-30T14:00:44.177415Z"
+    },
+    {
+      "guid": "https://lexfridman.com/?p=7849",
+      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "podcast_title": "Lex Fridman Podcast",
+      "description": "<p>Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.<br />\nThank you for listening ❤ Check out our sponsors: <a href=\"https://lexfridman.com/sponsors/ep507-sc\">https://lexfridman.com/sponsors/ep507-sc</a><br />\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.</p>\n<p><b>Transcript:</b><br />\n<a href=\"https://lexfridman.com/boris-cherny-katelyn-lesse-transcript\">https://lexfridman.com/boris-cherny-katelyn-lesse-transcript</a></p>\n<p><b>CONTACT LEX:</b><br />\n<b>Feedback</b> – give feedback to Lex: <a href=\"https://lexfridman.com/survey\">https://lexfridman.com/survey</a><br />\n<b>AMA</b> – submit questions, videos or call-in: <a href=\"https://lexfridman.com/ama\">https://lexfridman.com/ama</a><br />\n<b>Hiring</b> – join our team: <a href=\"https://lexfridman.com/hiring\">https://lexfridman.com/hiring</a><br />\n<b>Other</b> – other ways to get in touch: <a href=\"https://lexfridman.com/contact\">https://lexfridman.com/contact</a></p>\n<p><b>EPISODE LINKS:</b><br />\nBoris’s X: <a href=\"https://x.com/bcherny\">https://x.com/bcherny</a><br />\nKatelyn’s X: <a href=\"https://x.com/katelyn_lesse\">https://x.com/katelyn_lesse</a><br />\nBoris’s Website: <a href=\"https://borischerny.com/\">https://borischerny.com/</a><br />\nKatelyn’s Website: <a href=\"https://katelynlesse.com\">https://katelynlesse.com</a><br />\nClaude: <a href=\"https://claude.ai\">https://claude.ai</a><br />\nClaude Code: <a href=\"https://claude.com/product/claude-code\">https://claude.com/product/claude-code</a><br />\nAnthropic: <a href=\"https://anthropic.com\">https://anthropic.com</a></p>\n<p><b>SPONSORS:</b><br />\nTo support this podcast, check out our sponsors & get discounts:<br />\n<b>Crosby:</b> AI law firm for commercial contracts.<br />\nGo to <a href=\"https://lexfridman.com/s/crosby-ep507-sc\">https://crosby.ai/lex</a><br />\n<b>Shop:</b> Turns any AI agent into your personal shopper.<br />\nGo to <a href=\"https://lexfridman.com/s/shop-ep507-sc\">https://shop.md/lex</a><br />\n<b>LMNT:</b> Zero-sugar electrolyte drink mix.<br />\nGo to <a href=\"https://lexfridman.com/s/lmnt-ep507-sc\">https://drinklmnt.com/lex</a><br />\n<b>NetSuite:</b> Business management software.<br />\nGo to <a href=\"https://lexfridman.com/s/netsuite-ep507-sc\">https://netsuite.ai/lex</a><br />\n<b>Plaud:</b> AI-powered note-taking devices and software.<br />\nGo to <a href=\"https://lexfridman.com/s/plaud-ep507-sc\">https://plaud.ai/lex</a><br />\n<b>Higgsfield AI:</b> AI-based video generation, filmmaking, and creative studio.<br />\nGo to <a href=\"https://lexfridman.com/s/higgsfield-ep507-sc\">https://higgsfield.ai</a><br />\n<b>Perplexity:</b> AI-powered answer engine.<br />\nGo to <a href=\"https://lexfridman.com/s/perplexity-ep507-sc\">https://perplexity.ai/</a></p>\n<p><b>OUTLINE:</b><br />\n(00:00) – Introduction<br />\n(03:04) – Sponsors, Comments, and Reflections<br />\n(09:50) – Engineering behind Claude & Claude Code<br />\n(11:19) – Claude writes 100% of Claude Code<br />\n(25:00) – Strategies of working with Claude<br />\n(35:46) – 10x to 100x programming productivity gains<br />\n(1:01:24) – Multi-agent AI systems<br />\n(1:14:03) – The Bitter Lesson<br />\n(1:26:00) – Hiring engineers and advice for young people<br />\n(1:31:57) – Claude vs competition<br />\n(1:49:45) – AI swarms<br />\n(1:59:22) – AI effect on jobs and meaning<br />\n(2:09:40) – Harness engineering<br />\n(2:29:39) – Nature of intelligence</p>\n<p><b>PODCAST LINKS:</b><br />\n– Podcast Website: <a href=\"https://lexfridman.com/podcast\">https://lexfridman.com/podcast</a><br />\n– Apple Podcasts: <a href=\"https://apple.co/2lwqZIr\">https://apple.co/2lwqZIr</a><br />\n– Spotify: <a href=\"https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL\">https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL</a><br />\n– RSS: <a href=\"https://lexfridman.com/feed/podcast/\">https://lexfridman.com/feed/podcast/</a><br />\n– Podcast Playlist: <a href=\"https://www.yout",
+      "feed_url": "https://lexfridman.com/feed/podcast/",
+      "audio_url": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3",
+      "artwork_url": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
+      "podcast_artwork_url": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
+      "duration": 9626,
+      "pub_date": "2026-12-20T22:41:25Z",
+      "episode_url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+      "language": "en",
+      "podcastindex_id": 64941198558,
+      "added_at": "2026-12-21T14:00:43.434093Z"
     },
     {
       "guid": "547f566b-7cff-459d-b490-a3afaa4c57df",
@@ -954,5 +970,5 @@
       "language": "en"
     }
   ],
-  "revision": "9b91682fb02a9bcfee3f75830d4a7d15f777e9c8676a159755595ce97428e70a"
+  "revision": "c686ebc185121085a58b666fe553f7bfcd5e6c00fa3431223acad55fe5698497"
 }

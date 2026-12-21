@@ -4,8 +4,59 @@
   "name": "Yann LeCun",
   "title": "Executive Chairman of AMI Labs",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "episodes": [
+    {
+      "guid": "2bdb6ec2-fcfa-11f1-8cb7-3fbd66111b2b",
+      "title": "Yann LeCun and the Self‑Supervised Learning Revolution — AI Pioneers Redefining Machine Vision",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore Yann LeCun’s pioneering journey from Bell Labs’ LeNet to the foundations of self‑supervised learning that have reshaped machine vision. This episode examines his groundbreaking work on contrastive predictive coding, SimCLR, and their ripple effect across industry and research.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN1880443412.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fd/0a/99/fd0a994f-7a55-78a3-e6cc-498447cd0a00/mza_16277064300468791697.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 855,
+      "pub_date": "2026-12-21T04:56:04Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/yann-lecun-and-the-self-supervised-learning-revolution/id6845368268?i=1000808616161&uo=4",
+      "language": "en",
+      "itunes_id": 1000808616161,
+      "added_at": "2026-12-21T14:00:43.434093Z"
+    },
+    {
+      "guid": "18df7e14-fcda-11f1-8d24-9f15840d3e86",
+      "title": "Yann LeCun and the Rise of Self‑Supervised Learning — AI Pioneers Reimagining Machine Perception",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore Yann LeCun’s pioneering work on self‑supervised learning and its impact on modern deep models. This episode traces his journey from early autoencoders to contrastive methods like MoCo, the debate over labeled data versus unlabeled training, and the ongoing quest for reliable, interpretable representations.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN7301346074.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b2/e5/58/b2e55898-bab4-1dbb-c3d1-4e30f124aeec/mza_12910727433875245848.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 614,
+      "pub_date": "2026-12-21T01:06:29Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/yann-lecun-and-the-rise-of-self-supervised/id6845368268?i=1000808591090&uo=4",
+      "language": "en",
+      "itunes_id": 1000808591090,
+      "added_at": "2026-12-21T14:00:43.434093Z"
+    },
+    {
+      "guid": "fc5c475a-fcba-11f1-b0ba-539ae560ef2e",
+      "title": "Yann LeCun and the Debate Over World Models vs. LLM Limits — How AI Pioneers Are Redefining Causal Reasoning in Machine Intelligence",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "This episode explores Yann LeCun’s long‑standing claim that large language models are a dead end for real‑world reasoning, his push for world‑model approaches and the JEPA architecture he introduced after leaving Meta. We dissect the scientific, industrial and philosophical implications of this debate.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN8075038769.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ff/f1/03/fff10376-cf8c-0d58-9f41-84a761ea760a/mza_1066085602489119178.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 716,
+      "pub_date": "2026-12-20T21:23:47Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/yann-lecun-and-the-debate-over-world-models-vs-llm/id6845368268?i=1000808564682&uo=4",
+      "language": "en",
+      "itunes_id": 1000808564682,
+      "added_at": "2026-12-21T14:00:43.434093Z"
+    },
     {
       "guid": "8b939106-bd43-11f1-a6c7-5be21225aa03",
       "title": "What Is Yann LeCun Cooking? JEPA Explained Simply",
@@ -1146,5 +1197,5 @@
       "title": "Informatique et sciences numériques (2015-2016) - Yann LeCun"
     }
   ],
-  "revision": "861811c5bc82d074ff7f54d072c1bfe6d71f11dbebe7e92f156c415c46b36604"
+  "revision": "c3c10fb8668990ca9d3a4587cd89601a4b863d203cb4c0066e917c489f702a39"
 }
