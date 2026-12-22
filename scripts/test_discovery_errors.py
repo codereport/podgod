@@ -66,7 +66,8 @@ class DiscoveryErrorTests(unittest.TestCase):
         stdout, stderr = io.StringIO(), io.StringIO()
         with patch.object(refresh, "CONFIG_PATH", config), patch.object(refresh, "PERSON_DIR", feeds), \
              patch.object(refresh, "INDEX_PATH", root / "index.json"), patch.object(refresh, "ART_DIR", root / "art"), \
-             patch.dict(os.environ, {"PODCASTINDEX_KEY": "test-key", "PODCASTINDEX_SECRET": "test-secret"}), \
+             patch.dict(os.environ, {"PODCASTINDEX_KEY": "test-key", "PODCASTINDEX_SECRET": "test-secret",
+                                     "GITHUB_ACTIONS": "false", "PODGOD_ACTIVITY_TOKEN": ""}), \
              patch("sys.argv", ["refresh", "--since", "48h", "--error-report", str(report)]), \
              patch.object(requests.Session, "send", send), \
              contextlib.redirect_stdout(stdout), contextlib.redirect_stderr(stderr):

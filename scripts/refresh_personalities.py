@@ -29,6 +29,10 @@ Two run modes, differing only in the time window:
   One-time backfill:       refresh_personalities.py --since 365d [--only <id>]
       Seed ~1 year of history when a personality is first added. Use --only to
       backfill a single newly-added person without re-scanning everyone.
+
+Authenticated jobs check the saved discovery policy first and skip profiles
+marked No Podcast Appearances, including targeted backfills. Existing episodes
+are retained. Reopening the request makes the profile searchable again.
 """
 
 from __future__ import annotations
@@ -95,6 +99,7 @@ SITE_BASE = "https://podgod.ca/data/v1/personalities"
 PI_API_BASE = "https://api.podcastindex.org/api/1.0"
 ITUNES_SEARCH_URL = "https://itunes.apple.com/search"
 USER_AGENT = "PodGod-Personalities/1.0 (+https://podgod.ca)"
+DISCOVERY_POLICY_URL = "https://api.podgod.ca/internal/personality-discovery-policy"
 FEED_VERSION = 1
 
 # PodcastIndex caps page size at 1000; iTunes caps at 200.
@@ -120,7 +125,8 @@ class DiscoverySession(requests.Session):
         except ValueError:
             host = "invalid URL"
         provider = ("Apple Podcasts" if host == "itunes.apple.com" else
-                    "Podcast Index" if host == "api.podcastindex.org" else f"Podcast feed ({host})")
+                    "Podcast Index" if host == "api.podcastindex.org" else
+                    "POD GOD search policy" if host == "api.podgod.ca" else f"Podcast feed ({host})")
         self.errors.append({"personalityId": self.personality_id, "personalityName": self.personality_name,
                             "provider": provider, "query": self.query, "status": status,
                             "reason": reason, "retryAfter": retry_after})
@@ -163,6 +169,32 @@ class DiscoverySession(requests.Session):
         # An error annotation is visible in red but does not change exit status.
         level = "error" if self.errors else "notice"
         print(f"::{level} title=Podcast discovery report::{message}")
+
+
+def discovery_exclusions(session: requests.Session) -> set[str]:
+    """Read current search eligibility for authenticated jobs, before discovery.
+
+    Local/offline tooling can run without credentials. GitHub Actions must have
+    the existing activity token and a valid response; it must never silently
+    search everyone when the status check is unavailable.
+    """
+    token = os.environ.get("PODGOD_ACTIVITY_TOKEN", "").strip()
+    if not token and os.environ.get("GITHUB_ACTIONS") != "true":
+        return set()
+    if not token:
+        raise ValueError("Search policy token is missing")
+    response = session.get(DISCOVERY_POLICY_URL, headers={"Authorization": f"Bearer {token}"},
+                           timeout=30, allow_redirects=False)
+    response.raise_for_status()
+    if response.status_code != 200:
+        raise ValueError("Search policy did not return HTTP 200")
+    policy = response.json()
+    ids = policy.get("excludedPersonalityIds") if isinstance(policy, dict) else None
+    if (not isinstance(policy, dict) or type(policy.get("version")) is not int or policy["version"] != 1
+            or not isinstance(ids, list)
+            or any(not isinstance(pid, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", pid) for pid in ids)):
+        raise ValueError("Invalid search policy")
+    return set(ids)
 
 
 def parse_since(value: str) -> int:
@@ -938,6 +970,15 @@ def main() -> int:
 
     source = resolve_source(args.source)
     session = DiscoverySession()
+    try:
+        excluded = discovery_exclusions(session)
+    except (requests.RequestException, ValueError):
+        if not session.errors:
+            session.record_error(DISCOVERY_POLICY_URL,
+                                 "Search eligibility could not be verified; all searches were skipped")
+        print("Search eligibility unavailable; skipping all personality searches.")
+        session.report(args.error_report)
+        return 0
     # Build the ordered backend list. PodcastIndex first so its richer metadata
     # wins on dedup; iTunes second for coverage. Scopes: byperson is already
     # person-accurate (match leniently across all text); iTunes term search is
@@ -962,6 +1003,11 @@ def main() -> int:
         if not people:
             print(f"ERROR: no personalities matched --only {args.only}", file=sys.stderr)
             return 2
+
+    for person in people:
+        if person["id"] in excluded:
+            print(f"  {person['id']}: skipped (No Podcast Appearances)")
+    people = [person for person in people if person["id"] not in excluded]
 
     now_iso = datetime.now(tz=timezone.utc).isoformat().replace("+00:00", "Z")
     today = now_iso[:10]
