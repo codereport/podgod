@@ -17,6 +17,17 @@ def snapshot(date="2026-10-31T14:05:00Z"):
 
 
 class WebsiteSnapshotTest(unittest.TestCase):
+    def test_accepts_optional_publication_metadata_and_legacy_snapshots(self):
+        data = snapshot()
+        publisher.validate_snapshot(data)
+        data["personalities"][0]["latest_episode_pub_date"] = "2026-10-31T14:05:00Z"
+        publisher.validate_snapshot(data)
+        data["personalities"][0]["latest_episode_pub_date"] = None
+        publisher.validate_snapshot(data)
+        data["personalities"][0]["latest_episode_pub_date"] = "not a publication date"
+        with self.assertRaises(ValueError):
+            publisher.validate_snapshot(data)
+
     def test_atomic_publication_is_idempotent_and_cannot_roll_back_a_newer_snapshot(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "snapshot.json"

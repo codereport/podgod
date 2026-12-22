@@ -833,11 +833,23 @@
       return card;
     }
 
+    function latestEpisodeTime(personality) {
+      const published = Date.parse(personality.latest_episode_pub_date || '');
+      if (Number.isFinite(published)) return published;
+      return (personality.episodes || []).reduce((latest, episode) => {
+        const time = Date.parse(episode.pub_date || '');
+        return Number.isFinite(time) ? Math.max(latest, time) : latest;
+      }, -Infinity);
+    }
+
     async function loadPersonalities() {
       grid.setAttribute('aria-busy', 'true');
       try {
         const index = await fetchJson('/website-data/personalities.json');
-        const personalities = index.personalities || [];
+        const personalities = [...(index.personalities || [])].sort((left, right) => {
+          const leftTime = latestEpisodeTime(left), rightTime = latestEpisodeTime(right);
+          return leftTime === rightTime ? left.name.localeCompare(right.name) : leftTime > rightTime ? -1 : 1;
+        });
 
         grid.replaceChildren(...personalities.map((personality, position) =>
           personalityCard(personality, personality, position)

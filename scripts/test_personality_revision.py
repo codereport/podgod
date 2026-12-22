@@ -1,7 +1,7 @@
 import copy
 import unittest
 
-from scripts.personality_revision import stamp_feed_revision
+from scripts.personality_revision import latest_episode_pub_date, stamp_feed_revision
 
 
 class PersonalityRevisionTests(unittest.TestCase):
@@ -33,3 +33,16 @@ class PersonalityRevisionTests(unittest.TestCase):
         stamp_feed_revision({"id": "draft", "episodes": []}, index)
         self.assertEqual(len(index["personalities"]), 2)
         self.assertEqual(index["personalities"][1]["revision"], "untouched")
+
+    def test_latest_episode_uses_publication_dates_and_handles_offsets_and_invalid_dates(self):
+        feed = {"updatedAt": "2030-01-01", "episodes": [
+            {"pub_date": "2026-12-01T23:30:00Z", "added_at": "2026-12-02"},
+            {"pub_date": "2026-12-02T00:00:00+02:00", "added_at": "2030-01-01"},
+            {"pub_date": "invalid"}, {"pub_date": None}, {},
+        ]}
+        self.assertEqual(latest_episode_pub_date(feed), "2026-12-01T23:30:00Z")
+        self.assertIsNone(latest_episode_pub_date({"episodes": []}))
+        self.assertIsNone(latest_episode_pub_date({"episodes": [{"pub_date": "invalid"}]}))
+        index = {"personalities": [{"id": "ada"}]}
+        stamp_feed_revision({"id": "ada", **feed}, index)
+        self.assertEqual(index["personalities"][0]["latest_episode_pub_date"], "2026-12-01T23:30:00Z")

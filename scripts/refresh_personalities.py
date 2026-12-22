@@ -51,9 +51,9 @@ from urllib.parse import urlsplit
 import requests
 
 if __package__:
-    from .personality_revision import stamp_feed_revision
+    from .personality_revision import latest_episode_pub_date, stamp_feed_revision
 else:
-    from personality_revision import stamp_feed_revision
+    from personality_revision import latest_episode_pub_date, stamp_feed_revision
 
 try:
     # GitHub downloads this optional helper into RUNNER_TEMP, outside the repo.
@@ -1070,6 +1070,7 @@ def main() -> int:
                 "artwork_url": artwork_url,
                 "feed_url": f"{SITE_BASE}/{pid}.json",
                 "episode_count": len(merged),
+                "latest_episode_pub_date": latest_episode_pub_date(feed_payload),
                 "revision": feed_payload["revision"],
                 "handle_entity_id": person.get("handle_entity_id"),
             }

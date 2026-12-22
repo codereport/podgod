@@ -28,8 +28,10 @@ def validate_snapshot(snapshot):
     if not isinstance(snapshot["personalities"], list):
         raise ValueError("Invalid personality list")
     for person in snapshot["personalities"]:
-        if set(person) != PERSON_FIELDS or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", person["id"]):
+        if set(person) not in (PERSON_FIELDS, PERSON_FIELDS | {"latest_episode_pub_date"}) or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", person["id"]):
             raise ValueError("Unexpected personality card fields")
+        if person.get("latest_episode_pub_date") is not None:
+            timestamp(person["latest_episode_pub_date"])
         if not isinstance(person["episodes"], list) or len(person["episodes"]) > 2:
             raise ValueError("Invalid episode cards")
         for episode in person["episodes"]:

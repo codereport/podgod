@@ -26,7 +26,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/95/3c/0a/953c0a41-0740-16ef-a95a-7790c936d06a/mza_7310709930937832253.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-03-13T21:05:00Z"
     },
     {
       "id": "andrei-alexandrescu",
@@ -52,7 +53,8 @@
           "language": "en",
           "podcast_artwork_url": "https://storage.buzzsprout.com/69bxa002sazai6fq21aswycjmwvu?.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2022-03-18T13:00:00Z"
     },
     {
       "id": "andrej-karpathy",
@@ -78,7 +80,8 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-11-13T19:30:00Z"
     },
     {
       "id": "bernard-jackman",
@@ -104,7 +107,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/38/54/d5/3854d5c2-a5f4-d1c7-823c-356bfb232728/mza_3690417542808174607.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-09-03T05:00:00Z"
     },
     {
       "id": "blindboy-david-chambers",
@@ -130,7 +134,8 @@
           "language": "en",
           "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-16T00:27:10Z"
     },
     {
       "id": "boris-cherny",
@@ -156,7 +161,8 @@
           "language": "en",
           "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42791212/42791212-1738703611710-04aae1e723303.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-20T22:41:25Z"
     },
     {
       "id": "bryan-cantrill",
@@ -182,7 +188,8 @@
           "language": "en",
           "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-17T15:00:00Z"
     },
     {
       "id": "chris-lattner",
@@ -208,7 +215,8 @@
           "language": "en",
           "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/39877156/39877156-1701361251890-4052e839c628f.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-11-16T12:00:00Z"
     },
     {
       "id": "cole-hocker",
@@ -234,7 +242,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/5d/39/1e/5d391e5b-a91c-d893-0c6b-043cd70b6c7b/mza_4170689982978637299.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-03-10T15:17:12Z"
     },
     {
       "id": "cory-doctorow",
@@ -260,7 +269,8 @@
           "language": "en",
           "podcast_artwork_url": "http://craphound.com/images/Craphound300.png"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-13T20:23:46Z"
     },
     {
       "id": "courtney-dauwalter",
@@ -286,7 +296,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/5e/79/ac/5e79ac7f-d59b-91bd-2425-2e7706c7717a/mza_1027828888206848333.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-15T15:51:00Z"
     },
     {
       "id": "david-heinemeier-hansson",
@@ -312,7 +323,8 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/8b16cd38-6d85-11f0-a2d7-db4a5e80dc7f/image/77960282b487ee9819b36c32bb3dc109.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-20T09:30:00Z"
     },
     {
       "id": "demis-hassabis",
@@ -338,7 +350,8 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ededf7a4-cdb7-11f1-8fdd-3fa6bf980c48/image/9d8e4fb84aa09c3b4660290dcf1db089.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-12T17:08:34Z"
     },
     {
       "id": "elon-musk",
@@ -364,7 +377,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/59/43/83/594383f4-02e0-871f-8660-17f5ab5a2489/mza_5516423827733320501.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-07T01:30:00Z"
     },
     {
       "id": "ezra-klein",
@@ -390,7 +404,8 @@
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-16T10:00:00Z"
     },
     {
       "id": "fei-fei-li",
@@ -416,7 +431,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1a/2e/de/1a2ede66-1775-0875-c938-7f77c0e2ea85/mza_10281795707287482764.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-03T08:05:00Z"
     },
     {
       "id": "geoffrey-hinton",
@@ -442,7 +458,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/c2/24/09c224e2-b2fe-5784-2d88-51eeecbd310b/mza_6769889003506547070.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-18T12:00:00Z"
     },
     {
       "id": "george-hotz",
@@ -468,7 +485,8 @@
           "language": "en",
           "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/db05a835f5502971f40db7d4eb015c67.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-03-04T12:30:00Z"
     },
     {
       "id": "grant-fisher",
@@ -494,7 +512,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cf/66/3b/cf663be1-f8cb-8133-e49f-7fbfa8ae93da/mza_11431565085743926793.jpeg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-02T15:43:04Z"
     },
     {
       "id": "hasan-piker",
@@ -520,7 +539,8 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/30ed2f4e-54dd-11ef-ba13-9fdd3ef43b1c/image/58ee851ae035103237cd3bb54b2e9464.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-17T16:00:00Z"
     },
     {
       "id": "herb-sutter",
@@ -546,7 +566,8 @@
           "language": "en",
           "podcast_artwork_url": "https://softwareengineeringdaily.com/wp-content/uploads/2026/07/sed_logo_2026.png"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2025-10-10T09:00:00Z"
     },
     {
       "id": "ilya-sutskever",
@@ -572,7 +593,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/af/6f/48/af6f4828-86a2-d4c3-b998-de2af1fdc8c0/mza_949624848217027907.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2025-11-26T07:44:46Z"
     },
     {
       "id": "jakob-ingebrigtsen",
@@ -598,7 +620,8 @@
           "language": "en",
           "podcast_artwork_url": "https://static.libsyn.com/p/assets/0/6/7/4/06749c59643c2839/theextramilestshow236.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-05-18T06:26:55Z"
     },
     {
       "id": "jeff-dean",
@@ -624,7 +647,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5c/7d/2a/5c7d2ade-4458-04e8-9838-979d187712ed/mza_16100858243175777898.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-11-09T03:55:51Z"
     },
     {
       "id": "jensen-huang",
@@ -650,7 +674,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/a5/f7/52a5f739-0ac1-beac-d3ce-0c54f98d0af7/mza_14484496975303419360.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-03T18:07:25Z"
     },
     {
       "id": "jim-keller",
@@ -676,7 +701,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f9/38/ef/f938efc6-7d78-da25-4689-151bfe79f76f/mza_17969916034422449447.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2025-05-12T18:16:06Z"
     },
     {
       "id": "john-carmack",
@@ -702,7 +728,8 @@
           "language": "en",
           "podcast_artwork_url": "https://storage.buzzsprout.com/isfpuj5urpppzr66j446nvwfhmhz?.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2024-05-02T10:00:00Z"
     },
     {
       "id": "josh-kerr",
@@ -728,7 +755,8 @@
           "language": "en",
           "podcast_artwork_url": "https://assets.pippa.io/shows/61ba0e441a8cbeb3393cf13c/1758841002471-a9576d61-36b6-4b4b-9aa8-e495cf468878.jpeg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-13T20:00:00Z"
     },
     {
       "id": "julia-louis-dreyfus",
@@ -754,7 +782,8 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/50a6855a-3ab0-11f1-a246-2718e52e0cfd/image/2500423e81801d72f9d9547537690c9b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2025-07-09T10:00:00Z"
     },
     {
       "id": "leonardo-de-moura",
@@ -780,7 +809,8 @@
           "language": "en",
           "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43890660/43890660-1750171258338-d13681b2f534f.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-09-30T03:19:37Z"
     },
     {
       "id": "lisa-su",
@@ -806,7 +836,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/a1/c3/8ca1c339-1e99-5aa5-089a-9b1a512c3083/mza_1808301085359790020.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-18T19:34:00Z"
     },
     {
       "id": "mark-zuckerberg",
@@ -832,7 +863,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cb/1b/55/cb1b55bc-52ac-b336-bf56-2614e1b77698/mza_15275800531392240202.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-11-30T06:25:00Z"
     },
     {
       "id": "mitchell-hashimoto",
@@ -858,7 +890,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7d/c7/c7/7dc7c7b7-b2fa-d6fa-0f22-eedff8e937e3/mza_6525937605186153102.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-14T11:00:00Z"
     },
     {
       "id": "noam-shazeer",
@@ -884,7 +917,8 @@
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/ff0dbf2f-5711-4964-9172-807c39ca4824/95db0590-1cde-42cc-9025-33a9f27442dc/3000x3000/cropped_1790001693024.jpg?aid=rss_feed"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-06-22T16:42:51Z"
     },
     {
       "id": "palmer-luckey",
@@ -910,7 +944,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/de/db/57dedbf6-3df7-e618-aed9-b630dc2fe65c/mza_11470894333246340198.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-16T22:33:59Z"
     },
     {
       "id": "pete-holmes",
@@ -936,7 +971,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/81/d7/7f/81d77f8f-d981-c05e-a68b-ff11ff1cda3e/mza_14685161071643399475.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-10T15:15:00Z"
     },
     {
       "id": "peter-steinberger",
@@ -962,7 +998,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ec/69/cd/ec69cd14-5e5d-d17d-cce7-021d40cd0f3d/mza_18436016168235021875.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-09-29T21:29:57Z"
     },
     {
       "id": "rob-pike",
@@ -988,7 +1025,8 @@
           "language": "en",
           "podcast_artwork_url": "https://cdn.changelog.com/uploads/covers/go-time-original.png?v=63725770357"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2023-08-19T05:02:00Z"
     },
     {
       "id": "russ-cox",
@@ -1014,7 +1052,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a0/53/7b/a0537b7e-22bb-0f4c-ce13-8b85515690c8/mza_9842357023075081546.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2025-12-02T20:30:27Z"
     },
     {
       "id": "ryan-montgomery",
@@ -1040,7 +1079,8 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/8a10dc6e-e804-11ef-9607-67cf75dd3ea6/image/4a7a1bd4485d5b5bf4a0a99b6ee6fa31.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-11-26T06:00:00Z"
     },
     {
       "id": "sean-parent",
@@ -1066,7 +1106,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/47/9c/9f/479c9fe9-df5f-930f-873b-1cf4dae21f40/mza_6897496264039296729.jpg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-08-21T12:00:00.000Z"
     },
     {
       "id": "simon-willison",
@@ -1092,7 +1133,8 @@
           "language": "en",
           "podcast_artwork_url": "https://media.rss.com/behindthecommit/20251011_091034_3a96d8e4ee672aa98f040d4f187c360a.png"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-18T12:00:00Z"
     },
     {
       "id": "stavros-halkias",
@@ -1118,7 +1160,8 @@
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-21T11:00:00Z"
     },
     {
       "id": "steve-yegge",
@@ -1144,7 +1187,8 @@
           "language": "en",
           "podcast_artwork_url": "https://pbcdn1.podbean.com/imglogo/image-logo/17571052/Final.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-14T07:44:00Z"
     },
     {
       "id": "sundar-pichai",
@@ -1170,7 +1214,8 @@
           "language": "en",
           "podcast_artwork_url": "https://substackcdn.com/feed/podcast/3525780/78fe03419583b3376865cdce9621c080.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-11T05:52:00Z"
     },
     {
       "id": "ta-nehisi-coates",
@@ -1196,7 +1241,8 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/18/be/44/18be4413-91cf-1724-5333-bc7a72b61d3b/mza_12049339815466254161.jpeg/600x600bb.jpg"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-10-29T12:51:11Z"
     },
     {
       "id": "yann-lecun",
@@ -1222,7 +1268,8 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f028d11e-4b00-11f0-8972-579bb48ecbec/image/f0312a183475f4228d11490d5b4bbaf5.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-11-19T17:54:21Z"
     }
   ]
 }

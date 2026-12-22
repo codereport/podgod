@@ -39,7 +39,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/andreas-kling.json",
       "episode_count": 8,
       "revision": "47ee487b533ade2d3e4e379051283b977b344a5d28e99dec972de123c5e26913",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-03-13T21:05:00Z"
     },
     {
       "id": "andrei-alexandrescu",
@@ -50,7 +51,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/andrei-alexandrescu.json",
       "episode_count": 13,
       "revision": "79886cc97f9c9f4a93dfb98130b38647f6887601711ab60f4ec6b5a2777cb3be",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2025-12-03T18:58:10Z"
     },
     {
       "id": "andrej-karpathy",
@@ -63,7 +65,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
       "episode_count": 68,
       "revision": "2e5081478e64eac4b4875fba6f61a8b8b6f07a29c4f35a1192dd03b1ddd8c65b",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-20T07:16:17Z"
     },
     {
       "id": "bernard-jackman",
@@ -74,7 +77,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/bernard-jackman.json",
       "episode_count": 31,
       "revision": "771c1c44d4a5c105f3494dee14f7bd1b377893b1136492eabba68ba04284eda6",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-09-03T05:00:00Z"
     },
     {
       "id": "blindboy-david-chambers",
@@ -91,7 +95,8 @@
           "id": "podcastindex-7722145",
           "title": "The Blindboy Podcast"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-16T00:27:10Z"
     },
     {
       "id": "boris-cherny",
@@ -104,7 +109,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
       "episode_count": 58,
       "revision": "c686ebc185121085a58b666fe553f7bfcd5e6c00fa3431223acad55fe5698497",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-21T08:05:00Z"
     },
     {
       "id": "bryan-cantrill",
@@ -121,7 +127,8 @@
           "id": "podcastindex-5250129",
           "title": "Oxide and Friends"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-17T15:00:00Z"
     },
     {
       "id": "chris-lattner",
@@ -132,7 +139,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/chris-lattner.json",
       "episode_count": 27,
       "revision": "ce5403bf1c603b4b4c7ca6ee90239104fff1cfdb4445aa211c480678613552aa",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-11-16T12:00:00Z"
     },
     {
       "id": "cole-hocker",
@@ -146,7 +154,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/cole-hocker.json",
       "episode_count": 26,
       "revision": "061e13f5291711659c37298391af3e47572823cf9a86596375d48d954364a6c9",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-09-12T01:01:55Z"
     },
     {
       "id": "cory-doctorow",
@@ -163,7 +172,8 @@
           "id": "podcastindex-201090",
           "title": "Podcast – Cory Doctorow's craphound.com"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-20T05:00:00Z"
     },
     {
       "id": "courtney-dauwalter",
@@ -177,7 +187,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/courtney-dauwalter.json",
       "episode_count": 23,
       "revision": "b64ce74b912e6d34ea841ed527f19c66e1955f434d60265a6624292899a5efa3",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-15T15:51:00Z"
     },
     {
       "id": "david-heinemeier-hansson",
@@ -191,7 +202,8 @@
       "episode_count": 38,
       "revision": "9d3397afa2e881ff72a5a072559653adbf1cf84eadffc9716dc82b8ba00fcfc4",
       "handle_entity_id": null,
-      "nickname": "DHH"
+      "nickname": "DHH",
+      "latest_episode_pub_date": "2026-12-20T09:30:00Z"
     },
     {
       "id": "demis-hassabis",
@@ -204,7 +216,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/demis-hassabis.json",
       "episode_count": 96,
       "revision": "fcc0b8c1c9dff4f098c2938ee08da2d20eca068a8fb9bbcf1bbd889404e96378",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-12T17:08:34Z"
     },
     {
       "id": "elon-musk",
@@ -218,7 +231,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
       "revision": "2fec40debf0e0f48c30ad391d92eabfd6e88ec58489eba7b0faab9af8170104c",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-16T15:00:00Z"
     },
     {
       "id": "ezra-klein",
@@ -235,7 +249,8 @@
           "id": "podcastindex-1371595",
           "title": "The Ezra Klein Show"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-16T10:00:00Z"
     },
     {
       "id": "fei-fei-li",
@@ -251,7 +266,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/fei-fei-li.json",
       "episode_count": 38,
       "revision": "e83d4b3ecaef9d9e30b9aec3785c3ff690793b99656272cb98ea2967224bdb88",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-20T21:50:55Z"
     },
     {
       "id": "geoffrey-hinton",
@@ -265,7 +281,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/geoffrey-hinton.json",
       "episode_count": 58,
       "revision": "4fec22149e8126cc756d3d83e4c1bc34689da6511d45c5f9813dedb98ad02f50",
-      "handle_entity_id": "geoffrey-hinton"
+      "handle_entity_id": "geoffrey-hinton",
+      "latest_episode_pub_date": "2026-12-20T11:01:45Z"
     },
     {
       "id": "george-hotz",
@@ -276,7 +293,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/george-hotz.json",
       "episode_count": 66,
       "revision": "123a62221bf0c8ff166bff6a0a650a98e5a17748db31b96282c8050abdee7864",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-17T16:00:00Z"
     },
     {
       "id": "grant-fisher",
@@ -289,7 +307,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/grant-fisher.json",
       "episode_count": 26,
       "revision": "b18243d5ae8a2b5eaa122c5d1e17b075199a5f3179289eac68c1dae2d49468c4",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-09T09:23:00Z"
     },
     {
       "id": "hasan-piker",
@@ -306,7 +325,8 @@
           "id": "podcastindex-5601816",
           "title": "Fear&"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-21T05:00:00Z"
     },
     {
       "id": "herb-sutter",
@@ -317,7 +337,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/herb-sutter.json",
       "episode_count": 3,
       "revision": "e61d0c4cf2523fdb7319f810d86ba5e0dcb9984148012a4d03bf73cb976c8876",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-11-09T09:32:58Z"
     },
     {
       "id": "ilya-sutskever",
@@ -331,7 +352,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
       "episode_count": 43,
       "revision": "b83674c2f1ea534fef65755dc4a227269e816754b29d4a309adafe66da63f594",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-21T08:00:00Z"
     },
     {
       "id": "jakob-ingebrigtsen",
@@ -342,7 +364,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/jakob-ingebrigtsen.json",
       "episode_count": 30,
       "revision": "bd1a1585037f44b574869a4e4e35f9bdd6b4f1d9880d5f2129208b5d3cf66bcf",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-10-02T06:45:00Z"
     },
     {
       "id": "jeff-dean",
@@ -353,7 +376,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/jeff-dean.json",
       "episode_count": 31,
       "revision": "bba20693b19ae80f2f67c36008566d9776609712d96e491e563a2d17c938141c",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-18T07:55:18Z"
     },
     {
       "id": "jensen-huang",
@@ -367,7 +391,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
       "revision": "c18bf67d55bc324a9f48290cae43842537ebc0173efeab7b3b9eac08f7832552",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-20T10:45:00Z"
     },
     {
       "id": "jim-keller",
@@ -378,7 +403,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/jim-keller.json",
       "episode_count": 13,
       "revision": "4d51c2ae885822ecffc835641ef55ae81a3482f4c78408cb7ff99a3e1cd6fc56",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2025-09-22T14:02:06Z"
     },
     {
       "id": "john-carmack",
@@ -389,7 +415,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/john-carmack.json",
       "episode_count": 69,
       "revision": "84db3f85446e6a330a3f350e228fa87612484edb3a124f201e9033ee4730ab93",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-17T20:37:00Z"
     },
     {
       "id": "josh-kerr",
@@ -400,7 +427,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/josh-kerr.json",
       "episode_count": 63,
       "revision": "1bf45f61c65d562eea5bf612318723caf0a04cb25517e200ab55a7e45bfde029",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-13T20:00:00Z"
     },
     {
       "id": "julia-louis-dreyfus",
@@ -411,7 +439,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/julia-louis-dreyfus.json",
       "episode_count": 6,
       "revision": "e700f9e3da744c0c188593a5fe4b07e89d498d09e0de1eba75b3ad76bff8528e",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2025-07-09T10:00:00Z"
     },
     {
       "id": "leonardo-de-moura",
@@ -422,7 +451,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/leonardo-de-moura.json",
       "episode_count": 6,
       "revision": "aac47fa0626c52a0e496b18ac4dd663d0a78f0590099b7461c4c319b9a909ef1",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-07T08:51:45Z"
     },
     {
       "id": "lisa-su",
@@ -436,7 +466,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/lisa-su.json",
       "episode_count": 36,
       "revision": "3211c86ac8b2713b1d01ba1efcea07a59c6d2f7d70e7461a50c19de9bd844638",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-21T00:40:52Z"
     },
     {
       "id": "mark-zuckerberg",
@@ -447,7 +478,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
       "episode_count": 49,
       "revision": "565bc983c0310aafb371ed4be18bb794092971a36d2ae079927e1c145f0fe949",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-20T13:37:00Z"
     },
     {
       "id": "mitchell-hashimoto",
@@ -458,7 +490,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/mitchell-hashimoto.json",
       "episode_count": 41,
       "revision": "6124499c241f5edf330574b0df54e5118bdeea5c6d849c58d9c8424bd2d674c8",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-14T11:00:00Z"
     },
     {
       "id": "noam-shazeer",
@@ -469,7 +502,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/noam-shazeer.json",
       "episode_count": 51,
       "revision": "5a8a49c685f5d9e2db48d85c9995f7dc8a148172910297bf9fccea7c8492287a",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-09-07T23:30:00Z"
     },
     {
       "id": "palmer-luckey",
@@ -484,7 +518,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/palmer-luckey.json",
       "episode_count": 66,
       "revision": "d5b9de7418cb4fa19f7b2d8b845b74cc8e5916ec0e9095e10b44de10241f5c12",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-16T22:33:59Z"
     },
     {
       "id": "pete-holmes",
@@ -495,7 +530,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/pete-holmes.json",
       "episode_count": 17,
       "revision": "f17318fabde8ed6313ba07b0158474c9abe03166d105228ecd13782e52eeff58",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-10T15:15:00Z"
     },
     {
       "id": "peter-steinberger",
@@ -509,7 +545,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/peter-steinberger.json",
       "episode_count": 40,
       "revision": "b3d44471dfa2e0581df9c7c4deeb14675917d0fa287eff0a0f84f30ceed56a0a",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-09-29T21:29:57Z"
     },
     {
       "id": "rob-pike",
@@ -520,7 +557,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/rob-pike.json",
       "episode_count": 6,
       "revision": "5c72630da821e52d5e02b39dd9e2be98a7d6a61f161e931a78181a961f53b7b9",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-03-19T10:48:05Z"
     },
     {
       "id": "russ-cox",
@@ -531,7 +569,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/russ-cox.json",
       "episode_count": 6,
       "revision": "3358c868bba79e26dff1836db9f60635fdb3ee6daa159210652fd78cc3780d7c",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2025-12-02T20:30:27Z"
     },
     {
       "id": "ryan-montgomery",
@@ -542,7 +581,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/ryan-montgomery.json",
       "episode_count": 9,
       "revision": "66f37b6520f29c6e3042d461b45abb8432cdb02160ad98b7e9ebc59a69586935",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-11-26T06:00:00Z"
     },
     {
       "id": "sean-parent",
@@ -555,7 +595,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/sean-parent.json",
       "episode_count": 20,
       "revision": "cf259a489451f370af5e24d66d09dc0051047fa8c51317af7aef8c6fed71b2e2",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2025-12-05T13:00:00Z"
     },
     {
       "id": "simon-willison",
@@ -566,7 +607,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/simon-willison.json",
       "episode_count": 45,
       "revision": "fe9d0faa877717989b3beb2827b15c077b0975bb5aa101d24948c8ed411d81a4",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-18T12:00:00Z"
     },
     {
       "id": "stavros-halkias",
@@ -586,7 +628,8 @@
           "id": "podcastindex-5874430",
           "title": "Stavvy's World"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-21T11:00:00Z"
     },
     {
       "id": "steve-yegge",
@@ -597,7 +640,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/steve-yegge.json",
       "episode_count": 46,
       "revision": "df77174dfd5c0ed3bf30e00d41a40ae5ae1948f6cb2d8b36532983708f649369",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-19T17:59:54Z"
     },
     {
       "id": "sundar-pichai",
@@ -608,7 +652,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/sundar-pichai.json",
       "episode_count": 46,
       "revision": "a1302c9bde5dd562f37e6fa6538ff93e0e5ff3278e122de85762c1bdd01a6e2e",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-12-20T03:34:27Z"
     },
     {
       "id": "ta-nehisi-coates",
@@ -619,7 +664,8 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/ta-nehisi-coates.json",
       "episode_count": 20,
       "revision": "4f676dd086e199468aabaf5699f2168802dda24f43e1335985ca74053bc98ac0",
-      "handle_entity_id": null
+      "handle_entity_id": null,
+      "latest_episode_pub_date": "2026-10-29T12:51:11Z"
     },
     {
       "id": "yann-lecun",
@@ -636,7 +682,8 @@
           "id": "podcastindex-2654827",
           "title": "Informatique et sciences numériques (2015-2016) - Yann LeCun"
         }
-      ]
+      ],
+      "latest_episode_pub_date": "2026-12-21T04:56:04Z"
     }
   ]
 }

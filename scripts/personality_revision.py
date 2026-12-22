@@ -2,8 +2,27 @@
 
 import hashlib
 import json
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+
+
+def latest_episode_pub_date(feed: dict[str, Any]) -> str | None:
+    """Use original episode publication dates, never discovery/update dates."""
+    latest = None
+    latest_time = float("-inf")
+    for episode in feed.get("episodes", []):
+        value = episode.get("pub_date")
+        if not isinstance(value, str):
+            continue
+        try:
+            date = datetime.fromisoformat(value.replace("Z", "+00:00"))
+            moment = date.replace(tzinfo=date.tzinfo or timezone.utc).timestamp()
+        except (ValueError, OverflowError):
+            continue
+        if moment > latest_time:
+            latest, latest_time = value, moment
+    return latest
 
 
 def stamp_feed_revision(feed: dict[str, Any], index: dict[str, Any] | None = None) -> str:
@@ -16,6 +35,7 @@ def stamp_feed_revision(feed: dict[str, Any], index: dict[str, Any] | None = Non
         for person in index.get("personalities", []):
             if person.get("id") == feed.get("id"):
                 person["revision"] = revision
+                person["latest_episode_pub_date"] = latest_episode_pub_date(feed)
     return revision
 
 

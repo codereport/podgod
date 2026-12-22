@@ -15,6 +15,15 @@ corrections that do not change the episode count; `updatedAt` and the revision
 field itself are excluded. Existing clients can continue reading the same
 `/data/v1/` URLs.
 
+Index entries also include optional `latest_episode_pub_date` metadata: the
+latest valid original publication date in the published personality feed, or
+`null` when no dated episode exists. This is separate from catalog `updatedAt`
+and episode discovery dates. Clients can sort discovery views without fetching
+every feed. Index storage order remains unchanged. Website snapshots carry the
+same optional field and older snapshots remain supported.
+Publish the updated website snapshot validator before deploying a producer that
+emits this field, since older publication jobs reject unknown card fields.
+
 Discovery, profile edits, title edits and artwork generation maintain these
 revisions. After editing public feed JSON by hand, refresh the revisions without
 running discovery:
