@@ -118,7 +118,8 @@ jobs:
             scripts/art-credits.json \
             data/v1/personalities.json \
             "data/v1/personalities/$PERSONALITY_ID.json" \
-            "data/v1/personalities/art/$PERSONALITY_ID.png"
+            "data/v1/personalities/art/$PERSONALITY_ID.png" \
+            data/v1/personalities/art/webp-v1/
           git diff --cached --quiet && {
             echo "Creation produced no committable changes" >&2
             exit 1

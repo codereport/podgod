@@ -46,8 +46,10 @@ from typing import Any
 
 if __package__:
     from .personality_revision import stamp_feed_revision
+    from .personality_artwork import write_artwork_variants
 else:
     from personality_revision import stamp_feed_revision
+    from personality_artwork import write_artwork_variants
 
 import requests
 
@@ -506,6 +508,7 @@ def process_person(
         ART_DIR.mkdir(parents=True, exist_ok=True)
         out_path = ART_DIR / f"{pid}.png"
         art.save(out_path, "PNG")
+        write_artwork_variants(out_path)
         result["status"] = "ok"
         result["path"] = str(out_path.relative_to(REPO_ROOT))
         result["credit"] = credit

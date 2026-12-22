@@ -35,6 +35,7 @@ class UploadedPersonalityArtTests(unittest.TestCase):
             self.assertEqual(result["status"], "ok")
             self.assertEqual(result["credit"]["source"], "admin_upload")
             self.assertTrue((art_directory / "example-person.png").is_file())
+            self.assertEqual(len(list((art_directory / "webp-v1").glob("*.webp"))), 3)
             self.assertFalse((cache_directory / "example-person.src").exists())
             self.assertTrue(upload.is_file())
 

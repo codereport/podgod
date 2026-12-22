@@ -9,18 +9,21 @@ test('the homepage loads one static curated snapshot and makes no per-person fee
   const requests = [];
   const nodes = [];
   const element = tag => {
-    const node = {tag, children: [], setAttribute() {}, addEventListener() {},
+    const node = {tag, children: [], dataset: {}, listeners: {}, setAttribute() {},
+      addEventListener(type, listener) { this.listeners[type] = listener; },
+      removeAttribute(name) { delete this[name]; },
       append(...children) {this.children.push(...children);},
       replaceChildren(...children) {this.children = children;}};
     nodes.push(node); return node;
   };
   const grid = element('grid');
   await vm.runInNewContext(script, {
+    PodGodArtwork: require('../artwork.js'),
     document: {getElementById: () => grid, createElement: element}, console,
     fetch: async url => {
       requests.push(url);
       return {ok: true, json: async () => ({version: 1, personalities: [{
-        id: 'ada', name: 'Ada', artwork_url: '/data/v1/personalities/art/ada.png?v=abc',
+        id: 'ada', name: 'Ada', artwork_url: 'https://podgod.ca/data/v1/personalities/art/ada.png?v=1234abcd',
         feed_url: '/data/v1/personalities/ada.json',
         episodes: [{title: 'Approved interview', podcast_title: 'Interviews', language: 'en',
           pub_date: '2026-10-31', episode_url: 'https://podcast.test/episode'}],
@@ -30,7 +33,13 @@ test('the homepage loads one static curated snapshot and makes no per-person fee
   assert.deepEqual(requests, ['/website-data/personalities.json']);
   assert.equal(grid.children.length, 1);
   assert.ok(nodes.some(node => node.textContent === 'Approved interview'));
-  assert.ok(nodes.some(node => node.tag === 'img' && node.src === '/data/v1/personalities/art/ada.png?v=abc'));
+  const cover = nodes.find(node => node.tag === 'img' && node.alt === 'Ada');
+  assert.equal(cover.src, 'https://podgod.ca/data/v1/personalities/art/webp-v1/ada-1234abcd-512.webp');
+  assert.match(cover.srcset, /ada-1234abcd-1024.webp 1024w/);
+  assert.ok(cover.sizes.includes('320px'));
+  cover.listeners.error();
+  assert.equal(cover.src, 'https://podgod.ca/data/v1/personalities/art/ada.png?v=1234abcd');
+  assert.equal(cover.srcset, undefined);
 });
 
 test('the published website snapshot contains only public card fields', () => {

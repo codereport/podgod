@@ -70,7 +70,8 @@ function initializeCarousel(root) {
       clone.querySelectorAll('a').forEach(link => link.tabIndex = -1);
       if (root.dataset.carouselImageFallback) {
         clone.querySelectorAll('img').forEach(image => image.addEventListener('error', () => {
-          image.src = root.dataset.carouselImageFallback;
+          image.removeAttribute('srcset');
+          image.src = image.dataset.originalArtwork || root.dataset.carouselImageFallback;
         }, { once: true }));
       }
       track.append(clone);

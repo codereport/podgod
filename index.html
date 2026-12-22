@@ -746,7 +746,8 @@
     </footer>
   </div>
 
-  <script src="/screenshots/carousel.js?v=2" defer></script>
+  <script src="/screenshots/carousel.js?v=3" defer></script>
+  <script src="/artwork.js?v=1"></script>
   <script>
     const grid = document.getElementById('personality-grid');
     function element(tag, className, text) {
@@ -799,14 +800,19 @@
 
       const art = element('div', 'personality-art');
       const image = document.createElement('img');
-      image.src = personality.artwork_url || feed.artwork_url || '/player-icon-borderless.png';
+      const originalArtwork = personality.artwork_url || feed.artwork_url || '/player-icon-borderless.png';
+      image.dataset.originalArtwork = originalArtwork;
+      image.src = PodGodArtwork.artworkUrl(originalArtwork, 512);
+      image.srcset = PodGodArtwork.artworkSrcSet(originalArtwork);
+      image.sizes = '(max-width: 1000px) 260px, (max-width: 1231px) 26vw, 320px';
       image.alt = personality.name;
       image.width = 600;
       image.height = 600;
       image.loading = index < 4 ? 'eager' : 'lazy';
       image.decoding = 'async';
       image.addEventListener('error', () => {
-        image.src = '/player-icon-borderless.png';
+        image.removeAttribute('srcset');
+        image.src = originalArtwork;
       }, { once: true });
       art.append(image);
 

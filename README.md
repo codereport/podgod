@@ -23,6 +23,39 @@ running discovery:
 python scripts/personality_revision.py
 ```
 
+## Personality artwork
+
+`artwork_url` remains the full-size, 3000 × 3000 PNG master. Existing feed
+consumers and links to original artwork remain compatible. For PodGod-hosted
+masters with a version parameter, clients can request precomputed WebP copies:
+
+```text
+Master: https://podgod.ca/data/v1/personalities/art/<id>.png?v=<revision>
+Copy:   https://podgod.ca/data/v1/personalities/art/webp-v1/<id>-<revision>-<size>.webp
+```
+
+`revision` is the existing eight-character lowercase hex artwork revision;
+`size` is 256, 512, or 1024. These are square, RGB WebP files encoded at quality
+82, method 6, resized with Lanczos. The website uses responsive sources; small
+thumbnails use 256 pixels and larger displays use 512 or 1024. External artwork
+and masters without a recognized revision must keep their original URL.
+
+Artwork generation creates all three copies before updating feed references.
+The creation, edit, and replacement workflows commit the copies with the master.
+Keep copies of earlier revisions available for cached catalogs. If the encoding
+recipe changes, introduce a new recipe directory instead of overwriting cached
+variants. Publish these static files before deploying clients that select them.
+
+Backfill existing masters without changing portraits, credits, or feeds:
+
+```bash
+python scripts/personality_artwork.py
+python scripts/personality_artwork.py --check
+```
+
+Only Pillow with WebP support is needed for this command. It does not download
+photos or run background removal. `artwork.js` provides browser URL selection.
+
 ## Discovery diagnostics
 
 Daily updates and personality creation/history searches retain successful
