@@ -4,8 +4,25 @@
   "name": "Yann LeCun",
   "title": "Executive Chairman of AMI Labs",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "episodes": [
+    {
+      "guid": "8b939106-bd43-11f1-a6c7-5be21225aa03",
+      "title": "What Is Yann LeCun Cooking? JEPA Explained Simply",
+      "podcast_title": "bycloud",
+      "description": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/bycloud",
+      "audio_url": "https://traffic.megaphone.fm/HD2694778645.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/PodcastContent211/v4/3a/83/bd/3a83bd56-8bf5-05dc-1c38-29ef65c368b8/AIS_15426017319703117402.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/ce/6a/7fce6a8d-a6b2-4074-1b60-8b4a8a9ff54d/mza_10392899266061293025.jpg/600x600bb.jpg",
+      "collection_id": 6821751596,
+      "duration": 1655,
+      "pub_date": "2026-12-22T04:30:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/what-is-yann-lecun-cooking-jepa-explained-simply/id6821751596?i=1000795829246&uo=4",
+      "language": "en",
+      "itunes_id": 1000795829246,
+      "added_at": "2026-12-02T01:13:30.333440Z"
+    },
     {
       "guid": "2bdb6ec2-fcfa-11f1-8cb7-3fbd66111b2b",
       "title": "Yann LeCun and the Self‑Supervised Learning Revolution — AI Pioneers Redefining Machine Vision",
@@ -56,23 +73,6 @@
       "language": "en",
       "itunes_id": 1000808564682,
       "added_at": "2026-12-21T14:00:43.434093Z"
-    },
-    {
-      "guid": "8b939106-bd43-11f1-a6c7-5be21225aa03",
-      "title": "What Is Yann LeCun Cooking? JEPA Explained Simply",
-      "podcast_title": "bycloud",
-      "description": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/bycloud",
-      "audio_url": "https://traffic.megaphone.fm/HD2694778645.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c3/4e/ab/c34eab51-ee60-ed87-27e8-f988fc6bf1ec/mza_368426196663533553.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/ce/6a/7fce6a8d-a6b2-4074-1b60-8b4a8a9ff54d/mza_10392899266061293025.jpg/600x600bb.jpg",
-      "collection_id": 6821751596,
-      "duration": 1655,
-      "pub_date": "2026-12-17T21:37:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/what-is-yann-lecun-cooking-jepa-explained-simply/id6821751596?i=1000795829246&uo=4",
-      "language": "en",
-      "itunes_id": 1000795829246,
-      "added_at": "2026-12-02T01:13:30.333440Z"
     },
     {
       "guid": "01a24143-cbcf-7de9-b6b3-b56430caa4d7",
@@ -1197,5 +1197,5 @@
       "title": "Informatique et sciences numériques (2015-2016) - Yann LeCun"
     }
   ],
-  "revision": "c3c10fb8668990ca9d3a4587cd89601a4b863d203cb4c0066e917c489f702a39"
+  "revision": "4755d7d8b11f92a6d22cb9c7abda5eb25c94ed8a30a6609d688767046dcef4cb"
 }

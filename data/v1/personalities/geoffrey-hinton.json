@@ -4,8 +4,42 @@
   "name": "Geoffrey Hinton",
   "title": "Godfather of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "episodes": [
+    {
+      "guid": "7ec62c52-fd3c-11f1-bd01-a70932e59202",
+      "title": "Geoffrey Hinton, Backpropagation, GPU Acceleration, and the Quiet Revolution of AI Pioneers",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "Explore Geoffrey Hinton's foundational work on backpropagation, his navigation of early hardware limits, and how GPUs turned theory into the deep learning engine we use today. This episode traces his collaborations with Rumelhart and Williams, the evolution from toy datasets to ImageNet victories, and ongoing debates around interpretability and safety.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN1932142759.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/04/66/09/04660961-bbff-d992-d4bc-c294ade89d7a/mza_10652980544742200748.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 961,
+      "pub_date": "2026-12-21T12:50:52Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/geoffrey-hinton-backpropagation-gpu-acceleration-and/id6845368268?i=1000808674438&uo=4",
+      "language": "en",
+      "itunes_id": 1000808674438,
+      "added_at": "2026-12-22T14:00:44.628410Z"
+    },
+    {
+      "guid": "de8873de-fca1-11f1-baef-b3c1d6027f38",
+      "title": "Geoffrey Hinton and the Rise of Boltzmann Machines — AI Pioneers in Energy-Based Neural Network Design",
+      "podcast_title": "The AI Pioneers Podcast: Artificial Intelligence Leaders, Pioneering Companies, Machine Learning Experts, and the Innovators",
+      "description": "This episode delves into Geoffrey Hinton's pioneering work on Boltzmann machines and their evolution into Restricted Boltzmann Machines and Deep Belief Networks. It explores how these energy‑based models shaped unsupervised learning and laid foundations for modern deep learning, including practical training breakthroughs and cultural impacts.\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/the-ai-pioneers-podcast",
+      "audio_url": "https://traffic.megaphone.fm/ILQNN3299995510.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3d/a3/98/3da3986e-43e1-0ad6-0b4f-0b70da45546f/mza_13591461651967135656.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/6d/b7/f0/6db7f09e-1380-c29f-125b-3f2d71058cc2/mza_6696083074041876780.png/600x600bb.jpg",
+      "collection_id": 6845368268,
+      "duration": 838,
+      "pub_date": "2026-12-20T18:24:01Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/geoffrey-hinton-and-the-rise-of-boltzmann/id6845368268?i=1000808544998&uo=4",
+      "language": "en",
+      "itunes_id": 1000808544998,
+      "added_at": "2026-12-22T14:00:44.628410Z"
+    },
     {
       "guid": "1704c9bc-fc64-11f1-8ae2-1b5c4a2f201c",
       "title": "Geoffrey Hinton and the Neural Network Revolution — From Backpropagation to Deep Belief Networks, an AI Pioneers Legacy",
@@ -1007,5 +1041,5 @@
       "language": "en"
     }
   ],
-  "revision": "4fec22149e8126cc756d3d83e4c1bc34689da6511d45c5f9813dedb98ad02f50"
+  "revision": "83264495ce86959bc1031147821d318c713e5801bdf9bad8d7e54ca6f0b609ed"
 }

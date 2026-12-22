@@ -4,8 +4,24 @@
   "name": "Palmer Luckey",
   "title": "Founder of Anduril & Oculus",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "episodes": [
+    {
+      "guid": "9ddd5670-fb29-11f1-a13f-ff96f287846e",
+      "title": "Palmer Luckey, Founder of Anduril Defense Industry Disruptor - President Speaker Series (2024)",
+      "podcast_title": "Billionaire Talks",
+      "description": "<p>Palmer Luckey, a Hawaiian-shirt wearing, inventor, innovator and polarizing entrepreneur has been promising to disrupt the US defense industry. In 2017 Palmer Luckey, designer of the Oculus Rift virtual reality head-mounted display, founded Anduril Industries, a autonomous weapons startup, to radically transform the defense capabilities of the United States and its allies by fusing artificial intelligence with the latest hardware advancements. At Anduril Palmer integrates a consumer technology business model with mission-driven objectives, enabling rapid product development and deployment, setting the company apart from other players in the defense industry. The company’s software so unique that it is being used across multiple branches of the U.S. military and in both the Russia-Ukraine War and Israel-Hamas War.<br><br>His deep interest in defense technology was driven by his time at the University of Southern California Institute for Creative Technologies Mixed Reality Lab, where he built hardware used to research immersive treatment for US military veterans with post-traumatic stress disorder. He continued to support various military applications of virtual reality during his time at Oculus, informing his belief that radical modernization of US military technology is a prerequisite for preserving our way of life.<br><br>Palmer began attending Golden West College and Long Beach City College at the age of 14 and studied at California State University, Long Beach, before leaving the scho<br><br>Originally presented by Pepperdine University.</p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
+      "feed_url": "https://feeds.megaphone.fm/greatest-business-money-talks",
+      "audio_url": "https://traffic.megaphone.fm/ATAAA2130317117.mp3",
+      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/9ddd5670-fb29-11f1-a13f-ff96f287846e/image/5a6d2b3b3d5b1b57e2729e53034c38e2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/b77e2e06-f809-11f1-ac8d-9ba9e5e73e65/image/0cf30dfdc029db95bc84f58550466739.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "duration": 3932,
+      "pub_date": "2026-12-21T11:06:42Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 64967586569,
+      "added_at": "2026-12-22T14:00:44.628410Z"
+    },
     {
       "guid": "aaa11e17-a094-4c53-bfdd-b522017114ec",
       "title": "Anduril Founder Palmer Luckey Talks Countering Chinese Influence",
@@ -1132,5 +1148,5 @@
       "language": "en"
     }
   ],
-  "revision": "d5b9de7418cb4fa19f7b2d8b845b74cc8e5916ec0e9095e10b44de10241f5c12"
+  "revision": "b37cb826a767830289ad343091f344cd372bdaaa3d865f77771ab276f7d6be28"
 }

@@ -4,8 +4,24 @@
   "name": "Hasan Piker",
   "title": "Political commentator and streamer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "episodes": [
+    {
+      "guid": "46488054-fd60-11f1-8e50-7322eac2a546",
+      "title": "A Very Special Fear& Christmas | Fear& (2026)",
+      "podcast_title": "Fear&",
+      "description": "Pull up a chair it's time to open presents, we got you something but you'll have to come pick it up because we can't find the stamps\n\nThey can't harm you, if they can't find you! Use code fear at the link below and get 60% off an annual plan: https://incogni.com/fear \n\nSpend less time searching and more time with the people who matter most. Head to https://zocdoc.com/fear to find and book the care you need. #sponsored\n\n\nLearn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/QCD3550222091",
+      "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/433/claritaspod.com/measure/traffic.megaphone.fm/QCD3391703142.mp3",
+      "artwork_url": "https://megaphone.imgix.net/podcasts/30ed2f4e-54dd-11ef-ba13-9fdd3ef43b1c/image/58ee851ae035103237cd3bb54b2e9464.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/30ed2f4e-54dd-11ef-ba13-9fdd3ef43b1c/image/58ee851ae035103237cd3bb54b2e9464.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "duration": 4126,
+      "pub_date": "2026-12-21T17:02:00Z",
+      "episode_url": null,
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-5601816",
+      "added_at": "2026-12-22T14:00:44.628410Z"
+    },
     {
       "guid": "3214002a-c11f-48b9-9c8c-69d4813bc30b",
       "title": "12-21-26 Morning Rush - Trump's New Plan To Steal The Midterms & Joe Rogan's Hasan Piker Attack Backfires!",
@@ -1671,23 +1687,6 @@
       "language": "en",
       "itunes_id": 1000785575058,
       "added_at": "2026-08-25T14:36:30.597371Z"
-    },
-    {
-      "guid": "https://api.spreaker.com/episode/74608356",
-      "title": "Pt 2 Candace Owens VS Andrew Wilson, Islam, Hasan Piker, Evolution, Kant & Thomism & Death, LSD CULTS",
-      "podcast_title": "Jay'sAnalysis",
-      "description": "Superchats at any time here: https://streamlabs.com/jaydyer/tip Join this channel to get access to perks: https://www.youtube.com/channel/UCnt7Iy8GlmdPwy_Tzyx93bA/join Philosophy Course is here: https://marketplace.autonomyagora.com/philosophy101 Set up recurring Choq subscription with the discount code JAY60LIFE for 60% off now https://choq.com Subscribe to my site here: https://jaysanalysis.com/membership-account/membership-levels/ Music by Dr Evo the Producer, Jay Dyer and Amid the Ruins 1453 https://www.youtube.com/@amidtheruinsOVERHAUL Join this channel to get access to perks: https://www.youtube.com/channel/UCnt7Iy8GlmdPwy_Tzyx93bA/join\n\nBecome a supporter of this podcast: https://www.spreaker.com/podcast/jay-sanalysis--1423846/support.",
-      "feed_url": "https://www.spreaker.com/show/1423846/episodes/feed",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/74608356/my_movie_2.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/90/3c/34903c26-95db-3ad4-342f-35ccb69561e8/mza_15254669116934791668.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/34/90/3c/34903c26-95db-3ad4-342f-35ccb69561e8/mza_15254669116934791668.jpg/600x600bb.jpg",
-      "collection_id": 959495150,
-      "duration": 8412,
-      "pub_date": "2026-08-24T00:45:39Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/pt-2-candace-owens-vs-andrew-wilson-islam-hasan-piker/id959495150?i=1000785374806&uo=4",
-      "language": "en",
-      "itunes_id": 1000785374806,
-      "added_at": "2026-08-24T14:33:41.014081Z"
     }
   ],
   "hosted_podcasts": [
@@ -1696,5 +1695,5 @@
       "title": "Fear&"
     }
   ],
-  "revision": "3bad7906e40a122feda964a03acc7e38a9356624a03f678da8b8482a2d448aa7"
+  "revision": "a69ae0a6f84ecea38b68fa0bc626210dfe092fe7ea2ee6f65b69de0bb05e7d26"
 }
