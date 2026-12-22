@@ -1,12 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T14:08:17.778Z",
+  "updatedAt": "2026-12-22T14:06:58.875Z",
   "personalities": [
     {
       "id": "andreas-kling",
       "name": "Andreas Kling",
       "title": "SerenityOS and Ladybird creator",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andreas-kling.png?v=e56b4bb7",
+      "latest_episode_pub_date": "2026-03-13T21:05:00Z",
       "episodes": [
         {
           "title": "Ladybird Browser Is In For A Rusty Future | Andreas Kling",
@@ -26,14 +27,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/95/3c/0a/953c0a41-0740-16ef-a95a-7790c936d06a/mza_7310709930937832253.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-03-13T21:05:00Z"
+      ]
     },
     {
       "id": "andrei-alexandrescu",
       "name": "Andrei Alexandrescu",
       "title": "Computer scientist and author",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrei-alexandrescu.png?v=e729cc5d",
+      "latest_episode_pub_date": "2022-03-18T13:00:00Z",
       "episodes": [
         {
           "title": "Episode 69: Special Guest Andrei Alexandrescu (Part 2)",
@@ -53,14 +54,14 @@
           "language": "en",
           "podcast_artwork_url": "https://storage.buzzsprout.com/69bxa002sazai6fq21aswycjmwvu?.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2022-03-18T13:00:00Z"
+      ]
     },
     {
       "id": "andrej-karpathy",
       "name": "Andrej Karpathy",
       "title": "AI researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
+      "latest_episode_pub_date": "2026-11-13T19:30:00Z",
       "episodes": [
         {
           "title": "Let's build GPT: from scratch, in code, spelled out.",
@@ -80,14 +81,14 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ],
-      "latest_episode_pub_date": "2026-11-13T19:30:00Z"
+      ]
     },
     {
       "id": "bernard-jackman",
       "name": "Bernard Jackman",
       "title": "Rugby analyst and former player",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/bernard-jackman.png?v=4e4f5b3c",
+      "latest_episode_pub_date": "2026-09-03T05:00:00Z",
       "episodes": [
         {
           "title": "What French Rugby Is Getting So Right ft. Bernard Jackman",
@@ -107,14 +108,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/38/54/d5/3854d5c2-a5f4-d1c7-823c-356bfb232728/mza_3690417542808174607.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-09-03T05:00:00Z"
+      ]
     },
     {
       "id": "blindboy-david-chambers",
       "name": "Blindboy (David Chambers)",
       "title": "Satirist and musician",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
+      "latest_episode_pub_date": "2026-12-16T00:27:10Z",
       "episodes": [
         {
           "title": "How to tell Children that the baby Jesus is another word for the Sun",
@@ -134,14 +135,14 @@
           "language": "en",
           "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-16T00:27:10Z"
+      ]
     },
     {
       "id": "boris-cherny",
       "name": "Boris Cherny",
       "title": "Creator of Claude Code",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
+      "latest_episode_pub_date": "2026-12-20T22:41:25Z",
       "episodes": [
         {
           "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
@@ -161,14 +162,14 @@
           "language": "en",
           "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42791212/42791212-1738703611710-04aae1e723303.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-20T22:41:25Z"
+      ]
     },
     {
       "id": "bryan-cantrill",
       "name": "Bryan Cantrill",
       "title": "Oxide CTO and software engineer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/bryan-cantrill.png?v=a8355a27",
+      "latest_episode_pub_date": "2026-12-17T15:00:00Z",
       "episodes": [
         {
           "title": "Worldwide Oxide",
@@ -188,14 +189,14 @@
           "language": "en",
           "podcast_artwork_url": "https://img.transistorcdn.com/UtYPOoynx5qRUFIf_OA3ANFHiVD8uqC9CN7hxFyGk3U/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80OGI3/NjA5NWY4Yjc4NzE0/ZGI5ZmMzZmY4MjFi/YThiYy5wbmc.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-17T15:00:00Z"
+      ]
     },
     {
       "id": "chris-lattner",
       "name": "Chris Lattner",
       "title": "Clang, LLVM, MLIR, Swift & Mojo creator",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/chris-lattner.png?v=99a4b33f",
+      "latest_episode_pub_date": "2026-11-16T12:00:00Z",
       "episodes": [
         {
           "title": "The AI Coding Revolution Has a Dirty Secret",
@@ -215,14 +216,14 @@
           "language": "en",
           "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/39877156/39877156-1701361251890-4052e839c628f.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-11-16T12:00:00Z"
+      ]
     },
     {
       "id": "cole-hocker",
       "name": "Cole Hocker",
       "title": "Olympic 1500m champion",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/cole-hocker.png?v=b835672c",
+      "latest_episode_pub_date": "2026-03-10T15:17:12Z",
       "episodes": [
         {
           "title": "Leveling Up and Remaining There with Cole Hocker",
@@ -242,14 +243,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/5d/39/1e/5d391e5b-a91c-d893-0c6b-043cd70b6c7b/mza_4170689982978637299.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-03-10T15:17:12Z"
+      ]
     },
     {
       "id": "cory-doctorow",
       "name": "Cory Doctorow",
       "title": "Author and technology activist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/cory-doctorow.png?v=61a18f3c",
+      "latest_episode_pub_date": "2026-12-13T20:23:46Z",
       "episodes": [
         {
           "title": "Daddy-Daughter Podcast, 2026 Edition",
@@ -269,14 +270,14 @@
           "language": "en",
           "podcast_artwork_url": "http://craphound.com/images/Craphound300.png"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-13T20:23:46Z"
+      ]
     },
     {
       "id": "courtney-dauwalter",
       "name": "Courtney Dauwalter",
       "title": "Ultramarathon champion",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/courtney-dauwalter.png?v=63b0eb12",
+      "latest_episode_pub_date": "2026-12-15T15:51:00Z",
       "episodes": [
         {
           "title": "Rest Day | Courtney Dauwalter Interview, Tara Dower's PCT FKT, Brand Moves, & Trail Running Gift Guide",
@@ -296,14 +297,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/5e/79/ac/5e79ac7f-d59b-91bd-2425-2e7706c7717a/mza_1027828888206848333.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-15T15:51:00Z"
+      ]
     },
     {
       "id": "david-heinemeier-hansson",
       "name": "David Heinemeier Hansson",
       "title": "Software developer and entrepreneur",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
+      "latest_episode_pub_date": "2026-12-20T09:30:00Z",
       "episodes": [
         {
           "title": "Is Linux the perfect operating system? - Omarchy interview with DHH",
@@ -323,14 +324,14 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/8b16cd38-6d85-11f0-a2d7-db4a5e80dc7f/image/77960282b487ee9819b36c32bb3dc109.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-20T09:30:00Z"
+      ]
     },
     {
       "id": "demis-hassabis",
       "name": "Demis Hassabis",
       "title": "DeepMind CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/demis-hassabis.png?v=f00daefa",
+      "latest_episode_pub_date": "2026-12-12T17:08:34Z",
       "episodes": [
         {
           "title": "Demis Hassabis On AGI, Advice For Indian Engineers, AI In Gaming and More",
@@ -350,14 +351,14 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ededf7a4-cdb7-11f1-8fdd-3fa6bf980c48/image/9d8e4fb84aa09c3b4660290dcf1db089.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-12T17:08:34Z"
+      ]
     },
     {
       "id": "elon-musk",
       "name": "Elon Musk",
       "title": "Tesla & SpaceX CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
+      "latest_episode_pub_date": "2026-12-07T01:30:00Z",
       "episodes": [
         {
           "title": "Elon Musk, The Singularity, & Exposing Fraud",
@@ -377,15 +378,24 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/59/43/83/594383f4-02e0-871f-8660-17f5ab5a2489/mza_5516423827733320501.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-07T01:30:00Z"
+      ]
     },
     {
       "id": "ezra-klein",
       "name": "Ezra Klein",
       "title": "Journalist and podcast host",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
+      "latest_episode_pub_date": "2026-12-22T10:00:00Z",
       "episodes": [
+        {
+          "title": "A Philosophy of Attention That Is Changing How I Live",
+          "podcast_title": "The Ezra Klein Show",
+          "episode_url": "https://www.nytimes.com/2026/12/15/opinion/ezra-klein-podcast-meghan-ogieblyn.html",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/ff6fbc17-26b4-4b7f-b4fb-35df91ace98d/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=ff6fbc17-26b4-4b7f-b4fb-35df91ace98d&feed=82FI35Px",
+          "pub_date": "2026-12-22T10:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+        },
         {
           "title": "The Unlikely Coalition and Wild Deals That Beat Netanyahu",
           "podcast_title": "The Ezra Klein Show",
@@ -394,24 +404,15 @@
           "pub_date": "2026-12-16T10:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-        },
-        {
-          "title": "Barack Obama’s Advice to the Incoming Democrats",
-          "podcast_title": "The Ezra Klein Show",
-          "episode_url": "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/4ce29bcc-8cba-45e3-9d28-3149bbcf9de0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=4ce29bcc-8cba-45e3-9d28-3149bbcf9de0&feed=82FI35Px",
-          "pub_date": "2026-12-09T10:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-16T10:00:00Z"
+      ]
     },
     {
       "id": "fei-fei-li",
       "name": "Fei-Fei Li",
       "title": "Godmother of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/fei-fei-li.png?v=cff843d0",
+      "latest_episode_pub_date": "2026-12-03T08:05:00Z",
       "episodes": [
         {
           "title": "The Builders: Fei-Fei Li",
@@ -431,14 +432,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1a/2e/de/1a2ede66-1775-0875-c938-7f77c0e2ea85/mza_10281795707287482764.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-03T08:05:00Z"
+      ]
     },
     {
       "id": "geoffrey-hinton",
       "name": "Geoffrey Hinton",
       "title": "Godfather of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
+      "latest_episode_pub_date": "2026-12-18T12:00:00Z",
       "episodes": [
         {
           "title": "Geoffrey Hinton: the three ways AI could put humanity in danger",
@@ -458,14 +459,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/c2/24/09c224e2-b2fe-5784-2d88-51eeecbd310b/mza_6769889003506547070.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-18T12:00:00Z"
+      ]
     },
     {
       "id": "george-hotz",
       "name": "George Hotz",
       "title": "Software engineer and hacker",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/george-hotz.png?v=f93a4e6c",
+      "latest_episode_pub_date": "2026-03-04T12:30:00Z",
       "episodes": [
         {
           "title": "GDP is fake, electricity is real | George Hotz",
@@ -485,14 +486,14 @@
           "language": "en",
           "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/db05a835f5502971f40db7d4eb015c67.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-03-04T12:30:00Z"
+      ]
     },
     {
       "id": "grant-fisher",
       "name": "Grant Fisher",
       "title": "Olympic distance runner",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/grant-fisher.png?v=6f8afe5e",
+      "latest_episode_pub_date": "2026-12-02T15:43:04Z",
       "episodes": [
         {
           "title": "Grant Fisher: The Road to LA 2028, the Millrose 2 Mile & a Look Back at 2026",
@@ -512,14 +513,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cf/66/3b/cf663be1-f8cb-8133-e49f-7fbfa8ae93da/mza_11431565085743926793.jpeg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-02T15:43:04Z"
+      ]
     },
     {
       "id": "hasan-piker",
       "name": "Hasan Piker",
       "title": "Political commentator and streamer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
+      "latest_episode_pub_date": "2026-12-17T16:00:00Z",
       "episodes": [
         {
           "title": "The Return of FRENEMIES With Hasan Piker and AustinShow! | Just Trish",
@@ -539,14 +540,14 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/30ed2f4e-54dd-11ef-ba13-9fdd3ef43b1c/image/58ee851ae035103237cd3bb54b2e9464.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-17T16:00:00Z"
+      ]
     },
     {
       "id": "herb-sutter",
       "name": "Herb Sutter",
       "title": "Software architect and C++ expert",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/herb-sutter.png?v=8a7a91f1",
+      "latest_episode_pub_date": "2025-10-10T09:00:00Z",
       "episodes": [
         {
           "title": "Reflection and C++26, with Herb Sutter",
@@ -566,14 +567,14 @@
           "language": "en",
           "podcast_artwork_url": "https://softwareengineeringdaily.com/wp-content/uploads/2026/07/sed_logo_2026.png"
         }
-      ],
-      "latest_episode_pub_date": "2025-10-10T09:00:00Z"
+      ]
     },
     {
       "id": "ilya-sutskever",
       "name": "Ilya Sutskever",
       "title": "AI researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
+      "latest_episode_pub_date": "2025-11-26T07:44:46Z",
       "episodes": [
         {
           "title": "Ilya Sutskever on AI: Transitioning from Scaling to Research, Generalization, and the Future of Superintelligence",
@@ -593,14 +594,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/af/6f/48/af6f4828-86a2-d4c3-b998-de2af1fdc8c0/mza_949624848217027907.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2025-11-26T07:44:46Z"
+      ]
     },
     {
       "id": "jakob-ingebrigtsen",
       "name": "Jakob Ingebrigtsen",
       "title": "Olympic 1500m & 5000m champion",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jakob-ingebrigtsen.png?v=a5020ba0",
+      "latest_episode_pub_date": "2026-05-18T06:26:55Z",
       "episodes": [
         {
           "title": "Jakob Ingebrigtsen: Achilles Recovery, the Josh Kerr Rivalry & His Marathon Future",
@@ -620,14 +621,14 @@
           "language": "en",
           "podcast_artwork_url": "https://static.libsyn.com/p/assets/0/6/7/4/06749c59643c2839/theextramilestshow236.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-05-18T06:26:55Z"
+      ]
     },
     {
       "id": "jeff-dean",
       "name": "Jeff Dean",
       "title": "Google senior fellow and researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jeff-dean.png?v=35e65948",
+      "latest_episode_pub_date": "2026-11-09T03:55:51Z",
       "episodes": [
         {
           "title": "Jeff Dean: The 1% Rule for Building in AI",
@@ -647,14 +648,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5c/7d/2a/5c7d2ade-4458-04e8-9838-979d187712ed/mza_16100858243175777898.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-11-09T03:55:51Z"
+      ]
     },
     {
       "id": "jensen-huang",
       "name": "Jensen Huang",
       "title": "NVIDIA CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
+      "latest_episode_pub_date": "2026-12-03T18:07:25Z",
       "episodes": [
         {
           "title": "Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee",
@@ -674,14 +675,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/a5/f7/52a5f739-0ac1-beac-d3ce-0c54f98d0af7/mza_14484496975303419360.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-03T18:07:25Z"
+      ]
     },
     {
       "id": "jim-keller",
       "name": "Jim Keller",
       "title": "Tenstorrent CEO & Microprocessor engineer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jim-keller.png?v=6b64cc89",
+      "latest_episode_pub_date": "2025-05-12T18:16:06Z",
       "episodes": [
         {
           "title": "Tetralogue on the Liquid Sun Revolution- Dr. P.M. Robitaille & Jim Keller, DemystifySci #342",
@@ -701,14 +702,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f9/38/ef/f938efc6-7d78-da25-4689-151bfe79f76f/mza_17969916034422449447.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2025-05-12T18:16:06Z"
+      ]
     },
     {
       "id": "john-carmack",
       "name": "John Carmack",
       "title": "Software engineer and game developer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/john-carmack.png?v=bb8b5faa",
+      "latest_episode_pub_date": "2024-05-02T10:00:00Z",
       "episodes": [
         {
           "title": "Accelerating AGI with John Carmack - Episode 4",
@@ -728,14 +729,14 @@
           "language": "en",
           "podcast_artwork_url": "https://storage.buzzsprout.com/isfpuj5urpppzr66j446nvwfhmhz?.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2024-05-02T10:00:00Z"
+      ]
     },
     {
       "id": "josh-kerr",
       "name": "Josh Kerr",
       "title": "World 1500m champion",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/josh-kerr.png?v=ec4a2138",
+      "latest_episode_pub_date": "2026-12-13T20:00:00Z",
       "episodes": [
         {
           "title": "Josh Kerr on running, records and Elvis",
@@ -755,14 +756,14 @@
           "language": "en",
           "podcast_artwork_url": "https://assets.pippa.io/shows/61ba0e441a8cbeb3393cf13c/1758841002471-a9576d61-36b6-4b4b-9aa8-e495cf468878.jpeg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-13T20:00:00Z"
+      ]
     },
     {
       "id": "julia-louis-dreyfus",
       "name": "Julia Louis Dreyfus",
       "title": "Award winning comedic actress",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/julia-louis-dreyfus.png?v=358daccf",
+      "latest_episode_pub_date": "2025-07-09T10:00:00Z",
       "episodes": [
         {
           "title": "You Need to Fight for Friendship with Julia Louis Dreyfus",
@@ -782,14 +783,14 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/50a6855a-3ab0-11f1-a246-2718e52e0cfd/image/2500423e81801d72f9d9547537690c9b.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ],
-      "latest_episode_pub_date": "2025-07-09T10:00:00Z"
+      ]
     },
     {
       "id": "leonardo-de-moura",
       "name": "Leonardo de Moura",
       "title": "Creator of Lean theorem prover",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/leonardo-de-moura.png?v=d9dbeaaf",
+      "latest_episode_pub_date": "2026-09-30T03:19:37Z",
       "episodes": [
         {
           "title": "Who Checks a Proof No Human Can Read? — Leo de Moura",
@@ -809,14 +810,14 @@
           "language": "en",
           "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43890660/43890660-1750171258338-d13681b2f534f.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-09-30T03:19:37Z"
+      ]
     },
     {
       "id": "lisa-su",
       "name": "Lisa Su",
       "title": "AMD CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
+      "latest_episode_pub_date": "2026-12-18T19:34:00Z",
       "episodes": [
         {
           "title": "Lisa Su Address to MIT Class of 2026",
@@ -836,14 +837,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/a1/c3/8ca1c339-1e99-5aa5-089a-9b1a512c3083/mza_1808301085359790020.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-18T19:34:00Z"
+      ]
     },
     {
       "id": "mark-zuckerberg",
       "name": "Mark Zuckerberg",
       "title": "Meta CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
+      "latest_episode_pub_date": "2026-11-30T06:25:00Z",
       "episodes": [
         {
           "title": "The Future Mark Zuckerberg Is Trying To Build",
@@ -863,14 +864,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cb/1b/55/cb1b55bc-52ac-b336-bf56-2614e1b77698/mza_15275800531392240202.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-11-30T06:25:00Z"
+      ]
     },
     {
       "id": "mitchell-hashimoto",
       "name": "Mitchell Hashimoto",
       "title": "Co-founder of HashiCorp, Creator of Ghostty",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mitchell-hashimoto.png?v=5c421628",
+      "latest_episode_pub_date": "2026-12-14T11:00:00Z",
       "episodes": [
         {
           "title": "How To Be A Great Engineer In The AI Era | Mitchell Hashimoto",
@@ -890,14 +891,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7d/c7/c7/7dc7c7b7-b2fa-d6fa-0f22-eedff8e937e3/mza_6525937605186153102.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-14T11:00:00Z"
+      ]
     },
     {
       "id": "noam-shazeer",
       "name": "Noam Shazeer",
       "title": "Artificial intelligence researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/noam-shazeer.png?v=4c337aa8",
+      "latest_episode_pub_date": "2026-06-22T16:42:51Z",
       "episodes": [
         {
           "title": "Gemini co-leads on project origins and what's next",
@@ -917,15 +918,24 @@
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/ff0dbf2f-5711-4964-9172-807c39ca4824/95db0590-1cde-42cc-9025-33a9f27442dc/3000x3000/cropped_1790001693024.jpg?aid=rss_feed"
         }
-      ],
-      "latest_episode_pub_date": "2026-06-22T16:42:51Z"
+      ]
     },
     {
       "id": "palmer-luckey",
       "name": "Palmer Luckey",
       "title": "Founder of Anduril & Oculus",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
+      "latest_episode_pub_date": "2026-12-21T11:06:42Z",
       "episodes": [
+        {
+          "title": "Palmer Luckey, Founder of Anduril Defense Industry Disruptor - President Speaker Series (2024)",
+          "podcast_title": "Billionaire Talks",
+          "episode_url": "",
+          "audio_url": "https://traffic.megaphone.fm/ATAAA2130317117.mp3",
+          "pub_date": "2026-12-21T11:06:42Z",
+          "language": "en",
+          "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/b77e2e06-f809-11f1-ac8d-9ba9e5e73e65/image/0cf30dfdc029db95bc84f58550466739.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        },
         {
           "title": "Anduril Founder Palmer Luckey Talks Countering Chinese Influence",
           "podcast_title": "Bloomberg Talks",
@@ -934,24 +944,15 @@
           "pub_date": "2026-12-16T22:33:59Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/94/7f/57/947f5710-6890-2c0e-4555-ab63509d6176/mza_3438809990974300563.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Palmer Luckey on War 2.0",
-          "podcast_title": "New York Times Events: Conversations Shaping Markets",
-          "episode_url": "https://podcasts.apple.com/us/podcast/palmer-luckey-on-war-2-0/id6837325032?i=1000803138852&uo=4",
-          "audio_url": "https://traffic.megaphone.fm/VG7831578365.mp3",
-          "pub_date": "2026-12-08T21:36:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/57/de/db/57dedbf6-3df7-e618-aed9-b630dc2fe65c/mza_11470894333246340198.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-16T22:33:59Z"
+      ]
     },
     {
       "id": "pete-holmes",
       "name": "Pete Holmes",
       "title": "Comedian and podcast host",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/pete-holmes.png?v=c467e8a6",
+      "latest_episode_pub_date": "2026-12-10T15:15:00Z",
       "episodes": [
         {
           "title": "Ep. 301 – Lovingkindness Series: Pete Holmes",
@@ -971,14 +972,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/81/d7/7f/81d77f8f-d981-c05e-a68b-ff11ff1cda3e/mza_14685161071643399475.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-10T15:15:00Z"
+      ]
     },
     {
       "id": "peter-steinberger",
       "name": "Peter Steinberger",
       "title": "Creator of OpenClaw",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/peter-steinberger.png?v=1a9169d4",
+      "latest_episode_pub_date": "2026-09-29T21:29:57Z",
       "episodes": [
         {
           "title": "OpenAI DevDay | Sam Altman, Alexander Embiricos, Andrew Ambrosino, Peter Steinberger, Tibo Sottiaux, Kath Korevec, Casey Neistat",
@@ -998,14 +999,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ec/69/cd/ec69cd14-5e5d-d17d-cce7-021d40cd0f3d/mza_18436016168235021875.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-09-29T21:29:57Z"
+      ]
     },
     {
       "id": "rob-pike",
       "name": "Rob Pike",
       "title": "Co-creator of Go and UTF-8",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/rob-pike.png?v=467c8244",
+      "latest_episode_pub_date": "2023-08-19T05:02:00Z",
       "episodes": [
         {
           "title": "Rob Pike - Array Languages are Important",
@@ -1025,14 +1026,14 @@
           "language": "en",
           "podcast_artwork_url": "https://cdn.changelog.com/uploads/covers/go-time-original.png?v=63725770357"
         }
-      ],
-      "latest_episode_pub_date": "2023-08-19T05:02:00Z"
+      ]
     },
     {
       "id": "russ-cox",
       "name": "Russ Cox",
       "title": "Google software engineer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/russ-cox.png?v=b22f2485",
+      "latest_episode_pub_date": "2025-12-02T20:30:27Z",
       "episodes": [
         {
           "title": "Russ Cox - Episode 78",
@@ -1052,14 +1053,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a0/53/7b/a0537b7e-22bb-0f4c-ce13-8b85515690c8/mza_9842357023075081546.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2025-12-02T20:30:27Z"
+      ]
     },
     {
       "id": "ryan-montgomery",
       "name": "Ryan Montgomery",
       "title": "Co-Founder of Pentester.com & CTO of Sentinel Foundation",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ryan-montgomery.png?v=15542457",
+      "latest_episode_pub_date": "2026-11-26T06:00:00Z",
       "episodes": [
         {
           "title": "The Hacker Who Hunts Predators: Do These 3 Things Before You Get Hacked! | Ryan Montgomery",
@@ -1079,14 +1080,14 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/8a10dc6e-e804-11ef-9607-67cf75dd3ea6/image/4a7a1bd4485d5b5bf4a0a99b6ee6fa31.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ],
-      "latest_episode_pub_date": "2026-11-26T06:00:00Z"
+      ]
     },
     {
       "id": "sean-parent",
       "name": "Sean Parent",
       "title": "C++ luminary",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sean-parent.png?v=dbc9fded",
+      "latest_episode_pub_date": "2026-08-21T12:00:00.000Z",
       "episodes": [
         {
           "title": "Episode 300: Sean Parent \"I&#39;m not writing code anymore.\"",
@@ -1106,14 +1107,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/47/9c/9f/479c9fe9-df5f-930f-873b-1cf4dae21f40/mza_6897496264039296729.jpg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-08-21T12:00:00.000Z"
+      ]
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "title": "Software engineer and data journalist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
+      "latest_episode_pub_date": "2026-12-18T12:00:00Z",
       "episodes": [
         {
           "title": "Simon Willison: Evolving Skills for AI-Assisted Python Development",
@@ -1133,14 +1134,14 @@
           "language": "en",
           "podcast_artwork_url": "https://media.rss.com/behindthecommit/20251011_091034_3a96d8e4ee672aa98f040d4f187c360a.png"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-18T12:00:00Z"
+      ]
     },
     {
       "id": "stavros-halkias",
       "name": "Stavros Halkias",
       "title": "Stand-up comedian and podcaster",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
+      "latest_episode_pub_date": "2026-12-21T11:00:00Z",
       "episodes": [
         {
           "title": "#212 - Oops All Santas! Christmas Special Vol. 2 w/ Zach Cherry and Doughboys",
@@ -1160,14 +1161,14 @@
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-21T11:00:00Z"
+      ]
     },
     {
       "id": "steve-yegge",
       "name": "Steve Yegge",
       "title": "Software engineer and technical writer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
+      "latest_episode_pub_date": "2026-12-14T07:44:00Z",
       "episodes": [
         {
           "title": "Stanford Seminar - Google's Steve Yegge on GROK",
@@ -1187,14 +1188,14 @@
           "language": "en",
           "podcast_artwork_url": "https://pbcdn1.podbean.com/imglogo/image-logo/17571052/Final.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-14T07:44:00Z"
+      ]
     },
     {
       "id": "sundar-pichai",
       "name": "Sundar Pichai",
       "title": "Google and Alphabet CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
+      "latest_episode_pub_date": "2026-12-11T05:52:00Z",
       "episodes": [
         {
           "title": "Building the Future: Sundar Pichai on A.I., Regulation and What’s Next for Google",
@@ -1214,14 +1215,14 @@
           "language": "en",
           "podcast_artwork_url": "https://substackcdn.com/feed/podcast/3525780/78fe03419583b3376865cdce9621c080.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-12-11T05:52:00Z"
+      ]
     },
     {
       "id": "ta-nehisi-coates",
       "name": "Ta-Nehisi Coates",
       "title": "Author and journalist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ta-nehisi-coates.png?v=742d7d8d",
+      "latest_episode_pub_date": "2026-10-29T12:51:11Z",
       "episodes": [
         {
           "title": "On Freedom: Tareq Baconi, Ta-Nehisi Coates & Nesrine Malik",
@@ -1241,14 +1242,14 @@
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/18/be/44/18be4413-91cf-1724-5333-bc7a72b61d3b/mza_12049339815466254161.jpeg/600x600bb.jpg"
         }
-      ],
-      "latest_episode_pub_date": "2026-10-29T12:51:11Z"
+      ]
     },
     {
       "id": "yann-lecun",
       "name": "Yann LeCun",
       "title": "Executive Chairman of AMI Labs",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
+      "latest_episode_pub_date": "2026-11-19T17:54:21Z",
       "episodes": [
         {
           "title": "Masterclass Edition: Yann LeCun on AMI Labs and the Path Beyond LLMs",
@@ -1268,8 +1269,7 @@
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f028d11e-4b00-11f0-8972-579bb48ecbec/image/f0312a183475f4228d11490d5b4bbaf5.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
         }
-      ],
-      "latest_episode_pub_date": "2026-11-19T17:54:21Z"
+      ]
     }
   ]
 }
