@@ -34,7 +34,7 @@ test('the homepage loads one static curated snapshot and makes no per-person fee
   assert.equal(grid.children.length, 1);
   assert.ok(nodes.some(node => node.textContent === 'Approved interview'));
   const cover = nodes.find(node => node.tag === 'img' && node.alt === 'Ada');
-  assert.equal(cover.src, 'https://podgod.ca/data/v1/personalities/art/webp-v1/ada-1234abcd-512.webp');
+  assert.equal(cover.src, 'https://podgod.ca/artwork/personalities/webp-v1/ada-1234abcd-512.webp');
   assert.match(cover.srcset, /ada-1234abcd-1024.webp 1024w/);
   assert.ok(cover.sizes.includes('320px'));
   cover.listeners.error();

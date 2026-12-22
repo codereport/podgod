@@ -31,14 +31,15 @@ masters with a version parameter, clients can request precomputed WebP copies:
 
 ```text
 Master: https://podgod.ca/data/v1/personalities/art/<id>.png?v=<revision>
-Copy:   https://podgod.ca/data/v1/personalities/art/webp-v1/<id>-<revision>-<size>.webp
+Copy:   https://podgod.ca/artwork/personalities/webp-v1/<id>-<revision>-<size>.webp
 ```
 
 `revision` is the existing eight-character lowercase hex artwork revision;
 `size` is 256, 512, or 1024. These are square, RGB WebP files encoded at quality
 82, method 6, resized with Lanczos. The website uses responsive sources; small
 thumbnails use 256 pixels and larger displays use 512 or 1024. External artwork
-and masters without a recognized revision must keep their original URL.
+and masters without a recognized revision must keep their original URL. Copies
+live outside the feed API paths so the website CDN serves them directly.
 
 Artwork generation creates all three copies before updating feed references.
 The creation, edit, and replacement workflows commit the copies with the master.

@@ -4,7 +4,7 @@ const { test } = require('node:test');
 const { artworkUrl, artworkSrcSet } = require('../artwork.js');
 
 const master = 'https://podgod.ca/data/v1/personalities/art/example-person.png?v=1234abcd';
-const copy = size => `https://podgod.ca/data/v1/personalities/art/webp-v1/example-person-1234abcd-${size}.webp`;
+const copy = size => `https://podgod.ca/artwork/personalities/webp-v1/example-person-1234abcd-${size}.webp`;
 
 test('selects versioned artwork sizes and retains the revision when changing sizes', () => {
   for (const size of [256, 512, 1024]) {

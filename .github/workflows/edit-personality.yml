@@ -97,7 +97,7 @@ jobs:
             "data/v1/personalities/$PERSONALITY_ID.json"
           if [ -f "data/v1/personalities/art/$PERSONALITY_ID.png" ]; then
             git add -- scripts/art-credits.json "data/v1/personalities/art/$PERSONALITY_ID.png"
-            git add -- data/v1/personalities/art/webp-v1/
+            git add -- artwork/personalities/webp-v1/
           fi
           if git diff --cached --quiet; then
             echo "Personality profile already matches the requested values"

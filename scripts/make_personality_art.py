@@ -508,7 +508,7 @@ def process_person(
         ART_DIR.mkdir(parents=True, exist_ok=True)
         out_path = ART_DIR / f"{pid}.png"
         art.save(out_path, "PNG")
-        write_artwork_variants(out_path)
+        write_artwork_variants(out_path, REPO_ROOT / "artwork/personalities/webp-v1")
         result["status"] = "ok"
         result["path"] = str(out_path.relative_to(REPO_ROOT))
         result["credit"] = credit

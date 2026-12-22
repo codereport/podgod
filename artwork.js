@@ -8,10 +8,10 @@
       var url = new URL(source, 'https://podgod.ca');
       if (url.origin !== 'https://podgod.ca') return source;
       var master = url.pathname.match(/^\/data\/v1\/personalities\/art\/([a-z0-9-]+)\.png$/);
-      var copy = url.pathname.match(/^\/data\/v1\/personalities\/art\/webp-v1\/([a-z0-9-]+)-([a-f0-9]{8})-(256|512|1024)\.webp$/);
+      var copy = url.pathname.match(/^\/artwork\/personalities\/webp-v1\/([a-z0-9-]+)-([a-f0-9]{8})-(256|512|1024)\.webp$/);
       var revision = master ? url.searchParams.get('v') : copy && copy[2];
       if ((!master && !copy) || !/^[a-f0-9]{8}$/.test(revision || '')) return source;
-      return 'https://podgod.ca/data/v1/personalities/art/webp-v1/' +
+      return 'https://podgod.ca/artwork/personalities/webp-v1/' +
         (master ? master[1] : copy[1]) + '-' + revision + '-' + size + '.webp';
     } catch (_) {
       return source;

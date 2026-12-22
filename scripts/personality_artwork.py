@@ -12,28 +12,31 @@ import hashlib
 import io
 import os
 from concurrent.futures import ThreadPoolExecutor
+from functools import partial
 from pathlib import Path
 
 from PIL import Image
 
-ART_DIR = Path(__file__).resolve().parent.parent / "data/v1/personalities/art"
+REPO_ROOT = Path(__file__).resolve().parent.parent
+ART_DIR = REPO_ROOT / "data/v1/personalities/art"
 SIZES = (256, 512, 1024)
 # Bump the directory if the resize/encoding recipe changes. Keep older copies
 # available for cached catalogs that still refer to an earlier artwork revision.
 RECIPE = "webp-v1"
+VARIANT_DIR = REPO_ROOT / "artwork/personalities" / RECIPE
 
 
 def artwork_revision(master: Path) -> str:
     return hashlib.md5(master.read_bytes()).hexdigest()[:8]
 
 
-def variant_paths(master: Path) -> list[Path]:
+def variant_paths(master: Path, output_dir: Path) -> list[Path]:
     revision = artwork_revision(master)
-    return [master.parent / RECIPE / f"{master.stem}-{revision}-{size}.webp" for size in SIZES]
+    return [output_dir / f"{master.stem}-{revision}-{size}.webp" for size in SIZES]
 
 
-def write_artwork_variants(master: Path) -> list[Path]:
-    paths = variant_paths(master)
+def write_artwork_variants(master: Path, output_dir: Path) -> list[Path]:
+    paths = variant_paths(master, output_dir)
     if all(path.is_file() for path in paths):
         return paths
     with Image.open(master) as image:
@@ -50,9 +53,9 @@ def write_artwork_variants(master: Path) -> list[Path]:
     return paths
 
 
-def check_artwork_variants(master: Path) -> list[str]:
+def check_artwork_variants(master: Path, output_dir: Path) -> list[str]:
     errors = []
-    for size, path in zip(SIZES, variant_paths(master)):
+    for size, path in zip(SIZES, variant_paths(master, output_dir)):
         if not path.is_file():
             errors.append(f"Missing {path}")
             continue
@@ -77,13 +80,13 @@ def main() -> int:
     if not masters:
         parser.error("No PNG artwork masters found")
     if args.check:
-        errors = [error for master in masters for error in check_artwork_variants(master)]
+        errors = [error for master in masters for error in check_artwork_variants(master, VARIANT_DIR)]
         for error in errors:
             print(error)
         print(f"Checked {len(masters)} covers; {len(errors)} errors")
         return int(bool(errors))
     with ThreadPoolExecutor(max_workers=min(os.cpu_count() or 1, 8)) as pool:
-        results = list(pool.map(write_artwork_variants, masters))
+        results = list(pool.map(partial(write_artwork_variants, output_dir=VARIANT_DIR), masters))
     total = sum(path.stat().st_size for paths in results for path in paths)
     print(f"Prepared {len(masters)} covers × {len(SIZES)} sizes ({total:,} bytes)")
     return 0
