@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T15:02:37.789Z",
+  "updatedAt": "2026-12-23T14:09:11.322Z",
   "personalities": [
     {
       "id": "andreas-kling",
@@ -115,23 +115,23 @@
       "name": "Blindboy (David Chambers)",
       "title": "Satirist and musician",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
-      "latest_episode_pub_date": "2026-12-16T00:27:10Z",
+      "latest_episode_pub_date": "2026-12-23T00:01:00Z",
       "episodes": [
+        {
+          "title": "Remembering Sinéad O'Connor",
+          "podcast_title": "The Blindboy Podcast",
+          "episode_url": "https://www.spreaker.com/episode/remembering-sinead-o-connor--77201845",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77201845/media.mp3",
+          "pub_date": "2026-12-23T00:01:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
+        },
         {
           "title": "How to tell Children that the baby Jesus is another word for the Sun",
           "podcast_title": "The Blindboy Podcast",
           "episode_url": "https://www.spreaker.com/episode/how-to-tell-children-that-the-baby-jesus-is-another-word-for-the-sun--77086501",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77086501/media.mp3",
           "pub_date": "2026-12-16T00:27:10Z",
-          "language": "en",
-          "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
-        },
-        {
-          "title": "The connection between Trance music and the Worlds earliest Podcast from 29 BC",
-          "podcast_title": "The Blindboy Podcast",
-          "episode_url": "https://www.spreaker.com/episode/the-connection-between-trance-music-and-the-worlds-earliest-podcast-from-29-bc--76936164",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76936164/media.mp3",
-          "pub_date": "2026-12-09T00:01:00Z",
           "language": "en",
           "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
         }
@@ -304,14 +304,14 @@
       "name": "David Heinemeier Hansson",
       "title": "Software developer and entrepreneur",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
-      "latest_episode_pub_date": "2026-12-20T09:30:00Z",
+      "latest_episode_pub_date": "2026-12-22T09:30:00Z",
       "episodes": [
         {
           "title": "Is Linux the perfect operating system? - Omarchy interview with DHH",
           "podcast_title": "NetworkChuck",
           "episode_url": "https://podcasts.apple.com/us/podcast/is-linux-the-perfect-operating-system-omarchy/id6816954496?i=1000801873341&uo=4",
           "audio_url": "https://traffic.megaphone.fm/PODAGEN1774845514.mp3",
-          "pub_date": "2026-12-20T09:30:00Z",
+          "pub_date": "2026-12-22T09:30:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/0f/dd/390fdde6-be99-e9fe-10fe-3c363b192e7d/mza_118121173553925381.jpg/600x600bb.jpg"
         },
@@ -655,23 +655,23 @@
       "name": "Jensen Huang",
       "title": "NVIDIA CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
-      "latest_episode_pub_date": "2026-12-03T18:07:25Z",
+      "latest_episode_pub_date": "2026-12-22T11:00:00Z",
       "episodes": [
+        {
+          "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+          "podcast_title": "No Priors: Artificial Intelligence | Technology | Startups",
+          "episode_url": "https://podcasts.apple.com/us/podcast/a-conversation-with-jensen-huang-rebuilding/id1668002688?i=1000808847691&uo=4",
+          "audio_url": "https://traffic.megaphone.fm/PDP9010028082.mp3",
+          "pub_date": "2026-12-22T11:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/46/88/8f4688ec-087f-28a1-7f6d-0d401d2e8a00/mza_14043856542292072583.jpg/600x600bb.jpg"
+        },
         {
           "title": "Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee",
           "podcast_title": "Squawk on the Street",
           "episode_url": "https://podcasts.apple.com/us/podcast/nvidia-ceo-jensen-huangs-testimony-before-the-senate/id1475116211?i=1000805515055&uo=4",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/e5edae52-a52d-4260-9816-933333d96daa/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=e5edae52-a52d-4260-9816-933333d96daa&feed=GcylmXl7",
           "pub_date": "2026-12-03T18:07:25Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/a5/f7/52a5f739-0ac1-beac-d3ce-0c54f98d0af7/mza_14484496975303419360.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang Testifies in Front of Senate Banking Committee",
-          "podcast_title": "Squawk on the Street",
-          "episode_url": "https://podcasts.apple.com/us/podcast/nvidia-ceo-jensen-huang-testifies-in-front-of-senate/id1475116211?i=1000805503064&uo=4",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/772daf2b-4aa5-445b-9969-6ecd181231b1/episodes/964fe17a-5c56-4653-ba5b-a6794cc7e34d/audio/128/default.mp3?aid=rss_feed&awCollectionId=772daf2b-4aa5-445b-9969-6ecd181231b1&awEpisodeId=964fe17a-5c56-4653-ba5b-a6794cc7e34d&feed=GcylmXl7",
-          "pub_date": "2026-12-03T16:41:42Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/52/a5/f7/52a5f739-0ac1-beac-d3ce-0c54f98d0af7/mza_14484496975303419360.jpg/600x600bb.jpg"
         }
@@ -817,14 +817,14 @@
       "name": "Lisa Su",
       "title": "AMD CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
-      "latest_episode_pub_date": "2026-12-18T19:34:00Z",
+      "latest_episode_pub_date": "2026-12-22T08:01:00Z",
       "episodes": [
         {
           "title": "Lisa Su Address to MIT Class of 2026",
           "podcast_title": "Billionaire Talks",
           "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000807949106&uo=4",
           "audio_url": "https://traffic.megaphone.fm/ATAAA6657522234.mp3",
-          "pub_date": "2026-12-18T19:34:00Z",
+          "pub_date": "2026-12-22T08:01:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/66/49/7366495c-be21-0995-8288-a4e6c5b59551/mza_4210197591951103779.jpg/600x600bb.jpg"
         },
@@ -871,8 +871,17 @@
       "name": "Mitchell Hashimoto",
       "title": "Co-founder of HashiCorp, Creator of Ghostty",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mitchell-hashimoto.png?v=5c421628",
-      "latest_episode_pub_date": "2026-12-14T11:00:00Z",
+      "latest_episode_pub_date": "2026-12-22T08:38:44Z",
       "episodes": [
+        {
+          "title": "How To Be A Great Engineer In The AI Era | Mitchell Hashimoto",
+          "podcast_title": "mbanerjeepalmer+listennotes 's Listen Later",
+          "episode_url": "https://www.listennotes.com/e/45af4f0decad496a88f03e6f66535547",
+          "audio_url": "https://audio.listennotes.com/e/p/45af4f0decad496a88f03e6f66535547.mp3",
+          "pub_date": "2026-12-22T08:38:44Z",
+          "language": "en",
+          "podcast_artwork_url": "https://production.listennotes.com/web/image/4bbb6992f3cc4a5a98fa95fc08cb4513.jpg"
+        },
         {
           "title": "How To Be A Great Engineer In The AI Era | Mitchell Hashimoto",
           "podcast_title": "The Peterman Pod",
@@ -881,15 +890,6 @@
           "pub_date": "2026-12-14T11:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/59/5a/39595a76-5de4-be44-1e59-290885144b80/mza_15577888025774747923.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Mitchell Hashimoto on Ghostty, Rex, and the Work He Won’t Let AI Touch",
-          "podcast_title": "Show Me Your Stack",
-          "episode_url": "https://podcasts.apple.com/us/podcast/mitchell-hashimoto-on-ghostty-rex-and-the-work-he/id6839410831?i=1000805332044&uo=4",
-          "audio_url": "https://media.transistor.fm/bcd3e814/58eddcd4.mp3",
-          "pub_date": "2026-12-02T20:35:21Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7d/c7/c7/7dc7c7b7-b2fa-d6fa-0f22-eedff8e937e3/mza_6525937605186153102.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -952,8 +952,17 @@
       "name": "Pete Holmes",
       "title": "Comedian and podcast host",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/pete-holmes.png?v=c467e8a6",
-      "latest_episode_pub_date": "2026-12-10T15:15:00Z",
+      "latest_episode_pub_date": "2026-12-23T11:00:00Z",
       "episodes": [
+        {
+          "title": "Pete Holmes Is Terrified of Winning the Lottery | FitzDog Radio",
+          "podcast_title": "Fitzdog Radio",
+          "episode_url": "https://podcasts.apple.com/us/podcast/pete-holmes-is-terrified-of-winning-the-lottery/id327207852?i=1000809053857&uo=4",
+          "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/GOMRM2626467952.mp3",
+          "pub_date": "2026-12-23T11:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c7/ae/02/c7ae02c3-7ba6-6e5c-3dad-8e925bcfab2b/mza_16626203608153739596.jpeg/600x600bb.jpg"
+        },
         {
           "title": "Ep. 301 – Lovingkindness Series: Pete Holmes",
           "podcast_title": "Metta Hour with Sharon Salzberg",
@@ -962,15 +971,6 @@
           "pub_date": "2026-12-10T15:15:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/a1/e3/ec/a1e3ecdc-a57f-a9d8-9974-b405d595a198/mza_9375383689518154282.jpeg/600x600bb.jpg"
-        },
-        {
-          "title": "Pete Holmes on God, Truth, and Finding Humor in the Big Questions",
-          "podcast_title": "The Lisa Show",
-          "episode_url": "https://podcasts.apple.com/us/podcast/pete-holmes-on-god-truth-and-finding-humor-in-the/id1436541189?i=1000796078488&uo=4",
-          "audio_url": "https://media.byub.org/bd8db2e3-58b1-5831-8d69-0e73a333ba8b/5360139.mp3?fromPodcast=true&contentId=423a58e0-e969-476d-81ea-a22042b82b3a",
-          "pub_date": "2026-10-13T06:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/81/d7/7f/81d77f8f-d981-c05e-a68b-ff11ff1cda3e/mza_14685161071643399475.jpg/600x600bb.jpg"
         }
       ]
     },
