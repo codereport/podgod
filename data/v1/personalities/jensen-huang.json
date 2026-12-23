@@ -4,7 +4,7 @@
   "name": "Jensen Huang",
   "title": "NVIDIA CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "episodes": [
     {
       "guid": "793fbf5a-0197-4927-83fa-1efec8f45af8",
@@ -24,21 +24,39 @@
       "added_at": "2026-12-22T14:00:44.628410Z"
     },
     {
+      "guid": "48a0b2ba-fd90-11f1-bf7a-432fe7120438",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "podcast_title": "No Priors: Artificial Intelligence | Technology | Startups",
+      "description": "NVIDIA’s next chapter could reshape not just AI, but America’s economy, national security, and the future of the company itself. In this special episode of No Priors, Sarah Guo and Gavin Baker are joined by Jensen Huang, Founder, President and CEO of NVIDIA to speak about his return to leadership, NVIDIA’s next chapter, and what it will take for America to win the AI race. \n\nJensen explains why AI is an industrial revolution, not just a technology shift, and why America needs to lead across the entire AI stack, from chips and data centers to models, energy, and manufacturing. He discusses NVIDIA’s plans to retain ownership of its computing infrastructure throughout the supply chain, how this could create one of the world’s largest recurring revenue businesses, and the critical steps NVIDIA is taking for national security. They also talk about why open-source models are essential for cybersecurity, and how specialized AI could help every American company become an intelligence company. Finally, Jensen explains NVIDIA’s management team, its approach to succession planning, and his own personal lessons.  \n\nSign up for new podcasts every week. Email feedback to show@no-priors.com\n\nFollow us on Twitter: @NoPriorsPod | @Saranormous | @GavinSBaker | @JensenHuang | @nvidia \n\nChapters:\n\n00:00 - Jensen Huang Introduction\n\n00:45 - Jensen's Return and Personal Reflections\n\n02:05 - Winning the AI Race\n\n04:10 - AI and Reshaping of the Economy \n\n06:10 - NVIDIA and American National Security\n\n08:15 - A New Business Model \n\n11:13 - NVIDIA as a Critical Infrastructure Company\n\n12:48 - Rebuilding Trust and Compliance\n\n17:30 - Open Source and AI Cybersecurity\n\n19:51 - NVIDIA's Open Source Strategy\n\n22:06 - Building Specialized Intelligence\n\n23:30 - NVIDIA's Leadership Architecture\n\n27:30 - Succession Planning and the Next CEO\n\n32:20 - How NVIDIA's 60-Person Management Team Works\n\n34:45 - Empowerment Through Transparency\n\n36:37 - Jensen's Next Chapter and NVIDIA's Future\n\n39:16 - Conclusion",
+      "feed_url": "https://feeds.megaphone.fm/nopriors",
+      "audio_url": "https://traffic.megaphone.fm/PDP9010028082.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/46/88/8f4688ec-087f-28a1-7f6d-0d401d2e8a00/mza_14043856542292072583.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8f/46/88/8f4688ec-087f-28a1-7f6d-0d401d2e8a00/mza_14043856542292072583.jpg/600x600bb.jpg",
+      "collection_id": 1668002688,
+      "duration": 2356,
+      "pub_date": "2026-12-22T11:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/a-conversation-with-jensen-huang-rebuilding/id1668002688?i=1000808847691&uo=4",
+      "language": "en",
+      "itunes_id": 1000808847691,
+      "added_at": "2026-12-23T14:00:48.176051Z"
+    },
+    {
       "guid": "91c40418-2d8e-4fdf-a48a-407d32ac5075",
       "title": "House sends chip-export bill to Trump 331-0 as Jensen Huang tells Nvidia staff 'I let you down' and activists file proposals aimed at the board",
       "podcast_title": "Jensen Huang Investigation Watch",
-      "description": "The House passed the Senate's chip-export package 331-0 on Monday, sending it to President Trump, who hasn't said whether he'll sign. The same day Jensen Huang apologized to Nvidia staff for his 'personal failings' in a year-end note, and Reuters reported activist proposals on director removal and lobbying disclosure.\n\nIn this episode:\n1. House passes bill to tighten AI export controls in aftermath of Nvidia hearings — AP News\n   https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7\n2. Nvidia CEO Jensen Huang Addresses Employees In Year-End Note — Forbes Middle East\n   https://www.forbesmiddleeast.com/leadership/ceo/jensen-huang-tells-nvidia-employees-he-let-them-down-in-year-end-note\n3. Nvidia shareholders target Jensen Huang's board over China chip controversy, demand greater accountability — Moneycontrol\n   https://www.moneycontrol.com/news/business/nvidia-shareholders-target-jensen-huang-s-board-over-china-chip-controversy-demand-greater-accountability-14108719.html\n\nFollow and rate Jensen Huang Investigation Watch wherever you listen. Feedback? Email jensen-huang-investigation-watch@lanternpodcasts.com",
+      "description": "<p>The House passed the Senate's chip-export package 331-0 on Monday, sending it to President Trump, who hasn't said whether he'll sign. The same day Jensen Huang apologized to Nvidia staff for his 'personal failings' in a year-end note, and Reuters reported activist proposals on director removal and lobbying disclosure.</p><h3>In this episode</h3><ol class=\"tf-articles\"><li><a href=\"https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7\">House passes bill to tighten AI export controls in aftermath of Nvidia hearings</a><span class=\"tf-source\"> — AP News</span><blockquote class=\"tf-article-quote\">“The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia’s…”</blockquote></li><li><a href=\"https://www.forbesmiddleeast.com/leadership/ceo/jensen-huang-tells-nvidia-employees-he-let-them-down-in-year-end-note\">Nvidia CEO Jensen Huang Addresses Employees In Year-End Note</a><span class=\"tf-source\"> — Forbes Middle East</span><blockquote class=\"tf-article-quote\">“Embattled Nvidia CEO Jensen Huang told his employees Monday “I let you down” in a note that also details his goals for the coming year, saying he regrets his “personal failings” after becoming embroiled in an affair scandal that saw him briefly ousted.”</blockquote></li><li><a href=\"https://www.moneycontrol.com/news/business/nvidia-shareholders-target-jensen-huang-s-board-over-china-chip-controversy-demand-greater-accountability-14108719.html\">Nvidia shareholders target Jensen Huang's board over China chip controversy, demand greater accountability</a><span class=\"tf-source\"> — Moneycontrol</span><blockquote class=\"tf-article-quote\">“Investor activists have filed two proposals at Nvidia targeting board accountability and lobbying transparency, adding to pressure on directors facing scrutiny over their oversight of CEO Jensen Huang and national security concerns involving China.”</blockquote></li></ol><p class=\"tf-footer\">Daily TopFive for Jensen Huang Investigation Watch. Links above go to the original articles. Follow and rate Jensen Huang Investigation Watch wherever you listen. Feedback? Email <a href=\"mailto:jensen-huang-investigation-watch@lanternpodcasts.com\">jensen-huang-investigation-watch@lanternpodcasts.com</a>.</p>",
       "feed_url": "https://www.lanternpodcasts.com/topfive/podcast/jensen-huang-investigation-watch/feed.xml",
       "audio_url": "https://www.lanternpodcasts.com/topfive/podcast/jensen-huang-investigation-watch/audio/2026-12-22.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fe/53/c4/fe53c4d5-a677-7572-f0a5-c02b90d19b74/mza_14964958389554926292.jpg/600x600bb.jpg",
+      "artwork_url": "https://lantern-prod.s3.us-east-1.amazonaws.com/topfive/covers/jensen-huang-investigation-watch-e3edcd10d059.jpg",
       "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fe/53/c4/fe53c4d5-a677-7572-f0a5-c02b90d19b74/mza_14964958389554926292.jpg/600x600bb.jpg",
       "collection_id": 6835296570,
       "duration": 814,
       "pub_date": "2026-12-22T09:07:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/house-sends-chip-export-bill-to-trump-331-0-as-jensen/id6835296570?i=1000808832629&uo=4",
+      "episode_url": "https://www.lanternpodcasts.com/podcasts/jensen-huang-investigation-watch/2026-12-22",
       "language": "en",
       "itunes_id": 1000808832629,
-      "added_at": "2026-12-22T14:00:44.628410Z"
+      "added_at": "2026-12-22T14:00:44.628410Z",
+      "podcastindex_id": 65017481027
     },
     {
       "guid": "e30f6197-a640-4b01-871d-1577f66e3259",
@@ -1684,24 +1702,7 @@
       "language": "sv",
       "itunes_id": 1000804704535,
       "added_at": "2026-11-30T14:00:44.177415Z"
-    },
-    {
-      "guid": "020b1712-b5a9-11f0-968c-67cf5ecdefff",
-      "title": "Congressional Showdown: Jensen Huang's Congressional Hearings",
-      "podcast_title": "State of the Union",
-      "description": "As Nvidia's Jensen Huang prepares to face Congress, tensions rise over AI tech and national security. \n\nJoin Jake Tapper for a deep dive into the Nvidia scandal, national security risks, political maneuvering, and AI tech's future. Will Congress hold those involved accountable?\nLearn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/WMHY9982360035",
-      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1166685248.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/64/3f/c8/643fc8e1-0dff-cd99-5ee8-c41bb1f5a7d1/mza_8193097234418032186.jpeg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/64/3f/c8/643fc8e1-0dff-cd99-5ee8-c41bb1f5a7d1/mza_8193097234418032186.jpeg/600x600bb.jpg",
-      "collection_id": 309575412,
-      "duration": 2561,
-      "pub_date": "2026-11-29T17:41:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/congressional-showdown-jensen-huangs-congressional/id309575412?i=1000804703876&uo=4",
-      "language": "en",
-      "itunes_id": 1000804703876,
-      "added_at": "2026-11-30T14:00:44.177415Z"
     }
   ],
-  "revision": "f6acdeb1a246351a51b5b32ea2eba0706f14f45e3b499977468cf91adb22c37a"
+  "revision": "42357b4d85e6dcf4b04dc43d6e96ebf5028755b734b676ee8fa445c298d116c4"
 }

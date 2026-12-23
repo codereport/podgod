@@ -4,8 +4,56 @@
   "name": "Andrej Karpathy",
   "title": "AI researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "episodes": [
+    {
+      "guid": "07def732-cc4e-11f1-9489-735b938fd15c",
+      "title": "Building makemore Part 2: MLP",
+      "podcast_title": "Andrej Karpathy: Deep Dives Into AI",
+      "description": "<p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
+      "feed_url": "https://feeds.megaphone.fm/andrej-karpathy",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN1875375747.mp3",
+      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/07def732-cc4e-11f1-9489-735b938fd15c/image/5275dae718817430354c858a83cc886c.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "duration": 4974,
+      "pub_date": "2026-12-23T01:05:00Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 63800430300,
+      "added_at": "2026-12-01T14:00:47.925339Z"
+    },
+    {
+      "guid": "ce422026-cc4d-11f1-9ca1-af9c3f3ffe15",
+      "title": "Building makemore Part 5: Building a WaveNet",
+      "podcast_title": "Andrej Karpathy: Deep Dives Into AI",
+      "description": "<p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
+      "feed_url": "https://feeds.megaphone.fm/andrej-karpathy",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN1690142541.mp3",
+      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ce422026-cc4d-11f1-9ca1-af9c3f3ffe15/image/b721acd5311a930332b620fe45a8871b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "duration": 3816,
+      "pub_date": "2026-12-23T00:35:00Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 63800430301,
+      "added_at": "2026-12-05T14:00:46.448755Z"
+    },
+    {
+      "guid": "b6bd29c8-cc4d-11f1-afbd-37d5f554b8b8",
+      "title": "The spelled-out intro to language modeling: building makemore",
+      "podcast_title": "Andrej Karpathy: Deep Dives Into AI",
+      "description": "<p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
+      "feed_url": "https://feeds.megaphone.fm/andrej-karpathy",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN4286794311.mp3",
+      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/b6bd29c8-cc4d-11f1-afbd-37d5f554b8b8/image/d7be7aca36f9535f74a2fb5580b3c615.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "duration": 7499,
+      "pub_date": "2026-12-23T00:05:00Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 63786982718,
+      "added_at": "2026-12-09T14:00:52.621160Z"
+    },
     {
       "guid": "c1cbd98c-fdfc-11f1-b2d6-574c7567f2c8",
       "title": "How the 2025 Vibe Coding Tweet by Andrej Karpathy Sparked a New Paradigm in AI-Driven Development",
@@ -22,54 +70,6 @@
       "language": "en",
       "itunes_id": 1000808854265,
       "added_at": "2026-12-22T14:00:44.628410Z"
-    },
-    {
-      "guid": "07def732-cc4e-11f1-9489-735b938fd15c",
-      "title": "Building makemore Part 2: MLP",
-      "podcast_title": "Andrej Karpathy: Deep Dives Into AI",
-      "description": "<p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
-      "feed_url": "https://feeds.megaphone.fm/andrej-karpathy",
-      "audio_url": "https://traffic.megaphone.fm/PODAGEN1875375747.mp3",
-      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/07def732-cc4e-11f1-9489-735b938fd15c/image/5275dae718817430354c858a83cc886c.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "duration": 4974,
-      "pub_date": "2026-12-21T01:05:00Z",
-      "episode_url": "",
-      "language": "en",
-      "podcastindex_id": 63800430300,
-      "added_at": "2026-12-01T14:00:47.925339Z"
-    },
-    {
-      "guid": "ce422026-cc4d-11f1-9ca1-af9c3f3ffe15",
-      "title": "Building makemore Part 5: Building a WaveNet",
-      "podcast_title": "Andrej Karpathy: Deep Dives Into AI",
-      "description": "<p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
-      "feed_url": "https://feeds.megaphone.fm/andrej-karpathy",
-      "audio_url": "https://traffic.megaphone.fm/PODAGEN1690142541.mp3",
-      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ce422026-cc4d-11f1-9ca1-af9c3f3ffe15/image/b721acd5311a930332b620fe45a8871b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "duration": 3816,
-      "pub_date": "2026-12-21T00:35:00Z",
-      "episode_url": "",
-      "language": "en",
-      "podcastindex_id": 63800430301,
-      "added_at": "2026-12-05T14:00:46.448755Z"
-    },
-    {
-      "guid": "b6bd29c8-cc4d-11f1-afbd-37d5f554b8b8",
-      "title": "The spelled-out intro to language modeling: building makemore",
-      "podcast_title": "Andrej Karpathy: Deep Dives Into AI",
-      "description": "<p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
-      "feed_url": "https://feeds.megaphone.fm/andrej-karpathy",
-      "audio_url": "https://traffic.megaphone.fm/PODAGEN4286794311.mp3",
-      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/b6bd29c8-cc4d-11f1-afbd-37d5f554b8b8/image/d7be7aca36f9535f74a2fb5580b3c615.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "duration": 7499,
-      "pub_date": "2026-12-21T00:05:00Z",
-      "episode_url": "",
-      "language": "en",
-      "podcastindex_id": 63786982718,
-      "added_at": "2026-12-09T14:00:52.621160Z"
     },
     {
       "guid": "96e03664-fc44-11f1-99a9-97f1578318c4",
@@ -1150,5 +1150,5 @@
       "language": "zh"
     }
   ],
-  "revision": "2f07bd04279482e1c8ce2bcf29333d21fca5f9ef91884a16a6099469dc99071d"
+  "revision": "872dbfe8a73ba1c0a46831806adba87ab14b5e59bf1cfa7be98ad872bddd069a"
 }

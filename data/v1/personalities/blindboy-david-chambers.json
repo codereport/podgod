@@ -4,8 +4,24 @@
   "name": "Blindboy (David Chambers)",
   "title": "Satirist and musician",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "episodes": [
+    {
+      "guid": "6b2939164475138c7983d3a9",
+      "title": "Remembering Sinéad O'Connor",
+      "podcast_title": "The Blindboy Podcast",
+      "description": "Sinéad O'Connor was a brilliant inspiring Irish artist who we lost in 2023. I revisit the chat we had about art and creativity<br /><br />Become a supporter of this podcast: <a href=\"https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support?utm_source=rss&utm_medium=rss&utm_campaign=rss\">https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support</a>.",
+      "feed_url": "https://www.spreaker.com/show/6887034/episodes/feed",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77201845/media.mp3",
+      "artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6e846e2eaab3a20e3023a5e5bcf0f1ed.jpg",
+      "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg",
+      "duration": 3368,
+      "pub_date": "2026-12-23T00:01:00Z",
+      "episode_url": "https://www.spreaker.com/episode/remembering-sinead-o-connor--77201845",
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-7722145",
+      "added_at": "2026-12-23T14:00:48.176051Z"
+    },
     {
       "guid": "6b21dade63b71819360c2cc7",
       "title": "How to tell Children that the baby Jesus is another word for the Sun",
@@ -1589,22 +1605,6 @@
       "language": "en",
       "hosted_podcast_id": "podcastindex-7722145",
       "added_at": "2026-11-29T13:06:38.970043Z"
-    },
-    {
-      "guid": "677dffdc9c8e2047f5b13f14",
-      "title": "Donal Trump and managing emotions in the here and now",
-      "podcast_title": "The Blindboy Podcast",
-      "description": "Roman mythology and American colonial expansion <br /><br />Become a supporter of this podcast: <a href=\"https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support?utm_source=rss&utm_medium=rss&utm_campaign=rss\">https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support</a>.",
-      "feed_url": "https://www.spreaker.com/show/6887034/episodes/feed",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75416422/media.mp3",
-      "artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6e846e2eaab3a20e3023a5e5bcf0f1ed.jpg",
-      "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg",
-      "duration": 3151,
-      "pub_date": "2025-01-08T04:32:28Z",
-      "episode_url": "https://www.spreaker.com/episode/donal-trump-and-managing-emotions-in-the-here-and-now--75416422",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-7722145",
-      "added_at": "2026-11-29T13:06:38.970043Z"
     }
   ],
   "hosted_podcasts": [
@@ -1613,5 +1613,5 @@
       "title": "The Blindboy Podcast"
     }
   ],
-  "revision": "3b92948401a6fae539c92df79265f4aaf52df4b1c1eb06371824fb65ef7ae5f3"
+  "revision": "a09dafd34910e6cfe3402fa49c9f6ed85c2113aeb4f3034cff87bc2449f96e7a"
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "languages": [
     "ca",
     "cs",
@@ -64,8 +64,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
       "episode_count": 69,
-      "latest_episode_pub_date": "2026-12-22T11:47:07Z",
-      "revision": "2f07bd04279482e1c8ce2bcf29333d21fca5f9ef91884a16a6099469dc99071d",
+      "latest_episode_pub_date": "2026-12-23T01:05:00Z",
+      "revision": "872dbfe8a73ba1c0a46831806adba87ab14b5e59bf1cfa7be98ad872bddd069a",
       "handle_entity_id": null
     },
     {
@@ -88,8 +88,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
       "feed_url": "https://podgod.ca/data/v1/personalities/blindboy-david-chambers.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-16T00:27:10Z",
-      "revision": "3b92948401a6fae539c92df79265f4aaf52df4b1c1eb06371824fb65ef7ae5f3",
+      "latest_episode_pub_date": "2026-12-23T00:01:00Z",
+      "revision": "a09dafd34910e6cfe3402fa49c9f6ed85c2113aeb4f3034cff87bc2449f96e7a",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -107,9 +107,9 @@
       "title": "Creator of Claude Code",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
-      "episode_count": 58,
-      "latest_episode_pub_date": "2026-12-21T08:05:00Z",
-      "revision": "c686ebc185121085a58b666fe553f7bfcd5e6c00fa3431223acad55fe5698497",
+      "episode_count": 60,
+      "latest_episode_pub_date": "2026-12-23T08:05:00Z",
+      "revision": "839dc28dc4a6290987b16d8a1c200ce614a5d934217163045c0fc6597c4fb7c5",
       "handle_entity_id": null
     },
     {
@@ -200,8 +200,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
       "feed_url": "https://podgod.ca/data/v1/personalities/david-heinemeier-hansson.json",
       "episode_count": 38,
-      "latest_episode_pub_date": "2026-12-20T09:30:00Z",
-      "revision": "9d3397afa2e881ff72a5a072559653adbf1cf84eadffc9716dc82b8ba00fcfc4",
+      "latest_episode_pub_date": "2026-12-22T09:30:00Z",
+      "revision": "4300b8f9b9e7df769662673511442bc5636eb653e818d544a6ecbe738d9cda08",
       "handle_entity_id": null,
       "nickname": "DHH"
     },
@@ -280,8 +280,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
       "feed_url": "https://podgod.ca/data/v1/personalities/geoffrey-hinton.json",
       "episode_count": 60,
-      "latest_episode_pub_date": "2026-12-21T12:50:52Z",
-      "revision": "83264495ce86959bc1031147821d318c713e5801bdf9bad8d7e54ca6f0b609ed",
+      "latest_episode_pub_date": "2026-12-22T20:07:00Z",
+      "revision": "2c7f160b0cb06fe4fc1c99b82092e36e8c9c2e3260331f2c0444ee151a35f826",
       "handle_entity_id": "geoffrey-hinton"
     },
     {
@@ -318,8 +318,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "feed_url": "https://podgod.ca/data/v1/personalities/hasan-piker.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-21T17:02:00Z",
-      "revision": "a69ae0a6f84ecea38b68fa0bc626210dfe092fe7ea2ee6f65b69de0bb05e7d26",
+      "latest_episode_pub_date": "2026-12-23T00:11:00Z",
+      "revision": "581ddcc7c36884229acc5fb28927b54cc1254d38c7acdedeb0729526e70ff18d",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -376,7 +376,7 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/jeff-dean.json",
       "episode_count": 31,
       "latest_episode_pub_date": "2026-12-18T07:55:18Z",
-      "revision": "bba20693b19ae80f2f67c36008566d9776609712d96e491e563a2d17c938141c",
+      "revision": "5ea686c1daf5ce8ea8b84d2c5cdc66cbdb54e1cf7b686d93b3ebda84636bfabc",
       "handle_entity_id": null
     },
     {
@@ -391,7 +391,7 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
       "latest_episode_pub_date": "2026-12-22T11:40:00Z",
-      "revision": "f6acdeb1a246351a51b5b32ea2eba0706f14f45e3b499977468cf91adb22c37a",
+      "revision": "42357b4d85e6dcf4b04dc43d6e96ebf5028755b734b676ee8fa445c298d116c4",
       "handle_entity_id": null
     },
     {
@@ -465,8 +465,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "feed_url": "https://podgod.ca/data/v1/personalities/lisa-su.json",
       "episode_count": 36,
-      "latest_episode_pub_date": "2026-12-21T00:40:52Z",
-      "revision": "3211c86ac8b2713b1d01ba1efcea07a59c6d2f7d70e7461a50c19de9bd844638",
+      "latest_episode_pub_date": "2026-12-22T08:01:00Z",
+      "revision": "4a97e0bb5303b510ff8815b5ba5bfc82314cdf8a2a1dbb95f0a9ebeeff67c083",
       "handle_entity_id": null
     },
     {
@@ -476,9 +476,9 @@
       "title": "Meta CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
-      "episode_count": 49,
-      "latest_episode_pub_date": "2026-12-20T13:37:00Z",
-      "revision": "565bc983c0310aafb371ed4be18bb794092971a36d2ae079927e1c145f0fe949",
+      "episode_count": 50,
+      "latest_episode_pub_date": "2026-12-22T23:37:00Z",
+      "revision": "c611525e200f947e915298e254481b1003ce5852ffbd1d4c059b2ba07dc9c724",
       "handle_entity_id": null
     },
     {
@@ -488,9 +488,9 @@
       "title": "Co-founder of HashiCorp, Creator of Ghostty",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mitchell-hashimoto.png?v=5c421628",
       "feed_url": "https://podgod.ca/data/v1/personalities/mitchell-hashimoto.json",
-      "episode_count": 41,
-      "latest_episode_pub_date": "2026-12-14T11:00:00Z",
-      "revision": "6124499c241f5edf330574b0df54e5118bdeea5c6d849c58d9c8424bd2d674c8",
+      "episode_count": 42,
+      "latest_episode_pub_date": "2026-12-22T08:38:44Z",
+      "revision": "51780a1438f2a532ad69b086e45ff6352078617ce45b17d885bfc03ed1ef7060",
       "handle_entity_id": null
     },
     {
@@ -528,9 +528,9 @@
       "title": "Comedian and podcast host",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/pete-holmes.png?v=c467e8a6",
       "feed_url": "https://podgod.ca/data/v1/personalities/pete-holmes.json",
-      "episode_count": 17,
-      "latest_episode_pub_date": "2026-12-10T15:15:00Z",
-      "revision": "f17318fabde8ed6313ba07b0158474c9abe03166d105228ecd13782e52eeff58",
+      "episode_count": 18,
+      "latest_episode_pub_date": "2026-12-23T11:00:00Z",
+      "revision": "a8272e8a20314400b8912383ea7c057db115a022d9b3df275c3af17351f1342c",
       "handle_entity_id": null
     },
     {
@@ -652,7 +652,7 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/sundar-pichai.json",
       "episode_count": 46,
       "latest_episode_pub_date": "2026-12-20T03:34:27Z",
-      "revision": "a1302c9bde5dd562f37e6fa6538ff93e0e5ff3278e122de85762c1bdd01a6e2e",
+      "revision": "2e23e8780f5cb9c081b40cd841a7be1745da805951ac8e898579f57f989a1061",
       "handle_entity_id": null
     },
     {
@@ -674,9 +674,9 @@
       "title": "Executive Chairman of AMI Labs",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
       "feed_url": "https://podgod.ca/data/v1/personalities/yann-lecun.json",
-      "episode_count": 73,
-      "latest_episode_pub_date": "2026-12-22T04:30:00Z",
-      "revision": "4755d7d8b11f92a6d22cb9c7abda5eb25c94ed8a30a6609d688767046dcef4cb",
+      "episode_count": 74,
+      "latest_episode_pub_date": "2026-12-23T13:00:00Z",
+      "revision": "973e8fd3ab88b9f0658fc67d90e77cdd13f904950a4f2856f67a035892b17e2a",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {

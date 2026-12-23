@@ -4,8 +4,24 @@
   "name": "Mitchell Hashimoto",
   "title": "Co-founder of HashiCorp, Creator of Ghostty",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/mitchell-hashimoto.png?v=5c421628",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "episodes": [
+    {
+      "guid": "https://audio.listennotes.com/e/p/45af4f0decad496a88f03e6f66535547/",
+      "title": "How To Be A Great Engineer In The AI Era | Mitchell Hashimoto",
+      "podcast_title": "mbanerjeepalmer+listennotes 's Listen Later",
+      "description": "<strong>Podcast</strong>: <a href=\"https://www.listennotes.com/podcasts/the-peterman-pod-ryan-peterman-JhMCYUrdV59/\">The Peterman Pod</a> (LS 39 · TOP 2% <a href=\"https://www.listennotes.com/listen-score/\"><small>what is this?</small></a>)<br><strong>Episode</strong>: <a href=\"https://www.listennotes.com/e/45af4f0decad496a88f03e6f66535547/\">How To Be A Great Engineer In The AI Era | Mitchell Hashimoto</a><br><strong>Pub date</strong>: 2026-12-14<br><br><a href=\"https://www.listen411.com/?audio_url=https://audio.listennotes.com/e/p/45af4f0decad496a88f03e6f66535547/¬es=How To Be A Great Engineer In The AI Era | Mitchell Hashimoto\">Get Podcast Transcript →</a><br><em>powered by <a href=\"https://www.listen411.com/\">Listen411</a> - fast audio-to-text and summarization</em><br><br><img src=\"https://cdn-images-3.listennotes.com/podcasts/the-peterman-pod-ryan-peterman-2kxYj7D8bdN-JhMCYUrdV59.300x300.jpg\" width=\"150\" height=\"150\"></img><br><br><p>I asked Mitchell Hashimoto, co-founder of HashiCorp and creator of Rex + Ghostty, everything I could think of about writing software today given where AI is and how to make the most of the tools<br /><br />• My ergonomic keyboard project I mentioned, you can follow along here: https://read.compose.llc/<br />• The Kickstarter page for it: https://www.kickstarter.com/projects/ryanlpeterman/compose-simple-ergonomics-beautifully-done<br /><br />Podcast links:<br /><br />• YouTube: https://www.youtube.com/watch?v=qHrXR1KYVjg<br />• Apple: https://podcasts.apple.com/us/podcast/the-peterman-pod/id1777363835<br />• Transcript: https://www.developing.dev/p/e079-mitchell-hashimoto<br /><br />Thank you to this episode's sponsors for supporting my work:<br /><br />• WorkOS: makes your app Enterprise Ready with easy to use APIs to add SSO, SCIM, RBAC, and more in just a few lines of code, check them out at https://workos.com/<br />• Google Antigravity: build with agents in parallel on Google's agentic development platform, check them out at https://antigravity.google/<br /><br />Timestamps:<br /><br />(00:00) Intro<br />(00:41) Does he still read and write code<br />(08:25) AI slop is a good thing<br />(12:47) What level of engineer are models like today<br />(15:35) What skills remain valuable<br />(24:06) His current AI workflow<br />(28:23) Avoiding AI psychosis<br />(34:03) Do programming languages matter still<br />(36:52) GitHub isnt for serious software development<br />(44:25) How terminals and shells work<br />(54:44) New age terminal features<br />(57:46) His biggest performance win<br />(01:02:24) Why he decided to become an IC again<br />(01:08:20) His most controversial view<br />(01:09:23) Advice for new engineers<br />(01:12:19) Outro<br /><br />Where to find Mitchell:<br /><br />• Personal website: https://mitchellh.com/<br />• X / Twitter: https://x.com/mitchellh<br />• GitHub: https://github.com/mitchellh<br />• LinkedIn: https://www.linkedin.com/in/mitchellh<br />• YouTube: https://www.youtube.com/channel/UC0gjVbm7HY5GzDTo5NbQruA<br />• Hacker News: https://news.ycombinator.com/user?id=mitchellh<br /><br />Where to find Ryan:<br /><br />• Newsletter: https://www.developing.dev/<br />• X/Twitter: https://x.com/ryanlpeterman<br />• LinkedIn: https://www.linkedin.com/in/ryanlpeterman/<br />• Threads: https://www.threads.com/@ryanlpeterman<br />• Instagram: https://www.instagram.com/ryanlpeterman<br />• TikTok: https://www.tiktok.com/@ryanlpeterman<br /><br />Referenced in this episode:<br /><br />• Mitchell on reading the code: https://x.com/mitchellh/status/2072738025344565262<br />• Verified Garbage: https://verified-garbage.dev/<br />• Mitchell on understanding how computers work: https://xitter.cf/mitchellh/status/2119949990533673110<br />• Odin: https://odin-lang.org/<br />• My AI Adoption Journey: https://mitchellh.com/writing/my-ai-adoption-journey<br />• Mitchell on AI psychosis: https://x.com/mitchellh/status/2055380239711457578<br />• Terraform: https://developer.hashicorp.com/te",
+      "feed_url": "https://feeds.listennotes.com/listen/mbanerjeepalmerlistennotes-s-listen-later-RJjUv5sN-lC/rss/",
+      "audio_url": "https://audio.listennotes.com/e/p/45af4f0decad496a88f03e6f66535547.mp3",
+      "artwork_url": "https://cdn-images-3.listennotes.com/podcasts/the-peterman-pod-ryan-peterman-nJ2y-UQBErI-JhMCYUrdV59.1400x1400.jpg",
+      "podcast_artwork_url": "https://production.listennotes.com/web/image/4bbb6992f3cc4a5a98fa95fc08cb4513.jpg",
+      "duration": 4395,
+      "pub_date": "2026-12-22T08:38:44Z",
+      "episode_url": "https://www.listennotes.com/e/45af4f0decad496a88f03e6f66535547",
+      "language": "en",
+      "podcastindex_id": 65026763110,
+      "added_at": "2026-12-23T14:00:48.176051Z"
+    },
     {
       "guid": "4128fd56-528f-4a07-af29-5c521a1c6522",
       "title": "How To Be A Great Engineer In The AI Era | Mitchell Hashimoto",
@@ -668,5 +684,5 @@
       "added_at": "2026-12-14T20:12:04.600836Z"
     }
   ],
-  "revision": "6124499c241f5edf330574b0df54e5118bdeea5c6d849c58d9c8424bd2d674c8"
+  "revision": "51780a1438f2a532ad69b086e45ff6352078617ce45b17d885bfc03ed1ef7060"
 }

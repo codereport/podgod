@@ -4,8 +4,25 @@
   "name": "Yann LeCun",
   "title": "Executive Chairman of AMI Labs",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "episodes": [
+    {
+      "guid": "01a27675-e835-733b-8140-93acf73bc1c5",
+      "title": "Do Different AIs Share One Hidden Map? (Plato's Key & Yann LeCun's Platonic JEPA)",
+      "podcast_title": "Turing Post",
+      "description": "When two neural networks are trained separately on different data, or even completely different modalities like physics simulations and text, do they really build rotated versions of the same internal map of reality, and how far can a single geometric ...",
+      "feed_url": "https://rss.beehiiv.com/podcasts/01a1fd7d-bc69-7218-b92b-15451433ee97.xml",
+      "audio_url": "https://podcasts.beehiiv.com/c0879691-e34f-4a23-8b4b-b2d9c313d91d/01a1fd7d-bc69-7218-b92b-15451433ee97/01a27675-e835-7828-98e0-fa8ae0cd5de1/01a27675-e98a-705d-9b42-9405d88daeda.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/6a/05/126a05e6-21fb-00ca-b491-595679174c92/mza_12390184602279832794.png/600x600bb.jpg",
+      "collection_id": 1811089330,
+      "duration": 931,
+      "pub_date": "2026-12-23T13:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/do-different-ais-share-one-hidden-map-platos-key-yann/id1811089330?i=1000809068327&uo=4",
+      "language": "en",
+      "itunes_id": 1000809068327,
+      "added_at": "2026-12-23T14:00:48.176051Z"
+    },
     {
       "guid": "8b939106-bd43-11f1-a6c7-5be21225aa03",
       "title": "What Is Yann LeCun Cooking? JEPA Explained Simply",
@@ -1197,5 +1214,5 @@
       "title": "Informatique et sciences numériques (2015-2016) - Yann LeCun"
     }
   ],
-  "revision": "4755d7d8b11f92a6d22cb9c7abda5eb25c94ed8a30a6609d688767046dcef4cb"
+  "revision": "973e8fd3ab88b9f0658fc67d90e77cdd13f904950a4f2856f67a035892b17e2a"
 }

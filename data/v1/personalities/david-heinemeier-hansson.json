@@ -4,7 +4,7 @@
   "name": "David Heinemeier Hansson",
   "title": "Software developer and entrepreneur",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "episodes": [
     {
       "guid": "32f1bfea-bdf3-11f1-a227-afd2708c3f48",
@@ -17,7 +17,7 @@
       "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/0f/dd/390fdde6-be99-e9fe-10fe-3c363b192e7d/mza_118121173553925381.jpg/600x600bb.jpg",
       "collection_id": 6816954496,
       "duration": 2747,
-      "pub_date": "2026-12-20T09:30:00Z",
+      "pub_date": "2026-12-22T09:30:00Z",
       "episode_url": "https://podcasts.apple.com/us/podcast/is-linux-the-perfect-operating-system-omarchy/id6816954496?i=1000801873341&uo=4",
       "language": "en",
       "itunes_id": 1000801873341,
@@ -635,5 +635,5 @@
     }
   ],
   "nickname": "DHH",
-  "revision": "9d3397afa2e881ff72a5a072559653adbf1cf84eadffc9716dc82b8ba00fcfc4"
+  "revision": "4300b8f9b9e7df769662673511442bc5636eb653e818d544a6ecbe738d9cda08"
 }

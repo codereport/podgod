@@ -4,7 +4,7 @@
   "name": "Sundar Pichai",
   "title": "Google and Alphabet CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "episodes": [
     {
       "guid": "99a6b446-fc25-11f1-b126-5faafe7a4423",
@@ -575,7 +575,7 @@
       "feed_url": "https://feeds.simplecast.com/Nh1wIaXT",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/d13412e5-373f-49ef-b0d3-745a4f74427f/episodes/0ecd2a91-ead0-4b56-91d0-b970c36a3f73/audio/128/default.mp3?aid=rss_feed&awCollectionId=d13412e5-373f-49ef-b0d3-745a4f74427f&awEpisodeId=0ecd2a91-ead0-4b56-91d0-b970c36a3f73&feed=Nh1wIaXT",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4a/3d/d6/4a3dd6bb-e5f3-8712-0348-397a508e6781/mza_17784963783409167561.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/59/c8/8159c83b-ac6f-8ea9-3a95-b5b80278c60a/mza_13196264999670080110.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/51/e0/8c51e066-5a2b-37dc-3568-ad6ac7cd7444/mza_5236503999745076862.jpg/600x600bb.jpg",
       "collection_id": 1612281974,
       "duration": 2901,
       "pub_date": "2024-12-04T22:50:34Z",
@@ -706,7 +706,7 @@
       "feed_url": "https://feeds.simplecast.com/Nh1wIaXT",
       "audio_url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/d13412e5-373f-49ef-b0d3-745a4f74427f/episodes/de3adfb1-99f5-45fb-beda-50b5dcfea63c/audio/128/default.mp3?aid=rss_feed&awCollectionId=d13412e5-373f-49ef-b0d3-745a4f74427f&awEpisodeId=de3adfb1-99f5-45fb-beda-50b5dcfea63c&feed=Nh1wIaXT",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/59/c8/8159c83b-ac6f-8ea9-3a95-b5b80278c60a/mza_13196264999670080110.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/81/59/c8/8159c83b-ac6f-8ea9-3a95-b5b80278c60a/mza_13196264999670080110.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/51/e0/8c51e066-5a2b-37dc-3568-ad6ac7cd7444/mza_5236503999745076862.jpg/600x600bb.jpg",
       "collection_id": 1612281974,
       "duration": 2573,
       "pub_date": "2024-05-14T21:11:38Z",
@@ -764,5 +764,5 @@
       "added_at": "2026-12-01T03:56:28.904565Z"
     }
   ],
-  "revision": "a1302c9bde5dd562f37e6fa6538ff93e0e5ff3278e122de85762c1bdd01a6e2e"
+  "revision": "2e23e8780f5cb9c081b40cd841a7be1745da805951ac8e898579f57f989a1061"
 }
