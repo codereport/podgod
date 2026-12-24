@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "languages": [
     "ca",
     "cs",
@@ -65,7 +65,7 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
       "episode_count": 69,
       "latest_episode_pub_date": "2026-12-23T01:05:00Z",
-      "revision": "872dbfe8a73ba1c0a46831806adba87ab14b5e59bf1cfa7be98ad872bddd069a",
+      "revision": "6f2b917cb54b74ada0ca95c67fa3605581ef41acd3cca928924b05179cf7ab4c",
       "handle_entity_id": null
     },
     {
@@ -107,9 +107,9 @@
       "title": "Creator of Claude Code",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
-      "episode_count": 60,
-      "latest_episode_pub_date": "2026-12-23T08:05:00Z",
-      "revision": "839dc28dc4a6290987b16d8a1c200ce614a5d934217163045c0fc6597c4fb7c5",
+      "episode_count": 61,
+      "latest_episode_pub_date": "2026-12-23T10:29:55Z",
+      "revision": "bb047bb4b2610b95f6b7f93eafbe9ff09dcec9c415922c513da666bc73a0d929",
       "handle_entity_id": null
     },
     {
@@ -119,9 +119,9 @@
       "title": "Oxide CTO and software engineer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/bryan-cantrill.png?v=a8355a27",
       "feed_url": "https://podgod.ca/data/v1/personalities/bryan-cantrill.json",
-      "episode_count": 72,
-      "latest_episode_pub_date": "2026-12-17T15:00:00Z",
-      "revision": "377f1e7000536f2a0a1b769cde8fcb0c1bc2449f803da8f21a768942fa36eea9",
+      "episode_count": 74,
+      "latest_episode_pub_date": "2026-12-23T15:00:00Z",
+      "revision": "a0ec82d93de0a533cde5a465bf365a10a130ff0f775ab3c56135d07a35f2e3ff",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -200,8 +200,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
       "feed_url": "https://podgod.ca/data/v1/personalities/david-heinemeier-hansson.json",
       "episode_count": 38,
-      "latest_episode_pub_date": "2026-12-22T09:30:00Z",
-      "revision": "4300b8f9b9e7df769662673511442bc5636eb653e818d544a6ecbe738d9cda08",
+      "latest_episode_pub_date": "2026-12-24T09:30:00Z",
+      "revision": "3dacd5c0b97324fcfe0ff6a8b5ffcdcfb5aa94dcd571d78285681a0d54beb87a",
       "handle_entity_id": null,
       "nickname": "DHH"
     },
@@ -230,8 +230,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-21T11:29:42Z",
-      "revision": "23224b0c312cef44038f81a7a06d11edefa232b24f85377c2f6f9fc8841d98d0",
+      "latest_episode_pub_date": "2026-12-24T01:21:00Z",
+      "revision": "8a08e4c19a3bae5d33ef8da765f6b39cb29a96d500b4140457601628233117fb",
       "handle_entity_id": null
     },
     {
@@ -291,9 +291,9 @@
       "title": "Software engineer and hacker",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/george-hotz.png?v=f93a4e6c",
       "feed_url": "https://podgod.ca/data/v1/personalities/george-hotz.json",
-      "episode_count": 66,
-      "latest_episode_pub_date": "2026-12-17T16:00:00Z",
-      "revision": "123a62221bf0c8ff166bff6a0a650a98e5a17748db31b96282c8050abdee7864",
+      "episode_count": 67,
+      "latest_episode_pub_date": "2026-12-23T01:44:54Z",
+      "revision": "7c208809dbead681ee40f5b726ac0035e8ec6e11c945e1b15a23fb0e6f2e2de8",
       "handle_entity_id": null
     },
     {
@@ -318,8 +318,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "feed_url": "https://podgod.ca/data/v1/personalities/hasan-piker.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-23T00:11:00Z",
-      "revision": "581ddcc7c36884229acc5fb28927b54cc1254d38c7acdedeb0729526e70ff18d",
+      "latest_episode_pub_date": "2026-12-23T19:00:00Z",
+      "revision": "8c454df55d745f3fb0ecd97d6879aeb8bb1b63a7fcf7e67c173089dea5b433e3",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -351,8 +351,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
       "episode_count": 43,
-      "latest_episode_pub_date": "2026-12-21T08:00:00Z",
-      "revision": "b83674c2f1ea534fef65755dc4a227269e816754b29d4a309adafe66da63f594",
+      "latest_episode_pub_date": "2026-12-24T13:07:00Z",
+      "revision": "23fe7282f7f47b73fd91c59b7c3528148400e2f48068ecbffc6af1c571ecc60f",
       "handle_entity_id": null
     },
     {
@@ -376,7 +376,7 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/jeff-dean.json",
       "episode_count": 31,
       "latest_episode_pub_date": "2026-12-18T07:55:18Z",
-      "revision": "5ea686c1daf5ce8ea8b84d2c5cdc66cbdb54e1cf7b686d93b3ebda84636bfabc",
+      "revision": "2670dd3342c1e893b85683a80fadb6925ba6fb9cc141757ab6bd94bb7bcdde51",
       "handle_entity_id": null
     },
     {
@@ -390,8 +390,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-22T11:40:00Z",
-      "revision": "42357b4d85e6dcf4b04dc43d6e96ebf5028755b734b676ee8fa445c298d116c4",
+      "latest_episode_pub_date": "2026-12-23T20:54:52Z",
+      "revision": "22de40e6915f055580ba71b35e4e0108374a490e391e5e193d6ba08ee96e411c",
       "handle_entity_id": null
     },
     {
@@ -650,9 +650,9 @@
       "title": "Google and Alphabet CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
       "feed_url": "https://podgod.ca/data/v1/personalities/sundar-pichai.json",
-      "episode_count": 46,
-      "latest_episode_pub_date": "2026-12-20T03:34:27Z",
-      "revision": "2e23e8780f5cb9c081b40cd841a7be1745da805951ac8e898579f57f989a1061",
+      "episode_count": 47,
+      "latest_episode_pub_date": "2026-12-23T14:00:00Z",
+      "revision": "711b4a816c6f5ab1b392268771924ba1813aa58bed24e5e98e293a6198e235b4",
       "handle_entity_id": null
     },
     {
@@ -674,9 +674,9 @@
       "title": "Executive Chairman of AMI Labs",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
       "feed_url": "https://podgod.ca/data/v1/personalities/yann-lecun.json",
-      "episode_count": 74,
-      "latest_episode_pub_date": "2026-12-23T13:00:00Z",
-      "revision": "973e8fd3ab88b9f0658fc67d90e77cdd13f904950a4f2856f67a035892b17e2a",
+      "episode_count": 75,
+      "latest_episode_pub_date": "2026-12-24T13:00:00Z",
+      "revision": "c69294c214316ef3df7965a94609da4c863aadc622c7662e22b29caea7972cc5",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {

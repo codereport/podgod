@@ -4,8 +4,25 @@
   "name": "Hasan Piker",
   "title": "Political commentator and streamer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "episodes": [
+    {
+      "guid": "WY2uxOMlN8FIjIhrD2WIw6g9m90B72Tj",
+      "title": "Should Hasan Piker Be Allowed Online? | URL",
+      "podcast_title": "URL",
+      "description": "Hasan is here to talk about the internet!\nURL PODCAST\nApple: https://apple.co/4iNuwIZ\nSpotify: https://bit.ly/4fnZojp\n0:00 intro\n4:02 hasan piker’s relationship with the internet\n22:15 brief debrief detour\n27:03 verifying questions\n33:34 chanse’s corner\n40:00 does it belong on the jumbotron?\n48:26 back to verifying questions\n57:39 on-lineup\n1:06:42 should hasan piker be allowed online??\nSUBSCRIBE: https://bit.ly/4hpe1Wd\nWEAR OUR JOKES: https://smosh.com\nWHO YOU HEAR\nCourtney Miller // https://www.instagram.com/co_mill/\nChanse McCrary // https://www.instagram.com/phatchanse/\nHasan Piker // https://www.instagram.com/hasandpiker/\nWHO YOU DON’T HEAR (usually)\nDirector: Nicole Blacklock\nEditor: Patrick Horba\nDirector, Smoshalike: Nicole Blacklock\nProducer, Smoshalike: Jonathan Hyon\nProduction Designer: Cassie Vance\nArt Director: Adrian Sheen, Erin Kuschner, Josie Bellerby\nAssistant Art Director: Alexander Norman, Courtney Chapman\nWardrobe Supervisor: Julia Rosner\nProp Master: Abigail Schmidt, Bridgette Baron, Lunora Reyes\nStage Manager: Alex Aguilar\nArt Coordinator: Alex Mollo\nSet Dresser: Sam Crainich\nHMUA: Gabriela Vega\nDirector of Audio: Scott Neff\nAudio Technician: Matt Taylor\nAudio Mixer: Michael Alaynick\nAudio Utility: Evan Freeman\nDirector of Photography: James Hull, Brennan Iketani\nCinematographer: Eric Wann\nCamera Operator: Joshua Vazquez, Matthew Faulkner, Susie Shircliff\nAssistant Director: Diego Lopez de Anda\nExecutive Vice President of Production: Amanda Barnes\nDirector of Production: Alexcina Figueroa\nProduction Manager: Geneva Faye, Janett Mendez\nProduction Coordinator: Zianne Hoover, Oliver Wehlander\nProduction Assistant: Caroline Smith, Myles Dement\nDirector of Post Production: Luke Baker\nDIT/Lead AE: Matt Duran\nDIT/AE: Beni Kimuene, Lauren Broussard\nPost Production Coordinator: Ariana Martinez\nDirector of IT: Tim Baker\nIT & Equipment Coordinator: Lopati Ho Chee\nSound Editor: Gareth Hird\nSenior Motion & Branding Designer: Christie Hauck\nSenior Graphic Designer: Jay Taylor\nGraphic Designer: Monica Ravitch\nDirector of Channel Operations: Lizzy Jones\nChannel Operations Manager: Audrey Carganilla\nChannel Operations Coordinator: Sabrina Lieberman\nSocial Media Manager: Kim Wilborn\nSocial Media Coordinator: Margaux Bernales\nSocial Editor: Vida Robbins\nDirector for Business Development: Chloe Mays\nProducer for Business Development: Liz Kummer\nMerchandising Manager: Mallory Myers\nOperations Manager: Marshall A. Pease\nOperations Coordinator: Sara Faltersack\nFront Office Receptionist: Kaitlyn Elting\nFinancial Operations Specialist: Natalie Lewis\nDirector of Talent: Candra Nazzaro\nPeople & Culture Manager: Katie Fink\nPeople & Culture Coordinator: Hannah Merritt\nCEO: Alessandra Catanese\nExecutive Producers: Anthony Padilla, Ian Hecox\nCCO: Cory Midgarden\nEVP of Programming & Development: Kiana Parker\nProgramming ...",
+      "feed_url": "https://rss.pdrl.fm/c878cf/audioboom.com/channels/5154265.rss",
+      "audio_url": "https://pscrb.fm/rss/p/tracking.swap.fm/track/v9Uiw3bGr54f6BVZKSyc/serve.castfire.com/audio/8959659/8959659_2026-11-06-223059.192.mp3?rssID=6769",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d4/ee/e4/d4eee479-928a-5aa1-b66d-aff82742a4cd/mza_3174666414252791401.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1b/8b/1f/1b8b1fe1-6c8d-ef57-6f49-b0069e430fce/mza_17592241659094992174.jpg/600x600bb.jpg",
+      "collection_id": 1812733220,
+      "duration": 4162,
+      "pub_date": "2026-12-23T19:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/should-hasan-piker-be-allowed-online-url/id1812733220?i=1000809114711&uo=4",
+      "language": "en",
+      "itunes_id": 1000809114711,
+      "added_at": "2026-12-24T14:00:44.601759Z"
+    },
     {
       "guid": "572d8080-1987-11f1-960d-1b9ed57cb4e2",
       "title": "Ethan Klein Doxes Tamara Joseph + Hasan Piker Has Fallen In Love With Us… | Just Trish",
@@ -1671,22 +1688,6 @@
       "language": "en",
       "itunes_id": 1000785598924,
       "added_at": "2026-08-25T14:36:30.597371Z"
-    },
-    {
-      "guid": "ef280ba2-9fcf-11f1-ac89-4bf5b0d2c691",
-      "title": "Donald Trump Watches our Show! | Fear&",
-      "podcast_title": "Fear&",
-      "description": "Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/QCD3550222091",
-      "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/433/claritaspod.com/measure/traffic.megaphone.fm/QCD9147922905.mp3",
-      "artwork_url": "https://megaphone.imgix.net/podcasts/30ed2f4e-54dd-11ef-ba13-9fdd3ef43b1c/image/58ee851ae035103237cd3bb54b2e9464.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "podcast_artwork_url": "https://megaphone.imgix.net/podcasts/30ed2f4e-54dd-11ef-ba13-9fdd3ef43b1c/image/58ee851ae035103237cd3bb54b2e9464.jpeg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "duration": 3757,
-      "pub_date": "2026-08-24T18:35:00Z",
-      "episode_url": null,
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-5601816",
-      "added_at": "2026-08-25T14:36:30.597371Z"
     }
   ],
   "hosted_podcasts": [
@@ -1695,5 +1696,5 @@
       "title": "Fear&"
     }
   ],
-  "revision": "581ddcc7c36884229acc5fb28927b54cc1254d38c7acdedeb0729526e70ff18d"
+  "revision": "8c454df55d745f3fb0ecd97d6879aeb8bb1b63a7fcf7e67c173089dea5b433e3"
 }

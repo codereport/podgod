@@ -4,7 +4,7 @@
   "name": "Jeff Dean",
   "title": "Google senior fellow and researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/jeff-dean.png?v=35e65948",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "episodes": [
     {
       "guid": "cb45c9a7-bfc5-42dc-b288-ab826797abe0",
@@ -439,7 +439,7 @@
       "feed_url": "https://anchor.fm/s/faee4288/podcast/rss",
       "audio_url": "https://anchor.fm/s/faee4288/podcast/play/123881312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-6%2F429373202-44100-2-018a9c9babf7c.mp3",
       "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b4/93/e0/b493e03a-56ee-eaa0-0063-7d4c4dbcec27/mza_6091422601782351505.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/59/19/77/591977b5-cdd1-684e-4e4d-31782430246a/mza_14564177622597926799.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4b/fb/b8/4bfbb8f9-1a30-b153-eeb4-329123d1982d/mza_14242508271274768362.jpg/600x600bb.jpg",
       "collection_id": 1768158409,
       "duration": 3111,
       "pub_date": "2026-08-06T22:15:47Z",
@@ -534,5 +534,5 @@
       "added_at": "2026-08-14T17:11:57.250464Z"
     }
   ],
-  "revision": "5ea686c1daf5ce8ea8b84d2c5cdc66cbdb54e1cf7b686d93b3ebda84636bfabc"
+  "revision": "2670dd3342c1e893b85683a80fadb6925ba6fb9cc141757ab6bd94bb7bcdde51"
 }

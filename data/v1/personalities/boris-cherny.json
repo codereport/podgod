@@ -4,8 +4,24 @@
   "name": "Boris Cherny",
   "title": "Creator of Claude Code",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "episodes": [
+    {
+      "guid": "cfdb4296-2cec-4b72-87c4-fbe8ff491b80",
+      "title": "A 49-Minute Horror Film Made of Pure Code, the AI Nobody Trained, and the Watchdog Inside Anthropic",
+      "podcast_title": "The Little Daily A.I. Podcast",
+      "description": "<p>Four stories about a movie no video model made, a language model nobody trained, ads moving into the answers, and who watches the AI that builds AI. Ethan Mollick says Claude Opus 5.6 made a 49-minute film of The Call of Cthulhu from 87,000 lines of code, with no image or video model; and OpenArt launched an IP Safety Check for AI video, built with CopySight, that flags possible copyright and likeness matches frame by frame. Vals AI had 200 Codex agents running GPT-Ada hand-write a 100-million-parameter transformer in 73 hours with no training, beating classic compressors on Wikipedia text; Mollick's agent-run study found 52% of Opus 5.6's work on 5,327 job tasks was ready to use; Boris Cherny says Claude now writes nearly all code merged at Anthropic; and JFrog found 8,000+ malicious agent skills on skills.sh. The Wall Street Journal reports Google is testing ads inside AI Overviews and AI Mode, including a 'Sponsored' section pilot called Intentional Discovery; Grammarly's parent Superhuman agreed to pay $3 million to $3.5 million to settle the Expert Review suit; and Friend now charges $999 a month for its pendant plus agent. METR spent two months inside Anthropic and found its agent monitoring could plausibly have been evaded by well-executed attacks (with caveats it spells out), as Anthropic reported 75% of its analysis and building work now runs with agents doing most of the job, Axios reported insiders calling its pacing pledge largely hollow, and OpenAI said every inference research job now needs an approved safety case. Plus quick hits: Arc shuts down over the AI security arms race, Nvidia's $70B+ investing year, SAP's reported $3B Pigment deal, Epoch AI on laptop-sized models, Google's Antigravity mobile apps, Anthropic's OSS Scanner, the chip export bills on President Trump's desk and China's response, and UK police AI transcription.</p><p><strong>Platforms in this episode:</strong><br><strong>Video: a movie no video model made</strong><br>• Machines I Built in My Sleep (Ethan Mollick, One Useful Thing): <a href=\"https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep\">https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</a><br>• OpenArt introduces IP Safety Check for AI-generated videos (Business Wire): <a href=\"https://www.businesswire.com/news/home/20261222149213/en/\">https://www.businesswire.com/news/home/20261222149213/en/</a><br>• OpenArt: <a href=\"https://openart.ai\">https://openart.ai</a><br>• CopySight: <a href=\"https://copysight.ai\">https://copysight.ai</a><br><strong>Building: the language model nobody trained</strong><br>• A Language Model Built by Hand (Vals AI): <a href=\"https://www.vals.ai/research/hand-built-language-model\">https://www.vals.ai/research/hand-built-language-model</a><br>• The software singularity (Boris Cherny): <a href=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\">https://borischerny.com/ai/2026/12/21/software-singularity.html</a><br>• LeaderboardCoup: 8,000+ malicious skills on skills.sh (JFrog Security Research): <a href=\"https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</a><br>• Claude: <a href=\"https://claude.ai\">https://claude.ai</a><br><strong>Marketing: the ads move into the answers</strong><br>• Google reportedly testing new advertising features in AI search results (SiliconANGLE, on the WSJ report): <a href=\"https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/\">https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/</a><br>• Google's AI-powered answers are squeezing its cash cow (Wall Street Journal): <a href=\"https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1\">https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45",
+      "feed_url": "https://feeds.transistor.fm/the-little-daily-a-i-podcast",
+      "audio_url": "https://media.transistor.fm/a28fa6c2/7b630c97.mp3",
+      "artwork_url": "https://img.transistorcdn.com/agMyRWVjteQ-k0QHRQD91lAPUJCF2Q1JYL6kp2I874k/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8xZDE1/OGI0OGM0MWUwMmU0/OTk0OTcxZGZlYWQ5/OTY1MS5qcGVn.jpg",
+      "podcast_artwork_url": "https://img.transistorcdn.com/agMyRWVjteQ-k0QHRQD91lAPUJCF2Q1JYL6kp2I874k/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8xZDE1/OGI0OGM0MWUwMmU0/OTk0OTcxZGZlYWQ5/OTY1MS5qcGVn.jpg",
+      "duration": 882,
+      "pub_date": "2026-12-23T10:29:55Z",
+      "episode_url": "https://share.transistor.fm/s/a28fa6c2",
+      "language": "en",
+      "podcastindex_id": 65065900836,
+      "added_at": "2026-12-24T14:00:44.601759Z"
+    },
     {
       "guid": "4a4eec18-cc4d-11f1-96a5-93bc9e9fad78",
       "title": "AGENT THREADS. How to SHIP like Boris Cherny. Ralph Wiggum in Claude Code.",
@@ -1002,5 +1018,5 @@
       "language": "en"
     }
   ],
-  "revision": "839dc28dc4a6290987b16d8a1c200ce614a5d934217163045c0fc6597c4fb7c5"
+  "revision": "bb047bb4b2610b95f6b7f93eafbe9ff09dcec9c415922c513da666bc73a0d929"
 }

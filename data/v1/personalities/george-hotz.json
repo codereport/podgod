@@ -4,8 +4,24 @@
   "name": "George Hotz",
   "title": "Software engineer and hacker",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/george-hotz.png?v=f93a4e6c",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "episodes": [
+    {
+      "guid": "a4290223-9b6d-41f0-ad86-d149b06c7fb7",
+      "title": "Geohot Admits AI Is Smarter Than Him: What Happens When Intelligence Gets Cheap?",
+      "podcast_title": "Mouse on the Road",
+      "description": "<p>George Hotz, the legendary hacker who unlocked the first iPhone at seventeen, helped crack the PlayStation 3, and founded the self-driving company comma.ai, once openly questioned AI's coding ability. Now he admits that the AI of three tech companies has surpassed him in some of the technical areas he knows best.</p><p><br></p><p>When top-level intelligence can be copied at scale, when professional skills keep losing value, and when the knowledge and experience a person built over decades can be summoned at low cost, how much is the intelligence we used to be proud of still worth?</p><p><br></p><p>In this episode, I talk about George Hotz's change of heart, the falling price of intelligence, career risk, the concentration of AI power, and what ordinary people may face in the future.</p><p><br></p><p>#AI #ArtificialIntelligence #GeorgeHotz #geohot #FutureOfWork #Tech #MouseOnTheRoad</p>",
+      "feed_url": "https://anchor.fm/s/1175f82ec/podcast/rss",
+      "audio_url": "https://anchor.fm/s/1175f82ec/podcast/play/132032914/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F7c830dfe-3707-af93-759c-6e4f36ec9291.mp3",
+      "artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46771027/46771027-1797990281041-33fdb51c5545d8.jpg",
+      "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46771027/46771027-1796877498147-984a68053f976.jpg",
+      "duration": 861,
+      "pub_date": "2026-12-23T01:44:54Z",
+      "episode_url": "https://podcasters.spotify.com/pod/show/mw3/episodes/Geohot-Admits-AI-Is-Smarter-Than-Him-What-Happens-When-Intelligence-Gets-Cheap-e3urqui",
+      "language": "en",
+      "podcastindex_id": 65076715758,
+      "added_at": "2026-12-24T14:00:44.601759Z"
+    },
     {
       "guid": "305e39cf5132e8ea592a57a64b9385ce",
       "title": "Speicherkrise schon vorbei? | #52",
@@ -1069,5 +1085,5 @@
       "added_at": "2026-11-18T02:38:20.739306Z"
     }
   ],
-  "revision": "123a62221bf0c8ff166bff6a0a650a98e5a17748db31b96282c8050abdee7864"
+  "revision": "7c208809dbead681ee40f5b726ac0035e8ec6e11c945e1b15a23fb0e6f2e2de8"
 }
