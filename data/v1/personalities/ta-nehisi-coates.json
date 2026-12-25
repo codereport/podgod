@@ -4,8 +4,25 @@
   "name": "Ta-Nehisi Coates",
   "title": "Author and journalist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/ta-nehisi-coates.png?v=742d7d8d",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "episodes": [
+    {
+      "guid": "15minutos-podcast-entre-o-mundo-e-eu",
+      "title": "Resumo: Entre o mundo e eu (Ta-Nehisi Coates)",
+      "podcast_title": "15 minutos — resumos de livros",
+      "description": "Resumo independente do 15 minutos. Nao e o audiolivro e nao contem trechos do livro.\nPara quem e: Para quem quer entender, pela voz de um pai, o que significa crescer com medo no corpo e educar um filho negro num país violento. Também serve a quem quer discutir o livro com senso crítico, já que ele provocou elogios fortes e objeções sérias.\nTres ideias do episodio:\n- As regras que protegem alguém na rua podem virar correntes em outro lugar, e é essa herança ambígua que o livro examina.\n- Para o autor, a raça é uma crença com efeitos reais, e é o dano, mais do que uma essência, o que separa as pessoas.\n- Tratar a escravidão como pessoas concretas, e não como números, é uma forma de combater a desumanização.\nO podcast \"15 minutos\" tem o catalogo completo de resumos em 15min.com.br, com audio, quiz e trilhas de leitura, por R$ 2,99. Baixe o app: www.15min.com.br — disponivel na App Store e no Google Play.",
+      "feed_url": "https://worldinstories.tech/quinze/podcast/feed.xml",
+      "audio_url": "https://worldinstories.tech/quinze/podcast/ep/entre-o-mundo-e-eu.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/18/ed/b118ed83-6f20-3243-a42a-64fbc5313428/mza_3219143606555183988.png/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b1/18/ed/b118ed83-6f20-3243-a42a-64fbc5313428/mza_3219143606555183988.png/600x600bb.jpg",
+      "collection_id": 6825252370,
+      "duration": 884,
+      "pub_date": "2026-12-25T03:28:38Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/resumo-entre-o-mundo-e-eu-ta-nehisi-coates/id6825252370?i=1000809331623&uo=4",
+      "language": "pt",
+      "itunes_id": 1000809331623,
+      "added_at": "2026-12-25T14:00:50.588869Z"
+    },
     {
       "guid": "thepalfestpodcast.podbean.com/27ba0bbf-9504-3bbe-bb31-d81b15e83f54",
       "title": "On Freedom: Tareq Baconi, Ta-Nehisi Coates & Nesrine Malik",
@@ -341,5 +358,5 @@
       "added_at": "2026-08-07T20:05:28.441349Z"
     }
   ],
-  "revision": "4f676dd086e199468aabaf5699f2168802dda24f43e1335985ca74053bc98ac0"
+  "revision": "d6d78558ff6940a439da83c71da7e73debd6c04387eed901a7a32d6b965873a8"
 }

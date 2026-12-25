@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "languages": [
     "ca",
     "cs",
@@ -64,8 +64,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
       "episode_count": 69,
-      "latest_episode_pub_date": "2026-12-23T01:05:00Z",
-      "revision": "6f2b917cb54b74ada0ca95c67fa3605581ef41acd3cca928924b05179cf7ab4c",
+      "latest_episode_pub_date": "2026-12-25T01:05:00Z",
+      "revision": "9e6cb2d935a52bdb4810b58fc39943759c4a35d53efb6dd68c7b21580c1b7117",
       "handle_entity_id": null
     },
     {
@@ -107,9 +107,9 @@
       "title": "Creator of Claude Code",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
-      "episode_count": 61,
-      "latest_episode_pub_date": "2026-12-23T10:29:55Z",
-      "revision": "bb047bb4b2610b95f6b7f93eafbe9ff09dcec9c415922c513da666bc73a0d929",
+      "episode_count": 62,
+      "latest_episode_pub_date": "2026-12-24T03:37:05Z",
+      "revision": "c67cf87e8b4e58d2f37640f569381ffa81dbf4c45873f9a85dc0266a5aecc491",
       "handle_entity_id": null
     },
     {
@@ -242,8 +242,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
       "feed_url": "https://podgod.ca/data/v1/personalities/ezra-klein.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-22T10:00:00Z",
-      "revision": "bdde2c572e76a3fad87c8a3a69a269e6ac0cd6a2dc10fe674368c23410ec3334",
+      "latest_episode_pub_date": "2026-12-24T21:15:00Z",
+      "revision": "c8800149ae7bdd01b05f17a9fcd9684e4debfc8fe70d6c517eaa7cb178eccab2",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -517,8 +517,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
       "feed_url": "https://podgod.ca/data/v1/personalities/palmer-luckey.json",
       "episode_count": 67,
-      "latest_episode_pub_date": "2026-12-21T11:06:42Z",
-      "revision": "b37cb826a767830289ad343091f344cd372bdaaa3d865f77771ab276f7d6be28",
+      "latest_episode_pub_date": "2026-12-25T00:55:00Z",
+      "revision": "33aa8ee975e7c716c351ff428522f0ffd3c0151042a07b68c0d3747d29c071ac",
       "handle_entity_id": null
     },
     {
@@ -620,8 +620,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "feed_url": "https://podgod.ca/data/v1/personalities/stavros-halkias.json",
       "episode_count": 250,
-      "latest_episode_pub_date": "2026-12-21T11:00:00Z",
-      "revision": "7c7fcacaa89e75830a912783d774a0bfb0c2dd2d3984a6c429546f41ae98c566",
+      "latest_episode_pub_date": "2026-12-25T11:00:00Z",
+      "revision": "ff46c618f6ffd7c7f9a72286b5f0e44fe826962107f550f166c40ad9ac006ef1",
       "handle_entity_id": null,
       "nickname": "Stavvy",
       "hosted_podcasts": [
@@ -662,9 +662,9 @@
       "title": "Author and journalist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ta-nehisi-coates.png?v=742d7d8d",
       "feed_url": "https://podgod.ca/data/v1/personalities/ta-nehisi-coates.json",
-      "episode_count": 20,
-      "latest_episode_pub_date": "2026-10-29T12:51:11Z",
-      "revision": "4f676dd086e199468aabaf5699f2168802dda24f43e1335985ca74053bc98ac0",
+      "episode_count": 21,
+      "latest_episode_pub_date": "2026-12-25T03:28:38Z",
+      "revision": "d6d78558ff6940a439da83c71da7e73debd6c04387eed901a7a32d6b965873a8",
       "handle_entity_id": null
     },
     {
@@ -676,7 +676,7 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/yann-lecun.json",
       "episode_count": 75,
       "latest_episode_pub_date": "2026-12-24T13:00:00Z",
-      "revision": "c69294c214316ef3df7965a94609da4c863aadc622c7662e22b29caea7972cc5",
+      "revision": "40b766c5849450c6747d2441994afe764b06953c48fbd44ed8cc5a4a3f99e1ac",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {

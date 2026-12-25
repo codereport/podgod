@@ -4,8 +4,24 @@
   "name": "Boris Cherny",
   "title": "Creator of Claude Code",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "episodes": [
+    {
+      "guid": "cacbd104-0217-4db7-99c5-b13dd6c350e0",
+      "title": "EP527 – Claude Code 之父：AI 把程式全寫完了，工程師現在在做什麼？",
+      "podcast_title": "AI懶人報",
+      "description": "<p><br />Claude Code 的程式碼，現在百分之百都是 Claude 寫的。那本來負責寫程式的人，每天在做什麼？ \n<br /> <br />\n這支影片整理 Lex Fridman 訪問 Anthropic 兩位工程主管的內容：Claude Code 的創造者 Boris Cherny，還有帶 Claude 平台工程團隊的 Katelyn Lesse。從捨不得放手、同時開六個視窗，到請 AI 檢查 AI、問對問題，最後是不會寫程式的人也能做出自己想要的軟體。 \n<br /> <br />\n🎙 完整訪談 \n<br />Lex Fridman｜Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507 \n<br /><a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">https://www.youtube.com/watch?v=Ghu6Od2nCuA</a> \n<br /> <br />\n📌 查證來源 \n<br />Lex Fridman｜這一集的官方逐字稿 \n<br /><a href=\"https://lexfridman.com/boris-cherny-katelyn-lesse-transcript\">https://lexfridman.com/boris-cherny-katelyn-lesse-transcript</a> \n<br />Boris Cherny 個人網站 \n<br /><a href=\"https://borischerny.com/\">https://borischerny.com/</a> \n<br />Katelyn Lesse 個人網站 \n<br /><a href=\"https://katelynlesse.com\">https://katelynlesse.com</a> \n<br />Claude 官方部落格｜Claude Code 比賽得獎者 \n<br /><a href=\"https://claude.com/blog/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon\">https://claude.com/blog/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon</a> \n<br />Rich Sutton｜The Bitter Lesson \n<br /><a href=\"http://www.incompleteideas.net/IncIdeas/BitterLesson.html\">http://www.incompleteideas.net/IncIdeas/BitterLesson.html</a> \n<br /> <br />\n🎬 參考影片 \n<br />Lenny's Podcast｜Head of Claude Code: What happens after coding is solved | Boris Cherny \n<br /><a href=\"https://www.youtube.com/watch?v=We7BZVKbCVw\">https://www.youtube.com/watch?v=We7BZVKbCVw</a> \n<br />Sequoia Capital｜Anthropic's Boris Cherny: Why Coding Is Solved, and What Comes Next \n<br /><a href=\"https://www.youtube.com/watch?v=SlGRN8jh2RI\">https://www.youtube.com/watch?v=SlGRN8jh2RI</a> \n<br />Y Combinator｜Boris Cherny: We Cut 80% of Claude Code’s Prompt \n<br /><a href=\"https://www.youtube.com/watch?v=qyPCVqFUyDo\">https://www.youtube.com/watch?v=qyPCVqFUyDo</a> \n<br />The Pragmatic Engineer｜Building Claude Code with Boris Cherny \n<br /><a href=\"https://www.youtube.com/watch?v=julbw1JuAz0\">https://www.youtube.com/watch?v=julbw1JuAz0</a> \n<br />Ryan Peterman｜Boris Cherny (Creator of Claude Code) On What Grew His Career And Building at Anthropic \n<br /><a href=\"https://www.youtube.com/watch?v=AmdLVWMdjOk\">https://www.youtube.com/watch?v=AmdLVWMdjOk</a> \n<br /> <br />\n🖼 畫面來源 \n<br />・訪談畫面：Lex Fridman Podcast（片中標示出處） \n<br />・ENIAC 照片：U.S. Army（公有領域） \n<br />・打孔卡照片：Pete Birkinshaw，CC BY 2.0，Wikimedia Commons \n<br />・抄寫員畫像、印刷工坊木刻版畫：Jean Miélot 像、Jost Amman（公有領域），Wikimedia Commons \n<br />・Jarred Sumner 頭像：本人 GitHub \n<br />・Claude、Anthropic 標誌：Wikimedia Commons \n<br /> <br />\n#ClaudeCode #Claude #Anthropic #AI寫程式 #AI懶人報 \n<br /> <br />\n歡迎請我喝杯咖啡，幫助我繼續把節目做得更好唷～！ \n<br />👉 <a href=\"https://buymeacoffee.com/ailanrenbao\">https://buymeacoffee.com/ailanrenbao</a> \n<br />--<br />\nHosting provided by <a href=\"https://www.soundon.fm/\">SoundOn</a> </p>",
+      "feed_url": "https://feeds.soundon.fm/podcasts/ca974d36-6fcc-46fc-a339-ba7ed8902c80.xml",
+      "audio_url": "https://rss.soundon.fm/rssf/ca974d36-6fcc-46fc-a339-ba7ed8902c80/feedurl/cacbd104-0217-4db7-99c5-b13dd6c350e0/rssFileVip.mp3?timestamp=1798099574829",
+      "artwork_url": "https://files.soundon.fm/1798083450912-e8eb29af-d0cb-4499-b1f6-bd32638778b3.jpeg",
+      "podcast_artwork_url": "https://files.soundon.fm/1749486556047-0f418025-eb0d-4168-8a00-398627b66aa3.jpg",
+      "duration": 773,
+      "pub_date": "2026-12-24T03:37:05Z",
+      "episode_url": "https://player.soundon.fm/p/ca974d36-6fcc-46fc-a339-ba7ed8902c80/episodes/cacbd104-0217-4db7-99c5-b13dd6c350e0",
+      "language": "zh",
+      "podcastindex_id": 65117493182,
+      "added_at": "2026-12-25T14:00:50.588869Z"
+    },
     {
       "guid": "cfdb4296-2cec-4b72-87c4-fbe8ff491b80",
       "title": "A 49-Minute Horror Film Made of Pure Code, the AI Nobody Trained, and the Watchdog Inside Anthropic",
@@ -1018,5 +1034,5 @@
       "language": "en"
     }
   ],
-  "revision": "bb047bb4b2610b95f6b7f93eafbe9ff09dcec9c415922c513da666bc73a0d929"
+  "revision": "c67cf87e8b4e58d2f37640f569381ffa81dbf4c45873f9a85dc0266a5aecc491"
 }

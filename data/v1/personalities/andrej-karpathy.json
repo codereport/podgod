@@ -4,7 +4,7 @@
   "name": "Andrej Karpathy",
   "title": "AI researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "episodes": [
     {
       "guid": "07def732-cc4e-11f1-9489-735b938fd15c",
@@ -16,7 +16,7 @@
       "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/07def732-cc4e-11f1-9489-735b938fd15c/image/5275dae718817430354c858a83cc886c.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "duration": 5064,
-      "pub_date": "2026-12-23T01:05:00Z",
+      "pub_date": "2026-12-25T01:05:00Z",
       "episode_url": "",
       "language": "en",
       "podcastindex_id": 63800430300,
@@ -32,7 +32,7 @@
       "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/ce422026-cc4d-11f1-9ca1-af9c3f3ffe15/image/b721acd5311a930332b620fe45a8871b.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "duration": 3906,
-      "pub_date": "2026-12-23T00:35:00Z",
+      "pub_date": "2026-12-25T00:35:00Z",
       "episode_url": "",
       "language": "en",
       "podcastindex_id": 63800430301,
@@ -48,7 +48,7 @@
       "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/b6bd29c8-cc4d-11f1-afbd-37d5f554b8b8/image/d7be7aca36f9535f74a2fb5580b3c615.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/f5a1e078-cc4a-11f1-b0aa-d7d0bc5ffb22/image/8fb5cc40379a618275c64c3243890a24.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "duration": 7589,
-      "pub_date": "2026-12-23T00:05:00Z",
+      "pub_date": "2026-12-25T00:05:00Z",
       "episode_url": "",
       "language": "en",
       "podcastindex_id": 63786982718,
@@ -1150,5 +1150,5 @@
       "language": "zh"
     }
   ],
-  "revision": "6f2b917cb54b74ada0ca95c67fa3605581ef41acd3cca928924b05179cf7ab4c"
+  "revision": "9e6cb2d935a52bdb4810b58fc39943759c4a35d53efb6dd68c7b21580c1b7117"
 }
