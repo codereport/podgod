@@ -4,8 +4,25 @@
   "name": "Yann LeCun",
   "title": "Executive Chairman of AMI Labs",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "episodes": [
+    {
+      "guid": "tharadhol.podbean.com/4ec8ac27-49bf-3cdf-b95c-046220b7f8c5",
+      "title": "อวสาน ChatGPT? รู้จัก JEPA อาวุธลับ 3.4 หมื่นล้านของ Yann LeCun ที่จะมาล้ม LLM | Geek Daily EP458",
+      "podcast_title": "Geek Forever’s Podcast",
+      "description": "แค่โพสต์ประโยคเดียวของนักศึกษาจีน กับอิโมจิดวงตาสองข้างของ Yann LeCun ทำเอาโลก AI แทบแตก ทุกคนตั้งคำถามเดียวกันว่า นี่คือจุดจบของ ChatGPT แล้วหรือยัง\n\nคำถามนี้ไม่ได้เว่อร์ เพราะเจ้าพ่อ AI คนนี้ยอมลาออกจาก Meta พร้อมหอบเงินลงทุนกว่า 3.4 หมื่นล้านบาท มาเดิมพันกับ JEPA เพื่อพิสูจน์ว่าโมเดลภาษาที่คนทั้งโลกใช้อยู่คือทางตัน\n\nแต่เบื้องหลังกระแสนี้ อะไรคือของจริง อะไรคือข่าวลือ และ AI ที่คุณใช้ทุกวันกำลังจะตกยุคจริงไหม ไปหาคำตอบกัน\n\n========================= \n\nสนับสนุนโดย Inspire English \n\n========================= \n\n 📍ปรึกษาและแนะนำ Corporate Training\n\nติดต่อสอบถามได้ที่เบอร์ 086-4459536 / 081-6149169\n\nหรือ Email : info@inspire-english.in.th \n\nอ่านรายละเอียดเพิ่มเติมได้ที่ https://www.inspire-english.in.th/corporate-course/\n\n#เรียนรู้ผ่านการใช้จริง #มากกว่าการเรียนภาษา #InspireEnglish\n\n#JEPA #YannLeCun #AMILabs #LLM #ChatGPT #AI #WorldModel #VJEPA2 #ข่าวAI #เทคโนโลยีAI #ปัญญาประดิษฐ์ #อนาคตAI #หุ่นยนต์AI #MetaAI #AI2026 #AI2027 #วิเคราะห์เทคโนโลยี #ความรู้AI #geekdaily #geekforeverpodcast",
+      "feed_url": "https://feed.podbean.com/tharadhol/feed.xml",
+      "audio_url": "https://mcdn.podbean.com/mf/web/3rgeya54hj3w778m/GeekDailyEP458.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/32/bf/64/32bf64f9-79d2-e12f-dd79-5017e926af46/mza_296573422337406499.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/b2/34/ba/b234ba1c-e096-4f29-07bf-ad4b9a87671d/mza_7906769072432773945.jpg/600x600bb.jpg",
+      "collection_id": 1460518678,
+      "duration": 868,
+      "pub_date": "2026-12-26T05:30:54Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/%E0%B8%AD%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%99-chatgpt-%E0%B8%A3-%E0%B8%88-%E0%B8%81-jepa-%E0%B8%AD%E0%B8%B2%E0%B8%A7-%E0%B8%98%E0%B8%A5-%E0%B8%9A-3-4-%E0%B8%AB%E0%B8%A1-%E0%B8%99%E0%B8%A5-%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87-yann/id1460518678?i=1000809460162&uo=4",
+      "language": "th",
+      "itunes_id": 1000809460162,
+      "added_at": "2026-12-26T14:00:45.635713Z"
+    },
     {
       "guid": "01a2a3ed-c529-7c43-8ccc-c9e49ea78628",
       "title": "Why Everyone Suddenly Cares About Yann LeCun's JEPA (2023 to 2027)",
@@ -1233,5 +1250,5 @@
       "title": "Informatique et sciences numériques (2015-2016) - Yann LeCun"
     }
   ],
-  "revision": "40b766c5849450c6747d2441994afe764b06953c48fbd44ed8cc5a4a3f99e1ac"
+  "revision": "492857f86bd0f10c0c499747893c805ffe5bb567fa6e5645db81445b49377b2d"
 }

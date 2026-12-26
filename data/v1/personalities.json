@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "languages": [
     "ca",
     "cs",
@@ -230,8 +230,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-24T01:21:00Z",
-      "revision": "8a08e4c19a3bae5d33ef8da765f6b39cb29a96d500b4140457601628233117fb",
+      "latest_episode_pub_date": "2026-12-25T11:40:00Z",
+      "revision": "24ee9926e8004ab484c846fa5864626a8650cefa0d2526d7440d3d49d46ad52a",
       "handle_entity_id": null
     },
     {
@@ -351,8 +351,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
       "episode_count": 43,
-      "latest_episode_pub_date": "2026-12-24T13:07:00Z",
-      "revision": "23fe7282f7f47b73fd91c59b7c3528148400e2f48068ecbffc6af1c571ecc60f",
+      "latest_episode_pub_date": "2026-12-24T23:37:00Z",
+      "revision": "b4cc49a956c57d6029262ed3bf540e1b89447e17bd366826b049295f45001d00",
       "handle_entity_id": null
     },
     {
@@ -390,8 +390,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-23T20:54:52Z",
-      "revision": "22de40e6915f055580ba71b35e4e0108374a490e391e5e193d6ba08ee96e411c",
+      "latest_episode_pub_date": "2026-12-24T23:37:17Z",
+      "revision": "84a54a66977838975c932bdfdd8103e3afc59fed4cbb2fb38fd09be62ec85a8d",
       "handle_entity_id": null
     },
     {
@@ -414,8 +414,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/john-carmack.png?v=bb8b5faa",
       "feed_url": "https://podgod.ca/data/v1/personalities/john-carmack.json",
       "episode_count": 69,
-      "latest_episode_pub_date": "2026-12-17T20:37:00Z",
-      "revision": "84db3f85446e6a330a3f350e228fa87612484edb3a124f201e9033ee4730ab93",
+      "latest_episode_pub_date": "2026-12-24T22:07:00Z",
+      "revision": "34161f1d54663ed3af29f5e193062126c373f5a15717b3acd6c69385d078ca4d",
       "handle_entity_id": null
     },
     {
@@ -674,9 +674,9 @@
       "title": "Executive Chairman of AMI Labs",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
       "feed_url": "https://podgod.ca/data/v1/personalities/yann-lecun.json",
-      "episode_count": 75,
-      "latest_episode_pub_date": "2026-12-24T13:00:00Z",
-      "revision": "40b766c5849450c6747d2441994afe764b06953c48fbd44ed8cc5a4a3f99e1ac",
+      "episode_count": 76,
+      "latest_episode_pub_date": "2026-12-26T05:30:54Z",
+      "revision": "492857f86bd0f10c0c499747893c805ffe5bb567fa6e5645db81445b49377b2d",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
