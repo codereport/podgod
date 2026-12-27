@@ -4,8 +4,24 @@
   "name": "Geoffrey Hinton",
   "title": "Godfather of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "episodes": [
+    {
+      "guid": "cd540fe0-621b-4b8b-9267-142f3028fdb4",
+      "title": "313 - Steven Pinker: AI’s Godfather Is WRONG | On Geoffrey Hinton, Superintelligence, and Human Extinction",
+      "podcast_title": "Robinson's Podcast",
+      "description": "<p>Steven Pinker is the Johnstone Family Professor of Psychology at Harvard University. In this episode, Steve and Robinson discuss why Steve disagrees with Geoffrey Hinton about the risk of AI wiping out humanity, why he still thinks AI needs a kill switch, and whether a chatbot that says “Don’t hurt me” can actually suffer. Steve’s most recent book is When Everyone Knows That Everyone Knows…: Common Knowledge and the Mysteries of Money, Power, and Everyday Life (Scribner, 2025).</p><p>Your data is being sold right now. Let my sponsor Aura find the brokers selling it and remove you automatically. Try 14 days for free: <a href=\"https://aura.com/robinson\">https://aura.com/robinson</a></p><p>Steve’s Website: <a href=\"https://stevenpinker.com/\">https://stevenpinker.com/</a></p><p>When Everyone Knows That Everyone Knows…: <a href=\"https://www.simonandschuster.com/books/When-Everyone-Knows-That-Everyone-Knows/Steven-Pinker/9781668011577\">https://www.simonandschuster.com/books/When-Everyone-Knows-That-Everyone-Knows/Steven-Pinker/9781668011577</a></p><p>Brian Greene (Episode 310): <a href=\"https://www.youtube.com/watch?v=IBEXT2CvBXs\">https://www.youtube.com/watch?v=IBEXT2CvBXs</a></p><p>Tim Maudlin (Episode 311): <a href=\"https://www.youtube.com/watch?v=H4dNfIoryUg\">https://www.youtube.com/watch?v=H4dNfIoryUg</a></p><p>Roman Yampolskiy (Episode 312): <a href=\"https://www.youtube.com/watch?v=eQy8kTCkgnA\">https://www.youtube.com/watch?v=eQy8kTCkgnA</a></p><p>OUTLINE<br>00:00:00 Introduction<br>00:02:57 What AI Experts Can’t Predict<br>00:08:49 Who Decides What Claude Can Do?<br>00:13:58 Why AI Hasn’t Replaced Radiologists<br>00:19:40 How Bias Skews Predictions About AI<br>00:25:40 Where Steve Disagrees With Geoffrey Hinton<br>00:32:56 Why Steve Uses the Word “Genocide”<br>00:38:21 Claude, Self-Preservation, and the Kill Switch<br>00:43:43 The Trouble With “Superintelligence”<br>00:49:33 Will It Take a Disaster to Regulate AI?<br>00:56:42 Can ChatGPT Feel Anything?<br>01:02:46 Outroduction — Was It a Non Sequitur?<br>01:10:16 When to Defer to an Expert</p><p>Robinson’s Website: <a href=\"https://robinsonerhardt.com/\">https://robinsonerhardt.com/</a></p><p>Robinson Erhardt researches symbolic logic and the foundations of mathematics at Stanford University, where he is also a JD candidate in the Law School.</p><p>Disclaimer: Robinson’s Podcast is a forum for open discussion. Guests’ views are their own and do not necessarily reflect Robinson's. Hosting a guest does not imply that he endorses the views or opinions they express.</p>",
+      "feed_url": "https://anchor.fm/s/a8f55520/podcast/rss",
+      "audio_url": "https://traffic.megaphone.fm/APO8957051536.mp3",
+      "artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/28246504/28246504-1798161735477-1f0a8be5a647a8.jpg",
+      "podcast_artwork_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/28246504/28246504-1705123712584-162f2a6a10aa4.jpg",
+      "duration": 4801,
+      "pub_date": "2026-12-26T14:00:00Z",
+      "episode_url": "https://podcasters.spotify.com/pod/show/robinson-erhardt/episodes/313---Steven-Pinker-AIs-Godfather-Is-WRONG--On-Geoffrey-Hinton--Superintelligence--and-Human-Extinction-e3v006b",
+      "language": "en",
+      "podcastindex_id": 65213368048,
+      "added_at": "2026-12-27T14:00:44.084968Z"
+    },
     {
       "guid": "03b06b8e-a4a6-11f1-8eb6-435fc18ed9d9",
       "title": "Proof that AI Understands? 👀 Andrew Ng on LLMs building mental models, Othello GPT,  Geoffrey Hinton",
@@ -1041,5 +1057,5 @@
       "language": "en"
     }
   ],
-  "revision": "2c7f160b0cb06fe4fc1c99b82092e36e8c9c2e3260331f2c0444ee151a35f826"
+  "revision": "db5bd93f3c322a0acfe6cafa617a20d143bd879d3e26d3f9ca4f2f184aae58d8"
 }

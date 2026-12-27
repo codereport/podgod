@@ -4,8 +4,42 @@
   "name": "David Heinemeier Hansson",
   "title": "Software developer and entrepreneur",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "episodes": [
+    {
+      "guid": "businessfloss-it-doesnt-have-to-be-crazy-at-work",
+      "title": "It Doesn't Have to Be Crazy at Work by Jason Fried and David Heinemeier Hansson",
+      "podcast_title": "BusinessFloss: Business Books, Distilled",
+      "description": "In It Doesn't Have to Be Crazy at Work, Basecamp co-founders Jason Fried and David Heinemeier Hansson argue that chaotic, always-on workplaces are a choice, not a requirement for success. Drawing on how they ran their own profitable software company, they make the case for protecting employees' time and attention, working reasonable hours, favoring written and asynchronous communication, setting fixed deadlines with flexible scope, and treating the company itself as a product. The short essays are punchy and practical, though their approach depends heavily on Basecamp's unusual position as a small, self-funded, profitable firm.\n\nRead the full summary: https://www.businessfloss.com/books/it-doesnt-have-to-be-crazy-at-work",
+      "feed_url": "https://www.businessfloss.com/podcast.xml",
+      "audio_url": "https://audio.businessfloss.com/books/it-doesnt-have-to-be-crazy-at-work-fb5aa2161d.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a3/f0/07/a3f007ee-d6ec-c698-c1ae-73e2992724f5/mza_15278779338395746018.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a3/f0/07/a3f007ee-d6ec-c698-c1ae-73e2992724f5/mza_15278779338395746018.jpg/600x600bb.jpg",
+      "collection_id": 6837426870,
+      "duration": 685,
+      "pub_date": "2026-12-27T14:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/it-doesnt-have-to-be-crazy-at-work-by-jason-fried-and/id6837426870?i=1000809601623&uo=4",
+      "language": "en",
+      "itunes_id": 1000809601623,
+      "added_at": "2026-12-27T14:00:44.084968Z"
+    },
+    {
+      "guid": "https://www.ivoox.com/185898084",
+      "title": "David Heinemeier Hansson (DHH) - Trabajando 16 horas al día con la IA",
+      "podcast_title": "República Web",
+      "description": "David Heinemeier Hansson, creador de Ruby on Rails y cofundador de 37signals, conversa con Martin Casado y Anish Acharya (a16z) sobre Omarchy, la distribución de Linux para la era de los agentes que construyó en dos meses y medio sin escribir una línea de código a mano. La charla recorre por qué Linux, antes incómodo, es hoy el paraíso de los agentes; qué pasa con el gusto y el oficio cuando programar se abarata; la competencia entre laboratorios cerrados y modelos abiertos, y el regreso de la cultura hacker. \n\nFuente: entrevista «Why AI Has DHH Working 16-Hour Days», en el canal de a16z, publicada el 20 de noviembre de 2026. https://www.youtube.com/watch?v=TtOoLanFzGw&t=1501s",
+      "feed_url": "https://feeds.ivoox.com/feed_fg_f1288530_filtro_1.xml",
+      "audio_url": "https://www.ivoox.com/david-heinemeier-hansson-dhh-trabajando-16-horas_mf_185898084_feed_1.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f0/2f/ff/f02fff30-8b1f-a9aa-d7cc-16ce4f6b99c1/mza_16156319500405383831.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/12/d5/a7/12d5a761-ca79-6897-42c5-4da98807e49c/mza_36320140645470771.jpeg/600x600bb.jpg",
+      "collection_id": 1124975855,
+      "duration": 918,
+      "pub_date": "2026-12-25T18:38:23Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/david-heinemeier-hansson-dhh-trabajando-16-horas-al/id1124975855?i=1000809417615&uo=4",
+      "language": "es",
+      "itunes_id": 1000809417615,
+      "added_at": "2026-12-27T14:00:44.084968Z"
+    },
     {
       "guid": "32f1bfea-bdf3-11f1-a227-afd2708c3f48",
       "title": "Is Linux the perfect operating system? - Omarchy interview with DHH",
@@ -635,5 +669,5 @@
     }
   ],
   "nickname": "DHH",
-  "revision": "3dacd5c0b97324fcfe0ff6a8b5ffcdcfb5aa94dcd571d78285681a0d54beb87a"
+  "revision": "370ab1adced4d25d88ef04c0db3503c98e367d8b948282027fccfdba2e183f44"
 }

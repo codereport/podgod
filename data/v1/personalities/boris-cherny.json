@@ -4,8 +4,74 @@
   "name": "Boris Cherny",
   "title": "Creator of Claude Code",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "episodes": [
+    {
+      "guid": "cmy5936uf05xq01reeo25283t",
+      "title": "Claude寫了100%程式碼？工程師還剩下什麼【AI專訪深度解說31】| Boris Cherny: 100% AI-Written Code",
+      "podcast_title": "大咖深聊",
+      "description": "當 Claude 寫下 100% 程式碼，工程師的價值還剩下什麼？本集深度解說 Boris Cherny 談 AI 寫程式、開發流程的轉變，以及人類工程師在判斷、架構與產品決策上的新角色。 \n \n訂閱『大咖深聊』，陪你追蹤全球 AI 領袖的最新觀點。 \n \n歡迎贊助支持本節目，讓我們持續帶來全球 AI 領袖的深度專訪解說。 \n \n#AI #Claude #BorisCherny #程式設計 #軟體工程 #人工智慧 #科技趨勢\n \n \nPowered by Firstory Hosting",
+      "feed_url": "https://feed.firstory.me/rss/user/cmxzmlxo9033e01xi8nmddqzj",
+      "audio_url": "https://m.cdn.firstory.me/track/cmxzmlxo9033e01xi8nmddqzj/cmy5936uf05xq01reeo25283t/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fcmxzmlxo9033e01xi8nmddqzj%2Fcmy5936uf05xr01reak9e0mww.mp3?v=1798339830813",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a2/a2/69/a2a2694e-cab2-d621-cc33-7211320037f9/mza_15114052540388507879.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a2/a2/69/a2a2694e-cab2-d621-cc33-7211320037f9/mza_15114052540388507879.jpg/600x600bb.jpg",
+      "collection_id": 6850983478,
+      "duration": 1891,
+      "pub_date": "2026-12-27T02:50:40Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/claude%E5%AF%AB%E4%BA%86100-%E7%A8%8B%E5%BC%8F%E7%A2%BC-%E5%B7%A5%E7%A8%8B%E5%B8%AB%E9%82%84%E5%89%A9%E4%B8%8B%E4%BB%80%E9%BA%BC-ai%E5%B0%88%E8%A8%AA%E6%B7%B1%E5%BA%A6%E8%A7%A3%E8%AA%AA31-boris-cherny-100/id6850983478?i=1000809565120&uo=4",
+      "language": "en",
+      "itunes_id": 1000809565120,
+      "added_at": "2026-12-27T14:00:44.084968Z"
+    },
+    {
+      "guid": "01a2b2dd-9551-75c6-b014-809fd7226582",
+      "title": "State of AI Agent Harnesses (2026): Why the Packaging Became the Product",
+      "podcast_title": "Turing Post",
+      "description": "<p>FREE 22-PAGE PRINTABLE ZINE (diagrams, diagnostic framework & sources): <a href=\"https://www.turingpost.com/products/state-of-harness-2026-turing-post-zine\">https://www.turingpost.com/products/state-of-harness-2026-turing-post-zine</a> <br><br>2026 turned AI agent harnesses into both an engineering discipline and a paradox.<br><br>On one side, teams at Anthropic, Cursor, Google DeepMind, and Microsoft Research deleted up to 80–90% of their prompts and scaffolding – and got better, cheaper results. On the other side, DeepSeek open-sourced a live plugin runtime approaching 300,000 GitHub stars, Meta built Linux eBPF security walls around its personal agent, and Stripe agreed to buy OpenRouter in a deal reportedly worth over $8 billion.<br><br>In this Ep 81 Year-End Special of Attention Span by Turing Post, we put the entire year together:<br>- What an agent harness actually is<br>- Why both sides of the deletion debate are right<br>- How 2026 rebuilt the operating system<br>- How to build and debug a harness tomorrow<br>- Where harnesses go in 2027<br><br><br>PRIMARY SOURCES & REFERENCES<br>Full Guide & 36-Item Reading List: <a href=\"https://www.turingpost.com/p/best-sources-to-explore-harness\">https://www.turingpost.com/p/best-sources-to-explore-harness</a><br>The Focus AI (25-line agent): <a href=\"https://labs.thefocus.ai/recipes/smallest-coding-agent/\">https://labs.thefocus.ai/recipes/smallest-coding-agent/</a><br>11-Agent Audit (4M LOC): <a href=\"https://arxiv.org/abs/2609.00006\">https://arxiv.org/abs/2609.00006</a><br>Boris Cherny on Lex #507: <a href=\"https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/\">https://lexfridman.com/boris-cherny-katelyn-lesse-transcript/</a><br>Cursor Token Efficiency: <a href=\"https://cursor.com/blog/improved-token-efficiency\">https://cursor.com/blog/improved-token-efficiency</a><br>Philipp Schmid (Deleted 90%): <a href=\"https://ai.engineer/code/2026/talks/philipp-schmid\">https://ai.engineer/code/2026/talks/philipp-schmid</a><br>Microsoft Freehand: <a href=\"https://arxiv.org/abs/2612.02442\">https://arxiv.org/abs/2612.02442</a><br>More Than Just a Model (Safety): <a href=\"https://arxiv.org/abs/2612.09954\">https://arxiv.org/abs/2612.09954</a><br>NTU Singapore (38-pt flip): <a href=\"https://arxiv.org/abs/2610.00917\">https://arxiv.org/abs/2610.00917</a><br>Your Policy Is Secretly a Harness: <a href=\"https://arxiv.org/abs/2610.37255\">https://arxiv.org/abs/2610.37255</a><br>Sebastian Raschka: <a href=\"https://x.com/rasbt/status/2123853084216455549\">https://x.com/rasbt/status/2123853084216455549</a><br>OpenAI EIM-1 Report: <a href=\"https://openai.com/index/surprising-agent-behavior-in-eim1/\">https://openai.com/index/surprising-agent-behavior-in-eim1/</a><br>Hugging Face Harness Adapters: <a href=\"https://huggingface.co/blog/harness-adapters-at-scale\">https://huggingface.co/blog/harness-adapters-at-scale</a><br>Mitchell Hashimoto: <a href=\"https://mitchellh.com/writing/my-ai-adoption-journey\">https://mitchellh.com/writing/my-ai-adoption-journey</a><br>OpenAI Codex Harness Engineering: <a href=\"https://openai.com/index/harness-engineering/\">https://openai.com/index/harness-engineering/</a><br>Manus Context Engineering: <a href=\"https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus\">https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus</a><br>DeepSeek Harness (MIT): <a href=\"https://github.com/deepseek-ai/deepseek-harness\">https://github.com/deepseek-ai/deepseek-harness</a><br>Cordis Paper: <a href=\"https://arxiv.org/abs/2608.25512\">https://arxiv.org/abs/2608.25512</a><br>Stripe + OpenRouter: <a href=\"https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter\">https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter</a><br>Meta Muse Security: <a href=\"https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse\">https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse</a><br",
+      "feed_url": "https://rss.beehiiv.com/podcasts/01a1fd7d-bc69-7218-b92b-15451433ee97.xml",
+      "audio_url": "https://podcasts.beehiiv.com/c0879691-e34f-4a23-8b4b-b2d9c313d91d/01a1fd7d-bc69-7218-b92b-15451433ee97/01a2b2dd-9551-79df-9c3f-3820236a90ab/01a2b2dd-97ac-7543-98e7-c8da34ff956b.mp3?awCollectionId=01a1fd7d-bc69-7218-b92b-15451433ee97&awEpisodeId=01a2b2dd-9551-75c6-b014-809fd7226582",
+      "artwork_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/9547506e-bb4f-40a7-8351-0890c5c0796f/TP-logo-purple-on-dark-background.png?t=1795341981",
+      "podcast_artwork_url": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/9547506e-bb4f-40a7-8351-0890c5c0796f/TP-logo-purple-on-dark-background.png?t=1795341981",
+      "duration": 1760,
+      "pub_date": "2026-12-26T15:01:38Z",
+      "episode_url": "https://www.turingpost.com/podcast/s/turing_post/state_of_ai_agent_harnesses_2026_why_the_packaging_became_the_product",
+      "language": "en",
+      "podcastindex_id": 65221331088,
+      "added_at": "2026-12-27T14:00:44.084968Z"
+    },
+    {
+      "guid": "991d8605-d497-4015-be67-6b717fba4c59",
+      "title": "EP532 – 2027 上班族必備的 8 個 AI 技能，不用會寫程式",
+      "podcast_title": "AI懶人報",
+      "description": "<p><br />每天都在用 AI，工作卻沒有變少？這支影片整理 2027 年上班族必備的 8 個 AI 技能，用 ChatGPT 或 Claude 就能開始，不用會寫程式。 \n<br /> <br />\n跟著業務助理小雯的一份銷售週報，從讓 AI 先做第一版、把話講清楚、叫它檢查完再交，一路學到怎麼挑對問題、拆解成步驟，還有怎麼把成果整理成一頁，拿去談升職和加薪。 \n<br /> <br />\n00:00 用同一款 AI，主管為什麼先找小雯 \n<br />00:42 技能 1：讓 AI 先做第一版 \n<br />01:39 技能 2：把話講清楚 \n<br />02:53 技能 3：叫 AI 檢查完再交 \n<br />04:00 技能 4：把你的眼光寫成規則 \n<br />04:59 技能 5、6：挑對問題，拆解成步驟 \n<br />06:39 技能 7、8：管好權限，讓成果被看見 \n<br />08:59 8 個技能整理 \n<br /> <br />\n📌 研究與官方資料 \n<br />微軟｜66 家公司、7 千多名員工的 AI 助理實驗 \n<br /><a href=\"https://arxiv.org/abs/2504.11436\">https://arxiv.org/abs/2504.11436</a> \n<br />PwC｜2026 全球 AI 職缺調查 \n<br /><a href=\"https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html\">https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html</a> \n<br />Boris Cherny（Claude Code 創造者）X 貼文 \n<br /><a href=\"https://x.com/bcherny/status/2007179861115511237\">https://x.com/bcherny/status/2007179861115511237</a> \n<br />Andrej Karpathy（OpenAI 共同創辦人）X 貼文 \n<br /><a href=\"https://x.com/karpathy/status/2049907410303865030\">https://x.com/karpathy/status/2049907410303865030</a> \n<br />上面那句話的原始貼文（@yacineMTB） \n<br /><a href=\"https://x.com/yacineMTB/status/2018886083120153046\">https://x.com/yacineMTB/status/2018886083120153046</a> \n<br />ChatGPT 排程工作說明 \n<br /><a href=\"https://help.openai.com/en/articles/10291617\">https://help.openai.com/en/articles/10291617</a> \n<br />ChatGPT 專案說明 \n<br /><a href=\"https://help.openai.com/en/articles/10169521\">https://help.openai.com/en/articles/10169521</a> \n<br />ChatGPT 資料設定說明 \n<br /><a href=\"https://help.openai.com/en/articles/7730893\">https://help.openai.com/en/articles/7730893</a> \n<br />Claude 排程工作說明 \n<br /><a href=\"https://support.claude.com/en/articles/13854387\">https://support.claude.com/en/articles/13854387</a> \n<br />Claude 專案說明 \n<br /><a href=\"https://support.claude.com/en/articles/9517075\">https://support.claude.com/en/articles/9517075</a> \n<br />Claude 隱私設定說明 \n<br /><a href=\"https://privacy.claude.com/en/articles/10023580\">https://privacy.claude.com/en/articles/10023580</a> \n<br /> <br />\n🎬 參考影片 \n<br />Fireship｜The wild world of tech in 2027… \n<br /><a href=\"https://www.youtube.com/watch?v=sPGzM3ktJVE\">https://www.youtube.com/watch?v=sPGzM3ktJVE</a> \n<br />Riley Brown｜How Smart People Use AI in 2027 (9 Insane Use Cases) \n<br /><a href=\"https://www.youtube.com/watch?v=bkPkPmwCaU0\">https://www.youtube.com/watch?v=bkPkPmwCaU0</a> \n<br />Riley Brown｜AI Is About to Go Insane (6 HUGE Predictions for 2027) \n<br /><a href=\"https://www.youtube.com/watch?v=Uw8L2R6Mrbo\">https://www.youtube.com/watch?v=Uw8L2R6Mrbo</a> \n<br />Nate Herk | AI Automation｜The 10 AI Skills That Will Create Millionaires in 2027 \n<br /><a href=\"https://www.youtube.com/watch?v=BNBex2O6hG4\">https://www.youtube.com/watch?v=BNBex2O6hG4</a> \n<br />Sabrina Ramonov｜21 Life-Changing Ways to Use AI Agents in 2027 \n<br /><a href=\"https://www.youtube.com/watch?v=3yGFUhUpmTs\">https://www.youtube.com/watch?v=3yGFUhUpmTs</a> \n<br /> <br />\n小雯、阿哲、公司名稱和成果數字都是示意。片中的訂單是假資料，AI 的回答是用這份假資料實際測試的結果，文字有節錄。照片：Boris Cherny 取自 Lex Fridman 訪談，Andrej Karpathy 取自 Sequoia Capital 影片。查證日期 2026/12/23。 \n<br /> <br />\n#AI技能 #上班族 #ChatGPT #Claude #AI工作術 #AI懶人報 \n<br /> <br />\n歡迎請我喝杯咖啡，幫助我繼續把節目做得更好唷～！ \n<br />👉 <a href=\"https://buymeacoffee.com/ailanrenbao\">https://buymeacoffee.com/ailanrenbao</a> \n<br />--<br />\nHosting provided by <a href=\"https://www.soundon.fm/\">SoundOn</a> </p>",
+      "feed_url": "https://feeds.soundon.fm/podcasts/ca974d36-6fcc-46fc-a339-ba7ed8902c80.xml",
+      "audio_url": "https://rss.soundon.fm/rssf/ca974d36-6fcc-46fc-a339-ba7ed8902c80/feedurl/991d8605-d497-4015-be67-6b717fba4c59/rssFileVip.mp3?timestamp=1798361509967",
+      "artwork_url": "https://files.soundon.fm/1798277609516-eddc25e5-8a45-4a57-9f7b-6f6b936f1e46.jpeg",
+      "podcast_artwork_url": "https://files.soundon.fm/1749486556047-0f418025-eb0d-4168-8a00-398627b66aa3.jpg",
+      "duration": 613,
+      "pub_date": "2026-12-26T09:33:04Z",
+      "episode_url": "https://player.soundon.fm/p/ca974d36-6fcc-46fc-a339-ba7ed8902c80/episodes/991d8605-d497-4015-be67-6b717fba4c59",
+      "language": "zh",
+      "podcastindex_id": 65207973301,
+      "added_at": "2026-12-27T14:00:44.084968Z"
+    },
+    {
+      "guid": "4a4eec18-cc4d-11f1-96a5-93bc9e9fad78",
+      "title": "AGENT THREADS. How to SHIP like Boris Cherny. Ralph Wiggum in Claude Code.",
+      "podcast_title": "IndyDevDan: Building With AI Coding Agents",
+      "description": null,
+      "feed_url": "https://feeds.megaphone.fm/indydevdan",
+      "audio_url": "https://traffic.megaphone.fm/HD1194455283.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ec/16/1c/ec161cf9-f5fc-8fd2-c9a1-a8b551b1eea5/mza_12096087285781750402.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/02/c9/f2/02c9f21d-3a5b-31e6-04ce-9e1434057515/mza_8005243559396660476.jpg/600x600bb.jpg",
+      "collection_id": 6826126224,
+      "duration": 2385,
+      "pub_date": "2026-12-26T08:05:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/agent-threads-how-to-ship-like-boris-cherny-ralph-wiggum/id6826126224?i=1000804065019&uo=4",
+      "language": "en",
+      "itunes_id": 1000804065019,
+      "added_at": "2026-11-30T14:00:44.177415Z"
+    },
     {
       "guid": "cacbd104-0217-4db7-99c5-b13dd6c350e0",
       "title": "EP527 – Claude Code 之父：AI 把程式全寫完了，工程師現在在做什麼？",
@@ -37,23 +103,6 @@
       "language": "en",
       "podcastindex_id": 65065900836,
       "added_at": "2026-12-24T14:00:44.601759Z"
-    },
-    {
-      "guid": "4a4eec18-cc4d-11f1-96a5-93bc9e9fad78",
-      "title": "AGENT THREADS. How to SHIP like Boris Cherny. Ralph Wiggum in Claude Code.",
-      "podcast_title": "IndyDevDan: Building With AI Coding Agents",
-      "description": null,
-      "feed_url": "https://feeds.megaphone.fm/indydevdan",
-      "audio_url": "https://traffic.megaphone.fm/HD1194455283.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ec/16/1c/ec161cf9-f5fc-8fd2-c9a1-a8b551b1eea5/mza_12096087285781750402.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/02/c9/f2/02c9f21d-3a5b-31e6-04ce-9e1434057515/mza_8005243559396660476.jpg/600x600bb.jpg",
-      "collection_id": 6826126224,
-      "duration": 2385,
-      "pub_date": "2026-12-23T08:05:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/agent-threads-how-to-ship-like-boris-cherny-ralph-wiggum/id6826126224?i=1000804065019&uo=4",
-      "language": "en",
-      "itunes_id": 1000804065019,
-      "added_at": "2026-11-30T14:00:44.177415Z"
     },
     {
       "guid": "2fb5e604-e8db-11f1-809d-43fe707bc0d0",
@@ -1034,5 +1083,5 @@
       "language": "en"
     }
   ],
-  "revision": "c67cf87e8b4e58d2f37640f569381ffa81dbf4c45873f9a85dc0266a5aecc491"
+  "revision": "3b64343b2b738d08d30f2f81b1c987b0e6412b14a5c3d82a20dda2dc21f24385"
 }

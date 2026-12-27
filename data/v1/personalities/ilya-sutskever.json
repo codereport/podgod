@@ -4,8 +4,42 @@
   "name": "Ilya Sutskever",
   "title": "AI researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "episodes": [
+    {
+      "guid": "e3adbcd2-d3a4-11f1-b2b0-1b3654056500",
+      "title": "Ilya Sutskever: The Genius Behind OpenAI",
+      "podcast_title": "David Ondrej: Build With AI Agents",
+      "description": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/david-ondrej",
+      "audio_url": "https://traffic.megaphone.fm/HD5475902720.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6a/67/7c/6a677c8e-0f63-11e7-e8d1-40073429f1c4/mza_1575318240502684550.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d6/5c/52/d65c5261-c858-d77a-9547-03fce59d55a4/mza_3949763696448263942.jpg/600x600bb.jpg",
+      "collection_id": 6824570385,
+      "duration": 932,
+      "pub_date": "2026-12-27T12:30:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/ilya-sutskever-the-genius-behind-openai/id6824570385?i=1000800366483&uo=4",
+      "language": "en",
+      "itunes_id": 1000800366483,
+      "added_at": "2026-11-07T14:00:41.116406Z"
+    },
+    {
+      "guid": "1fa7363a-e5a9-11f1-9ce2-1f3cd33fed2e",
+      "title": "Ilya Sutskever Just Revealed The Next BIG THINGS In AI (Superintelligence Explained)",
+      "podcast_title": "TheAIGRID",
+      "description": "Join my AI Academy - https://www.skool.com/postagiprepardness 🐤 Follow Me on Twitter https://twitter.com/TheAiGrid🌐 Checkout My website - https://theaigrid.com/Links From Todays Video:https://www.youtube.com/watch?v=1yvBqasHLZsWelcome to my channel where i bring you the latest breakthroughs in AI. From deep learning to robotics, i cover it all. My videos offer valuable insights and perspectives that will expand your knowledge and understanding of this rapidly evolving field. Be sure to subscribe and stay updated on my latest videos.Was there anything i missed?(For Business Enquiries)  contact@theaigrid.comMusic UsedLEMMiNO - Cipherhttps://www.youtube.com/watch?v=b0q5PR1xpA0CC BY-SA 4.0LEMMiNO - Encountershttps://www.youtube.com/watch?v=xdwWCl_5x2s#LLM #Largelanguagemodel #chatgpt#AI#ArtificialIntelligence#MachineLearning#DeepLearning#NeuralNetworks#Robotics#DataScience\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/theaigrid",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN7969837532.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/PodcastContent211/v4/56/e4/cc/56e4cca5-bbe7-e6bc-2a36-d76dc5d29929/AIS_10441533221123671603.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/98/80/58/988058a6-c41e-e930-4e38-976e112b37e7/mza_12315815508190358995.jpg/600x600bb.jpg",
+      "collection_id": 6827029528,
+      "duration": 1518,
+      "pub_date": "2026-12-26T15:19:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/ilya-sutskever-just-revealed-the-next-big-things-in/id6827029528?i=1000804135689&uo=4",
+      "language": "en",
+      "itunes_id": 1000804135689,
+      "added_at": "2026-12-27T14:00:44.084968Z"
+    },
     {
       "guid": "6260001c-a8f8-11f1-a08b-87906656882b",
       "title": "Ilya Sutskever on AI mental models | Hearing AI Voices | Visualizing Neural Nets | GNOME makes mats",
@@ -188,23 +222,6 @@
       "language": "en",
       "podcastindex_id": 63710892410,
       "added_at": "2026-10-14T18:14:22.227076Z"
-    },
-    {
-      "guid": "e3adbcd2-d3a4-11f1-b2b0-1b3654056500",
-      "title": "Ilya Sutskever: The Genius Behind OpenAI",
-      "podcast_title": "David Ondrej",
-      "description": null,
-      "feed_url": "https://feeds.megaphone.fm/david-ondrej",
-      "audio_url": "https://traffic.megaphone.fm/HD5475902720.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6a/67/7c/6a677c8e-0f63-11e7-e8d1-40073429f1c4/mza_1575318240502684550.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d6/5c/52/d65c5261-c858-d77a-9547-03fce59d55a4/mza_3949763696448263942.jpg/600x600bb.jpg",
-      "collection_id": 6824570385,
-      "duration": 872,
-      "pub_date": "2026-12-04T19:30:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/ilya-sutskever-the-genius-behind-openai/id6824570385?i=1000800366483&uo=4",
-      "language": "en",
-      "itunes_id": 1000800366483,
-      "added_at": "2026-11-07T14:00:41.116406Z"
     },
     {
       "guid": "c3792ffa-60be-11f0-baf1-43a7592d1eb7",
@@ -738,5 +755,5 @@
       "language": "en"
     }
   ],
-  "revision": "b4cc49a956c57d6029262ed3bf540e1b89447e17bd366826b049295f45001d00"
+  "revision": "829fcb42fdf93077eea5d7b59e8281ebe09d9021cbf59918c6376192f59cf9dc"
 }

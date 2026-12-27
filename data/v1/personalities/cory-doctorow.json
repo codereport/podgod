@@ -4,8 +4,42 @@
   "name": "Cory Doctorow",
   "title": "Author and technology activist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/cory-doctorow.png?v=61a18f3c",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "episodes": [
+    {
+      "guid": "b4fa2b27-0f2b-40dc-bc4e-b51e016f31a8",
+      "title": "CZM Rewind: CZM Book Club: \"Party Discipline\" by Cory Doctorow, Part Three",
+      "podcast_title": "It Could Happen Here",
+      "description": "Margaret continues to read Robert Evans a novella about the near future of tech, surveillance, and teenage rebellion.\n Original Air Date: June 22nd, 2024\nSee omnystudio.com/listener for privacy information.",
+      "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/bc7f369b-dce6-43c2-897e-ae2d0145ca12/podcast.rss",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/b4fa2b27-0f2b-40dc-bc4e-b51e016f31a8/audio.mp3?utm_source=Podcast&in_playlist=bc7f369b-dce6-43c2-897e-ae2d0145ca12",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/00/fa/18/00fa186b-20f5-7e82-2882-5c6d4d0feedc/mza_13814382296146294027.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/00/fa/18/00fa186b-20f5-7e82-2882-5c6d4d0feedc/mza_13814382296146294027.jpg/600x600bb.jpg",
+      "collection_id": 1449762156,
+      "duration": 1813,
+      "pub_date": "2026-12-27T05:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/czm-rewind-czm-book-club-party-discipline-by-cory-doctorow/id1449762156?i=1000809573612&uo=4",
+      "language": "en",
+      "itunes_id": 1000809573612,
+      "added_at": "2026-12-27T14:00:44.084968Z"
+    },
+    {
+      "guid": "https://www.ivoox.com/185909987",
+      "title": "Cory Doctorow - Guía del centauro inverso para la vida después de la inteligencia artificial #IA",
+      "podcast_title": "República Web",
+      "description": "Basado en el libro de Cory Doctorow The Reverse Centaur's Guide to Life After AI, este episodio propone una brújula para entender la inteligencia artificial más allá del hype y del miedo.\n\nA partir de la diferencia entre un centauro y un centauro inverso, repasamos la burbuja tecnológica, el impacto en el trabajo y el arte, los usos reales que ya existen y lo que puede quedar cuando todo estalle. Una idea recorre el episodio: la pregunta decisiva no es qué puede hacer la tecnología, sino quién decide usarla, para quién y a costa de quién.",
+      "feed_url": "https://feeds.ivoox.com/feed_fg_f1288530_filtro_1.xml",
+      "audio_url": "https://www.ivoox.com/cory-doctorow-guia-del-centauro-inverso-para_mf_185909987_feed_1.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f4/58/bb/f458bb66-9735-31f9-11f6-4600287d4ce5/mza_3461961033915776335.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/12/d5/a7/12d5a761-ca79-6897-42c5-4da98807e49c/mza_36320140645470771.jpeg/600x600bb.jpg",
+      "collection_id": 1124975855,
+      "duration": 953,
+      "pub_date": "2026-12-26T09:04:05Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/cory-doctorow-gu%C3%ADa-del-centauro-inverso-para-la-vida/id1124975855?i=1000809483324&uo=4",
+      "language": "es",
+      "itunes_id": 1000809483324,
+      "added_at": "2026-12-27T14:00:44.084968Z"
+    },
     {
       "guid": "8212c8d7-2b92-4aeb-aa5e-b51e016ea52a",
       "title": "CZM Rewind: CZM Book Club: \"Party Discipline\" by Cory Doctorow, Part Two",
@@ -1610,38 +1644,6 @@
       "language": "en",
       "hosted_podcast_id": "podcastindex-201090",
       "added_at": "2026-12-19T00:02:23.933421Z"
-    },
-    {
-      "guid": "https://craphound.com/?p=11780",
-      "title": "Against Lore",
-      "podcast_title": "Podcast – Cory Doctorow's craphound.com",
-      "description": "This week on my podcast, I read Against Lore, a recent piece from my Pluralistic blog/newsletter, about writing and the benefits of nebulously defined backstories. Warning: the last few minutes of this essay contain spoilers for Furiosa. In the recording, I give lots of warning so you can switch off when they come up. One...  &lt;a href=&quot;https://craphound.com/news/2024/06/02/against-lore/&quot; class=&quot;more-link&quot; title=&quot;Read Against Lore&quot;&gt;more &lt;i class=&quot;fa fa-chevron-right&quot;&gt;&lt;/i&gt;&lt;/a&gt;",
-      "feed_url": "https://craphound.com/feed/doctorow_podcast",
-      "audio_url": "https://archive.org/download/Cory_Doctorow_Podcast_469/Cory_Doctorow_Podcast_469_-_Against_Lore.mp3",
-      "artwork_url": "http://craphound.com/images/Craphound300.png",
-      "podcast_artwork_url": "http://craphound.com/images/Craphound300.png",
-      "duration": null,
-      "pub_date": "2024-06-02T19:35:54Z",
-      "episode_url": "https://craphound.com/news/2024/06/02/against-lore/",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-201090",
-      "added_at": "2026-12-19T00:02:23.933421Z"
-    },
-    {
-      "guid": "https://craphound.com/?p=11771",
-      "title": "Wanna Make Big Tech Monopolies Even Worse? Kill Section 230",
-      "podcast_title": "Podcast – Cory Doctorow's craphound.com",
-      "description": "Today for my podcast, I read Wanna Make Big Tech Monopolies Even Worse? Kill Section 230, my EFF Deeplinks Blog post on the competition aspects of sunsetting Section 230 of the Communications Decency Act: In an age of resurgent anti-monopoly activism, small online communities, either standing on their own, or joined in loose “federations,” are...  &lt;a href=&quot;https://craphound.com/news/2024/05/26/wanna-make-big-tech-monopolies-even-worse-kill-section-230/&quot; class=&quot;more-link&quot; title=&quot;Read Wanna Make Big Tech Monopolies Even Worse? Kill Section 230&quot;&gt;more &lt;i class=&quot;fa fa-chevron-right&quot;&gt;&lt;/i&gt;&lt;/a&gt;",
-      "feed_url": "https://craphound.com/feed/doctorow_podcast",
-      "audio_url": "https://ia902908.us.archive.org/3/items/Cory_Doctorow_Podcast_468/Cory_Doctorow_Podcast_468_-_Wanna_Make_Big_Tech_Monopolies_Even_Worse_Kill_Section_230.mp3",
-      "artwork_url": "http://craphound.com/images/Craphound300.png",
-      "podcast_artwork_url": "http://craphound.com/images/Craphound300.png",
-      "duration": null,
-      "pub_date": "2024-05-26T19:49:06Z",
-      "episode_url": "https://craphound.com/news/2024/05/26/wanna-make-big-tech-monopolies-even-worse-kill-section-230/",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-201090",
-      "added_at": "2026-12-19T00:02:23.933421Z"
     }
   ],
   "hosted_podcasts": [
@@ -1650,5 +1652,5 @@
       "title": "Podcast – Cory Doctorow's craphound.com"
     }
   ],
-  "revision": "99d5a6d6b2b1d1d6dc4c2ed8983b7bc72e4a9ac02e38af5c8ba50f4894e4a9fd"
+  "revision": "a48e0b5c30477689e1ff0b0f6b27eb9d2d65d7c3143be51f7b2c608ce5dbdcf7"
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "languages": [
     "ca",
     "cs",
@@ -63,9 +63,9 @@
       "title": "AI researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
-      "episode_count": 69,
-      "latest_episode_pub_date": "2026-12-25T01:05:00Z",
-      "revision": "9e6cb2d935a52bdb4810b58fc39943759c4a35d53efb6dd68c7b21580c1b7117",
+      "episode_count": 70,
+      "latest_episode_pub_date": "2026-12-27T01:05:00Z",
+      "revision": "ccbf7aebb88057a5a81602aeaf50870bb902da12d609633ad2e8ef779b5dbc76",
       "handle_entity_id": null
     },
     {
@@ -107,9 +107,9 @@
       "title": "Creator of Claude Code",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
-      "episode_count": 62,
-      "latest_episode_pub_date": "2026-12-24T03:37:05Z",
-      "revision": "c67cf87e8b4e58d2f37640f569381ffa81dbf4c45873f9a85dc0266a5aecc491",
+      "episode_count": 65,
+      "latest_episode_pub_date": "2026-12-27T02:50:40Z",
+      "revision": "3b64343b2b738d08d30f2f81b1c987b0e6412b14a5c3d82a20dda2dc21f24385",
       "handle_entity_id": null
     },
     {
@@ -165,8 +165,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/cory-doctorow.png?v=61a18f3c",
       "feed_url": "https://podgod.ca/data/v1/personalities/cory-doctorow.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-20T05:00:00Z",
-      "revision": "99d5a6d6b2b1d1d6dc4c2ed8983b7bc72e4a9ac02e38af5c8ba50f4894e4a9fd",
+      "latest_episode_pub_date": "2026-12-27T05:00:00Z",
+      "revision": "a48e0b5c30477689e1ff0b0f6b27eb9d2d65d7c3143be51f7b2c608ce5dbdcf7",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -199,9 +199,9 @@
       "title": "Software developer and entrepreneur",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
       "feed_url": "https://podgod.ca/data/v1/personalities/david-heinemeier-hansson.json",
-      "episode_count": 38,
-      "latest_episode_pub_date": "2026-12-24T09:30:00Z",
-      "revision": "3dacd5c0b97324fcfe0ff6a8b5ffcdcfb5aa94dcd571d78285681a0d54beb87a",
+      "episode_count": 40,
+      "latest_episode_pub_date": "2026-12-27T14:00:00Z",
+      "revision": "370ab1adced4d25d88ef04c0db3503c98e367d8b948282027fccfdba2e183f44",
       "handle_entity_id": null,
       "nickname": "DHH"
     },
@@ -230,8 +230,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-25T11:40:00Z",
-      "revision": "24ee9926e8004ab484c846fa5864626a8650cefa0d2526d7440d3d49d46ad52a",
+      "latest_episode_pub_date": "2026-12-26T21:00:00Z",
+      "revision": "ca7ad60063f49ce86179c5e7c02db805fcb3b11e65fc02fab4e6fa9d74c83028",
       "handle_entity_id": null
     },
     {
@@ -279,9 +279,9 @@
       "title": "Godfather of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
       "feed_url": "https://podgod.ca/data/v1/personalities/geoffrey-hinton.json",
-      "episode_count": 60,
-      "latest_episode_pub_date": "2026-12-22T20:07:00Z",
-      "revision": "2c7f160b0cb06fe4fc1c99b82092e36e8c9c2e3260331f2c0444ee151a35f826",
+      "episode_count": 61,
+      "latest_episode_pub_date": "2026-12-26T14:00:00Z",
+      "revision": "db5bd93f3c322a0acfe6cafa617a20d143bd879d3e26d3f9ca4f2f184aae58d8",
       "handle_entity_id": "geoffrey-hinton"
     },
     {
@@ -350,9 +350,9 @@
       "title": "AI researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
-      "episode_count": 43,
-      "latest_episode_pub_date": "2026-12-24T23:37:00Z",
-      "revision": "b4cc49a956c57d6029262ed3bf540e1b89447e17bd366826b049295f45001d00",
+      "episode_count": 44,
+      "latest_episode_pub_date": "2026-12-27T12:30:00Z",
+      "revision": "829fcb42fdf93077eea5d7b59e8281ebe09d9021cbf59918c6376192f59cf9dc",
       "handle_entity_id": null
     },
     {
@@ -465,8 +465,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "feed_url": "https://podgod.ca/data/v1/personalities/lisa-su.json",
       "episode_count": 36,
-      "latest_episode_pub_date": "2026-12-22T08:01:00Z",
-      "revision": "4a97e0bb5303b510ff8815b5ba5bfc82314cdf8a2a1dbb95f0a9ebeeff67c083",
+      "latest_episode_pub_date": "2026-12-26T00:22:00Z",
+      "revision": "ad5bb7e2a4fdbb169ae69eed736423ae961de6d566d5454847a9ed6d6b2f65a2",
       "handle_entity_id": null
     },
     {
@@ -477,8 +477,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/mark-zuckerberg.png?v=392b5335",
       "feed_url": "https://podgod.ca/data/v1/personalities/mark-zuckerberg.json",
       "episode_count": 50,
-      "latest_episode_pub_date": "2026-12-22T23:37:00Z",
-      "revision": "c611525e200f947e915298e254481b1003ce5852ffbd1d4c059b2ba07dc9c724",
+      "latest_episode_pub_date": "2026-12-27T06:05:00Z",
+      "revision": "ec72ea86b0de060a5d23680017eddaa828355f12611cc2c7ae26b9676dd6e972",
       "handle_entity_id": null
     },
     {
@@ -675,8 +675,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
       "feed_url": "https://podgod.ca/data/v1/personalities/yann-lecun.json",
       "episode_count": 76,
-      "latest_episode_pub_date": "2026-12-26T05:30:54Z",
-      "revision": "492857f86bd0f10c0c499747893c805ffe5bb567fa6e5645db81445b49377b2d",
+      "latest_episode_pub_date": "2026-12-27T10:05:00Z",
+      "revision": "12b84cd83d2d299856109684de480a533570d33a5731b9aa91af932a4597b113",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
