@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T14:03:24.429Z",
+  "updatedAt": "2026-12-27T14:05:47.021Z",
   "personalities": [
     {
       "id": "andreas-kling",
@@ -304,7 +304,7 @@
       "name": "David Heinemeier Hansson",
       "title": "Software developer and entrepreneur",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
-      "latest_episode_pub_date": "2026-12-24T09:30:00Z",
+      "latest_episode_pub_date": "2026-12-25T18:38:23Z",
       "episodes": [
         {
           "title": "Is Linux the perfect operating system? - Omarchy interview with DHH",
@@ -817,14 +817,14 @@
       "name": "Lisa Su",
       "title": "AMD CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
-      "latest_episode_pub_date": "2026-12-22T08:01:00Z",
+      "latest_episode_pub_date": "2026-12-26T00:22:00Z",
       "episodes": [
         {
           "title": "Lisa Su Address to MIT Class of 2026",
           "podcast_title": "Billionaire Talks",
           "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000807949106&uo=4",
           "audio_url": "https://traffic.megaphone.fm/ATAAA6657522234.mp3",
-          "pub_date": "2026-12-22T08:01:00Z",
+          "pub_date": "2026-12-26T00:22:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/66/49/7366495c-be21-0995-8288-a4e6c5b59551/mza_4210197591951103779.jpg/600x600bb.jpg"
         },
