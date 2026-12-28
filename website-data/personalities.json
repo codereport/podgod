@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T14:05:47.021Z",
+  "updatedAt": "2026-12-28T14:04:19.767Z",
   "personalities": [
     {
       "id": "andreas-kling",
@@ -1141,23 +1141,23 @@
       "name": "Stavros Halkias",
       "title": "Stand-up comedian and podcaster",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
-      "latest_episode_pub_date": "2026-12-25T11:00:00Z",
+      "latest_episode_pub_date": "2026-12-28T11:00:00Z",
       "episodes": [
+        {
+          "title": "#213 - Amelia Dimoldenberg",
+          "podcast_title": "Stavvy's World",
+          "episode_url": "https://siriusxm.com",
+          "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/23b74bff-b0ba-4db8-b9da-b47c43389344/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=23b74bff-b0ba-4db8-b9da-b47c43389344&feed=Fa0PP4fl",
+          "pub_date": "2026-12-28T11:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
+        },
         {
           "title": "Christmas Bonus - Robert Eggers",
           "podcast_title": "Stavvy's World",
           "episode_url": "https://siriusxm.com",
           "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/9a9e4ff3-f3d2-4e3f-a982-4af2621ec8eb/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=9a9e4ff3-f3d2-4e3f-a982-4af2621ec8eb&feed=Fa0PP4fl",
           "pub_date": "2026-12-25T11:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
-        },
-        {
-          "title": "#212 - Oops All Santas! Christmas Special Vol. 2 w/ Zach Cherry and Doughboys",
-          "podcast_title": "Stavvy's World",
-          "episode_url": "https://siriusxm.com",
-          "audio_url": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/367cc0da-6096-400a-98d4-43f13e02b5f4/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=367cc0da-6096-400a-98d4-43f13e02b5f4&feed=Fa0PP4fl",
-          "pub_date": "2026-12-21T11:00:00Z",
           "language": "en",
           "podcast_artwork_url": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed"
         }
