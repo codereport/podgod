@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "languages": [
     "ca",
     "cs",
@@ -108,8 +108,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
       "episode_count": 65,
-      "latest_episode_pub_date": "2026-12-27T02:50:40Z",
-      "revision": "3b64343b2b738d08d30f2f81b1c987b0e6412b14a5c3d82a20dda2dc21f24385",
+      "latest_episode_pub_date": "2026-12-28T08:05:00Z",
+      "revision": "ebf1e323ee9384da0ddea183a9d0c31be76605a43039e2ef9fa94b7ebc59fac0",
       "handle_entity_id": null
     },
     {
@@ -620,8 +620,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "feed_url": "https://podgod.ca/data/v1/personalities/stavros-halkias.json",
       "episode_count": 250,
-      "latest_episode_pub_date": "2026-12-25T11:00:00Z",
-      "revision": "ff46c618f6ffd7c7f9a72286b5f0e44fe826962107f550f166c40ad9ac006ef1",
+      "latest_episode_pub_date": "2026-12-28T11:00:00Z",
+      "revision": "c0f3479cfe05e5114930d5d23d01c9e2ee00fd3745a004c8d830ef3ca735b32f",
       "handle_entity_id": null,
       "nickname": "Stavvy",
       "hosted_podcasts": [
