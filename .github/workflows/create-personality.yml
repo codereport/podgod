@@ -61,6 +61,7 @@ jobs:
             --output "$RUNNER_TEMP/personality.json"
           curl --fail --silent --show-error --retry 3 \
             -H "Authorization: Bearer $CREATION_TOKEN" \
+            -H "X-PodGod-GitHub-Run-ID: $GITHUB_RUN_ID" \
             "https://api.podgod.ca/internal/personality-creations/$JOB_ID/photo" \
             --output "$RUNNER_TEMP/personality-photo"
           personality_id="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["id"])' "$RUNNER_TEMP/personality.json")"
