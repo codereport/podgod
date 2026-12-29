@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T02:49:22.769Z",
+  "updatedAt": "2026-12-29T02:54:19.842Z",
   "personalities": [
     {
       "id": "andreas-kling",
@@ -1079,6 +1079,33 @@
           "pub_date": "2026-03-25T04:01:00Z",
           "language": "en",
           "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/8a10dc6e-e804-11ef-9607-67cf75dd3ea6/image/4a7a1bd4485d5b5bf4a0a99b6ee6fa31.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+        }
+      ]
+    },
+    {
+      "id": "sam-harris",
+      "name": "Sam Harris",
+      "title": "Author, podcast host & neuroscientist",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/sam-harris.png?v=da8afe67",
+      "latest_episode_pub_date": "2026-12-22T17:00:00Z",
+      "episodes": [
+        {
+          "title": "#509 — Who Elected Silicon Valley?",
+          "podcast_title": "Making Sense with Sam Harris",
+          "episode_url": "https://wakingup.libsyn.com/509-who-elected-silicon-valley",
+          "audio_url": "https://traffic.libsyn.com/secure/wakingup/509_MS_Jill_Lepore_paywall.mp3?dest-id=480596",
+          "pub_date": "2026-12-22T17:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://static.libsyn.com/p/assets/0/9/7/e/097e1e1107a7009a/MAKING_SENSE_MASTER.png"
+        },
+        {
+          "title": "#508 — More From Sam: Israel After Netanyahu, \"Useful Idiots,\" The Year in Review, and More",
+          "podcast_title": "Making Sense with Sam Harris",
+          "episode_url": "https://wakingup.libsyn.com/508-israel-after-netanyahu-useful-idiots-the-year-in-review-and-more",
+          "audio_url": "https://traffic.libsyn.com/secure/wakingup/508_MS_MFS_12-16-26_paywall_v2.mp3?dest-id=480596",
+          "pub_date": "2026-12-18T18:10:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://static.libsyn.com/p/assets/0/9/7/e/097e1e1107a7009a/MAKING_SENSE_MASTER.png"
         }
       ]
     },
