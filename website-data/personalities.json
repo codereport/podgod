@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T02:54:19.842Z",
+  "updatedAt": "2026-12-29T14:12:11.070Z",
   "personalities": [
     {
       "id": "andreas-kling",
@@ -223,8 +223,17 @@
       "name": "Cole Hocker",
       "title": "Olympic 1500m champion",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/cole-hocker.png?v=b835672c",
-      "latest_episode_pub_date": "2026-03-10T15:17:12Z",
+      "latest_episode_pub_date": "2026-12-29T10:00:00Z",
       "episodes": [
+        {
+          "title": "Built for the Last Lap: How an Olympic Champion Trains, Recovers & Handles Pressure | Cole Hocker",
+          "podcast_title": "No Time for Noise",
+          "episode_url": "https://podcasts.apple.com/us/podcast/built-for-the-last-lap-how-an-olympic-champion/id6836516374?i=1000809932837&uo=4",
+          "audio_url": "https://api.riverside.com/hosting-analytics/media/2f9198e70e86bb0ef85dc3ff3e9467a4d8eef605116709435cafb226d49d2716/eyJlcGlzb2RlSWQiOiJjMmJiZjg0Ni05ODUwLTQ1NTUtOThlNS0yZTA5YzY3ODU4YzYiLCJwb2RjYXN0SWQiOiIwN2VjYWFkOC0wY2JlLTQyM2MtOGJhMy02ODA1MzViMTQ0YjIiLCJhY2NvdW50SWQiOiI2ODA2ZDU3NmI0MmQyOTc0OTkzODE4MmMiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIzMjlmNDA3MzI1M2U2MmRlM2JiMTI4L2JyYW5kb24taGlsbHMtc3R1ZGlvLVFONjhHLTIwMjYtMTItMjhfXzE3LTQxLTIwLm1wMyJ9.mp3",
+          "pub_date": "2026-12-29T10:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/24/fc/e4/24fce418-18c1-c660-ddea-5131a9dd94ff/mza_13767620312906554231.jpeg/600x600bb.jpg"
+        },
         {
           "title": "Leveling Up and Remaining There with Cole Hocker",
           "podcast_title": "Axel's Personal Best",
@@ -233,15 +242,6 @@
           "pub_date": "2026-03-10T15:17:12Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a5/08/53/a5085367-b8be-1772-5156-16406a450c0f/mza_15917832541062258870.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "428: Cole Hocker - I Can Win The Biggest Race On the Biggest Day",
-          "podcast_title": "C Tolle Run",
-          "episode_url": "https://podcasts.apple.com/us/podcast/428-cole-hocker-i-can-win-the-biggest-race-on-the-biggest-day/id499637041?i=1000749421298&uo=4",
-          "audio_url": "https://api.riverside.com/hosting-analytics/media/699add14f66e28092abc51ebed1fe9f6adf4bb60839dd22e2354d18ed12aa530/eyJlcGlzb2RlSWQiOiIwYmY0OWJiMC03MmE5LTQ2YzAtYTFkNi1jMDFiNTY1ZTcwNDEiLCJwb2RjYXN0SWQiOiI3Y2UwN2RhOC1iNDg4LTQyMTctYmU1NC1kOWQxYmZlMjQ4MzUiLCJhY2NvdW50SWQiOiI2OWI4OTU1YTNjMDUxZGY4YTM1M2JlNTQiLCJwYXRoIjoibWVkaWEvaW1wb3J0cy9wb2RjYXN0cy83Y2UwN2RhOC1iNDg4LTQyMTctYmU1NC1kOWQxYmZlMjQ4MzUvZXBpc29kZXMvMGJmNDliYjAtNzJhOS00NmMwLWExZDYtYzAxYjU2NWU3MDQxL2M0MTViZDA3LWI0ODctNDFjNy1iMzU3LTllZTgwZGFhMGYxMC5tcDMifQ==.mp3",
-          "pub_date": "2026-02-12T10:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/5d/39/1e/5d391e5b-a91c-d893-0c6b-043cd70b6c7b/mza_4170689982978637299.jpg/600x600bb.jpg"
         }
       ]
     },
@@ -304,14 +304,14 @@
       "name": "David Heinemeier Hansson",
       "title": "Software developer and entrepreneur",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
-      "latest_episode_pub_date": "2026-12-25T18:38:23Z",
+      "latest_episode_pub_date": "2026-12-28T16:14:00Z",
       "episodes": [
         {
           "title": "Is Linux the perfect operating system? - Omarchy interview with DHH",
           "podcast_title": "NetworkChuck",
           "episode_url": "https://podcasts.apple.com/us/podcast/is-linux-the-perfect-operating-system-omarchy/id6816954496?i=1000801873341&uo=4",
           "audio_url": "https://traffic.megaphone.fm/PODAGEN1774845514.mp3",
-          "pub_date": "2026-12-24T09:30:00Z",
+          "pub_date": "2026-12-28T16:14:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/39/0f/dd/390fdde6-be99-e9fe-10fe-3c363b192e7d/mza_118121173553925381.jpg/600x600bb.jpg"
         },
@@ -385,8 +385,17 @@
       "name": "Ezra Klein",
       "title": "Journalist and podcast host",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
-      "latest_episode_pub_date": "2026-12-24T21:15:00Z",
+      "latest_episode_pub_date": "2026-12-29T10:00:00Z",
       "episodes": [
+        {
+          "title": "Best Of: The More You Study Consciousness, the Weirder It Gets",
+          "podcast_title": "The Ezra Klein Show",
+          "episode_url": "https://www.nytimes.com/2026/03/31/opinion/eza-klein-podcast-michael-pollan.html",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/7181fd90-fca2-424b-b172-a7e4eb13edeb/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=7181fd90-fca2-424b-b172-a7e4eb13edeb&feed=82FI35Px",
+          "pub_date": "2026-12-29T10:00:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+        },
         {
           "title": "Ezra Klein on Rethinking Liberalism in the Age of Algorithms",
           "podcast_title": "Frames of Space",
@@ -395,15 +404,6 @@
           "pub_date": "2026-12-24T21:15:00Z",
           "language": "en",
           "podcast_artwork_url": "https://pbcdn1.podbean.com/imglogo/image-logo/11729917/Frames_of_Space_v2_kdb2hk.jpg"
-        },
-        {
-          "title": "A Philosophy of Attention That Is Changing How I Live",
-          "podcast_title": "The Ezra Klein Show",
-          "episode_url": "https://www.nytimes.com/2026/12/15/opinion/ezra-klein-podcast-meghan-ogieblyn.html",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/ff6fbc17-26b4-4b7f-b4fb-35df91ace98d/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=ff6fbc17-26b4-4b7f-b4fb-35df91ace98d&feed=82FI35Px",
-          "pub_date": "2026-12-22T10:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
         }
       ]
     },
@@ -1249,8 +1249,17 @@
       "name": "Ta-Nehisi Coates",
       "title": "Author and journalist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ta-nehisi-coates.png?v=742d7d8d",
-      "latest_episode_pub_date": "2026-10-29T12:51:11Z",
+      "latest_episode_pub_date": "2026-12-28T21:14:00Z",
       "episodes": [
+        {
+          "title": "Best Of 2026: Reckoning With Harris' Silence On Gaza w/ Ta-Nehisi Coates",
+          "podcast_title": "The Majority Report with Sam Seder",
+          "episode_url": "https://podcasts.apple.com/us/podcast/best-of-2026-reckoning-with-harris-silence-on-gaza-w/id402306412?i=1000809843406&uo=4",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/275/claritaspod.com/measure/arttrk.com/p/PDTRC/traffic.libsyn.com/secure/majorityfm/12.28_xmas_mr.mp3?dest-id=45523",
+          "pub_date": "2026-12-28T21:14:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/48/87/ce/4887ced0-d208-37b2-2271-ede2a7175965/mza_16415187834702178798.jpg/600x600bb.jpg"
+        },
         {
           "title": "On Freedom: Tareq Baconi, Ta-Nehisi Coates & Nesrine Malik",
           "podcast_title": "The PalFest Podcast",
@@ -1259,15 +1268,6 @@
           "pub_date": "2026-10-29T12:51:11Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/55/b3/48/55b3483d-4a2c-d190-61a2-23e736967c23/mza_358381195648182827.jpg/600x600bb.jpg"
-        },
-        {
-          "title": "Ta-Nehisi Coates on the Lasting Wreckage of Trump’s Second Term",
-          "podcast_title": "Fair Game by Vanity Fair",
-          "episode_url": "https://podcasts.apple.com/us/podcast/ta-nehisi-coates-on-the-lasting-wreckage-of/id6809938900?i=1000796458831&uo=4",
-          "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdrl.fm/ee2c9d/tracking.swap.fm/track/uJwtcKQUPuqBQPfusm59/traffic.megaphone.fm/CNE3659382016.mp3",
-          "pub_date": "2026-10-15T09:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/18/be/44/18be4413-91cf-1724-5333-bc7a72b61d3b/mza_12049339815466254161.jpeg/600x600bb.jpg"
         }
       ]
     },
