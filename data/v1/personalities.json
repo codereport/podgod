@@ -585,6 +585,24 @@
       "handle_entity_id": null
     },
     {
+      "id": "sam-harris",
+      "name": "Sam Harris",
+      "aliases": [],
+      "title": "Author, podcast host & neuroscientist",
+      "artwork_url": "https://podgod.ca/data/v1/personalities/art/sam-harris.png?v=da8afe67",
+      "feed_url": "https://podgod.ca/data/v1/personalities/sam-harris.json",
+      "episode_count": 100,
+      "latest_episode_pub_date": "2026-12-22T17:00:00Z",
+      "revision": "7d5c543da6e2ecadddccedabd539b1c62b06208a0fa7f46a02cc49c695495bb9",
+      "handle_entity_id": null,
+      "hosted_podcasts": [
+        {
+          "id": "podcastindex-423291",
+          "title": "Making Sense with Sam Harris"
+        }
+      ]
+    },
+    {
       "id": "sean-parent",
       "name": "Sean Parent",
       "aliases": [
