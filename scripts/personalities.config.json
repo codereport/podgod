@@ -696,6 +696,34 @@
       ]
     },
     {
+      "id": "sam-harris",
+      "name": "Sam Harris",
+      "aliases": [],
+      "title": "Author, podcast host & neuroscientist",
+      "queries": [
+        "Sam Harris"
+      ],
+      "review_pending": true,
+      "hosted_podcasts": [
+        {
+          "id": "podcastindex-423291",
+          "title": "Making Sense with Sam Harris",
+          "feed_urls": [
+            "https://rss.libsyn.com/shows/94577/destinations/480596.xml"
+          ],
+          "artwork_url": "https://static.libsyn.com/p/assets/0/9/7/e/097e1e1107a7009a/MAKING_SENSE_MASTER.png"
+        }
+      ],
+      "potentially_common_name": true,
+      "required_context_keywords": [
+        "philospher",
+        "atheist",
+        "neuroscientist",
+        "religion",
+        "ethics"
+      ]
+    },
+    {
       "id": "sean-parent",
       "name": "Sean Parent",
       "aliases": [
