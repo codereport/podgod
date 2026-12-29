@@ -4,7 +4,7 @@
   "name": "Sundar Pichai",
   "title": "Google and Alphabet CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "episodes": [
     {
       "guid": "fb8554d0-0634-11f0-9ac0-5ffb4fae06f2",
@@ -16,10 +16,10 @@
       "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/fb8554d0-0634-11f0-9ac0-5ffb4fae06f2/image/f874c60e01797120cc5c64deac0e35ab.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "podcast_artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/148faca4-0564-11f0-be7b-a7188e1f5c94/image/85ff700d491b5c688c73b5fa818d520d.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
       "duration": 1094,
-      "pub_date": "2026-12-23T14:00:00Z",
+      "pub_date": "2026-12-28T22:37:00Z",
       "episode_url": "",
       "language": "en",
-      "podcastindex_id": 65076271438,
+      "podcastindex_id": 65315221010,
       "added_at": "2026-12-01T03:56:28.904565Z"
     },
     {
@@ -781,5 +781,5 @@
       "added_at": "2026-12-01T03:56:28.904565Z"
     }
   ],
-  "revision": "711b4a816c6f5ab1b392268771924ba1813aa58bed24e5e98e293a6198e235b4"
+  "revision": "df253d83793329eceb93f9d30cdea85694e19715d65d044c1e37e34530d7fd69"
 }

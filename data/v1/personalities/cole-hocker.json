@@ -4,8 +4,25 @@
   "name": "Cole Hocker",
   "title": "Olympic 1500m champion",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/cole-hocker.png?v=b835672c",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "episodes": [
+    {
+      "guid": "c2bbf846-9850-4555-98e5-2e09c67858c6",
+      "title": "Built for the Last Lap: How an Olympic Champion Trains, Recovers & Handles Pressure | Cole Hocker",
+      "podcast_title": "No Time for Noise",
+      "description": "Cole Hocker won Olympic gold in the 1500 meters at the 2024 Paris Olympic Games, setting an Olympic record, then won the 5,000 meters at the 2025 World Championships, only the second American man ever to take that world title. He joins Dr. Marc Bubbs and Paul Winsper on how an Olympic champion trains, recovers and handles pressure.\nThey get into the bell lap in Paris when Cole realized he could win, what a flow state actually feels like, why rest days are necessary to progress, why every runner should be doing hills, and why injury is worse than losing. Plus a signal-or-noise round on nervousness and whether records matter more than medals.\nFollow along for new episodes of No Time for Noise every Tuesday.\nGot a question for Dr. Bubbs? Ask at notimefornoise.com and it will be answered on an upcoming episode.\nFollow Cole on TikTok: @colehockerxd\nTry ProBlend, the daily performance drink from ProBio, here.\nCole Hocker is a ProBio-sponsored athlete. Paul Winsper is the founder and CEO of ProBio. No Time for Noise is produced by ProBio.",
+      "feed_url": "https://api.riverside.com/hosting/9emhgsfr.rss",
+      "audio_url": "https://api.riverside.com/hosting-analytics/media/2f9198e70e86bb0ef85dc3ff3e9467a4d8eef605116709435cafb226d49d2716/eyJlcGlzb2RlSWQiOiJjMmJiZjg0Ni05ODUwLTQ1NTUtOThlNS0yZTA5YzY3ODU4YzYiLCJwb2RjYXN0SWQiOiIwN2VjYWFkOC0wY2JlLTQyM2MtOGJhMy02ODA1MzViMTQ0YjIiLCJhY2NvdW50SWQiOiI2ODA2ZDU3NmI0MmQyOTc0OTkzODE4MmMiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIzMjlmNDA3MzI1M2U2MmRlM2JiMTI4L2JyYW5kb24taGlsbHMtc3R1ZGlvLVFONjhHLTIwMjYtMTItMjhfXzE3LTQxLTIwLm1wMyJ9.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a7/a1/69/a7a169a1-734e-a1ce-1d09-0d6299dce102/mza_16635569407765763201.jpeg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/24/fc/e4/24fce418-18c1-c660-ddea-5131a9dd94ff/mza_13767620312906554231.jpeg/600x600bb.jpg",
+      "collection_id": 6836516374,
+      "duration": 2588,
+      "pub_date": "2026-12-29T10:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/built-for-the-last-lap-how-an-olympic-champion/id6836516374?i=1000809932837&uo=4",
+      "language": "en",
+      "itunes_id": 1000809932837,
+      "added_at": "2026-12-29T14:00:48.449110Z"
+    },
     {
       "guid": "95a258e8-12cb-47cb-8ae6-01849a937ef0",
       "title": "WORLD ULTIMATE CHAMPIONSHIPS DAY 1 | Jakob Ingebrigtsen Beats Cole Hocker, US Sweeps The Hurdles With Masai Russell & Ja’Kobe Tharp + More",
@@ -449,5 +466,5 @@
       "language": "en"
     }
   ],
-  "revision": "061e13f5291711659c37298391af3e47572823cf9a86596375d48d954364a6c9"
+  "revision": "bccd170ae66372a54531b03d7c1521da4c90a6567c0da100d15c2f26d05ad454"
 }

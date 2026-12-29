@@ -64,8 +64,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/andrej-karpathy.png?v=9c986736",
       "feed_url": "https://podgod.ca/data/v1/personalities/andrej-karpathy.json",
       "episode_count": 70,
-      "latest_episode_pub_date": "2026-12-27T01:05:00Z",
-      "revision": "ccbf7aebb88057a5a81602aeaf50870bb902da12d609633ad2e8ef779b5dbc76",
+      "latest_episode_pub_date": "2026-12-29T01:05:00Z",
+      "revision": "09eaa20db6032e482c6e6cce659b0622ea91068b6b96388fcafc26114c7cd678",
       "handle_entity_id": null
     },
     {
@@ -109,7 +109,7 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
       "episode_count": 65,
       "latest_episode_pub_date": "2026-12-28T08:05:00Z",
-      "revision": "ebf1e323ee9384da0ddea183a9d0c31be76605a43039e2ef9fa94b7ebc59fac0",
+      "revision": "d40abc9217e36ff1be18b2bd63375603fc9cd803ffee02cff5cdcc5211129808",
       "handle_entity_id": null
     },
     {
@@ -152,9 +152,9 @@
       "title": "Olympic 1500m champion",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/cole-hocker.png?v=b835672c",
       "feed_url": "https://podgod.ca/data/v1/personalities/cole-hocker.json",
-      "episode_count": 26,
-      "latest_episode_pub_date": "2026-09-12T01:01:55Z",
-      "revision": "061e13f5291711659c37298391af3e47572823cf9a86596375d48d954364a6c9",
+      "episode_count": 27,
+      "latest_episode_pub_date": "2026-12-29T10:00:00Z",
+      "revision": "bccd170ae66372a54531b03d7c1521da4c90a6567c0da100d15c2f26d05ad454",
       "handle_entity_id": null
     },
     {
@@ -200,8 +200,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/david-heinemeier-hansson.png?v=a580d9fb",
       "feed_url": "https://podgod.ca/data/v1/personalities/david-heinemeier-hansson.json",
       "episode_count": 40,
-      "latest_episode_pub_date": "2026-12-27T14:00:00Z",
-      "revision": "370ab1adced4d25d88ef04c0db3503c98e367d8b948282027fccfdba2e183f44",
+      "latest_episode_pub_date": "2026-12-28T16:14:00Z",
+      "revision": "892e818ddf30d728db1b90ea646d3084b0298db92dbbacbb8b5870d1a5c666cb",
       "handle_entity_id": null,
       "nickname": "DHH"
     },
@@ -230,8 +230,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-26T21:00:00Z",
-      "revision": "ca7ad60063f49ce86179c5e7c02db805fcb3b11e65fc02fab4e6fa9d74c83028",
+      "latest_episode_pub_date": "2026-12-28T19:54:48Z",
+      "revision": "3486bd12fbfba0fdf80fd10f8d1914aee8a504d1a373159d7d7cc2c0ef1a2546",
       "handle_entity_id": null
     },
     {
@@ -242,8 +242,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ezra-klein.png?v=806f5e30",
       "feed_url": "https://podgod.ca/data/v1/personalities/ezra-klein.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-24T21:15:00Z",
-      "revision": "c8800149ae7bdd01b05f17a9fcd9684e4debfc8fe70d6c517eaa7cb178eccab2",
+      "latest_episode_pub_date": "2026-12-29T10:00:00Z",
+      "revision": "082aa216b1fff623c5931a7cb27601aaa0bcc745ea7f30bbcec6cc24510b98c9",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -318,8 +318,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "feed_url": "https://podgod.ca/data/v1/personalities/hasan-piker.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-23T19:00:00Z",
-      "revision": "8c454df55d745f3fb0ecd97d6879aeb8bb1b63a7fcf7e67c173089dea5b433e3",
+      "latest_episode_pub_date": "2026-12-28T17:37:00Z",
+      "revision": "1cec33d6c0df8d5d33e1de23f5ce16818b587d08b7a003c049a51101af8aef2d",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -390,8 +390,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-24T23:37:17Z",
-      "revision": "84a54a66977838975c932bdfdd8103e3afc59fed4cbb2fb38fd09be62ec85a8d",
+      "latest_episode_pub_date": "2026-12-28T16:02:00Z",
+      "revision": "65548b5744a29627d92b854e2739a4403b8f9366714242aa2a7af3e78ef14da4",
       "handle_entity_id": null
     },
     {
@@ -517,8 +517,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
       "feed_url": "https://podgod.ca/data/v1/personalities/palmer-luckey.json",
       "episode_count": 67,
-      "latest_episode_pub_date": "2026-12-25T00:55:00Z",
-      "revision": "33aa8ee975e7c716c351ff428522f0ffd3c0151042a07b68c0d3747d29c071ac",
+      "latest_episode_pub_date": "2026-12-29T00:55:00Z",
+      "revision": "78abca8517e3e53e8c4e9d9667b6882e4b44dae28e760ec249607806f76f53d4",
       "handle_entity_id": null
     },
     {
@@ -591,9 +591,9 @@
       "title": "Author, podcast host & neuroscientist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sam-harris.png?v=da8afe67",
       "feed_url": "https://podgod.ca/data/v1/personalities/sam-harris.json",
-      "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-22T17:00:00Z",
-      "revision": "7d5c543da6e2ecadddccedabd539b1c62b06208a0fa7f46a02cc49c695495bb9",
+      "episode_count": 32,
+      "latest_episode_pub_date": "2026-12-18T18:10:00Z",
+      "revision": "109b2e8bfc98aa8f0b738c286ab0ab1f97efde3076935bcfed2e64dae126b2df",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -669,8 +669,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sundar-pichai.png?v=e0a9b6ef",
       "feed_url": "https://podgod.ca/data/v1/personalities/sundar-pichai.json",
       "episode_count": 47,
-      "latest_episode_pub_date": "2026-12-23T14:00:00Z",
-      "revision": "711b4a816c6f5ab1b392268771924ba1813aa58bed24e5e98e293a6198e235b4",
+      "latest_episode_pub_date": "2026-12-28T22:37:00Z",
+      "revision": "df253d83793329eceb93f9d30cdea85694e19715d65d044c1e37e34530d7fd69",
       "handle_entity_id": null
     },
     {
@@ -680,9 +680,9 @@
       "title": "Author and journalist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ta-nehisi-coates.png?v=742d7d8d",
       "feed_url": "https://podgod.ca/data/v1/personalities/ta-nehisi-coates.json",
-      "episode_count": 21,
-      "latest_episode_pub_date": "2026-12-25T03:28:38Z",
-      "revision": "d6d78558ff6940a439da83c71da7e73debd6c04387eed901a7a32d6b965873a8",
+      "episode_count": 22,
+      "latest_episode_pub_date": "2026-12-28T21:14:00Z",
+      "revision": "cd058c13666323fd323540066b287bf66d589861984af40c757b3a55573bc395",
       "handle_entity_id": null
     },
     {

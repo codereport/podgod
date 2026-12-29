@@ -4,8 +4,25 @@
   "name": "Ta-Nehisi Coates",
   "title": "Author and journalist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/ta-nehisi-coates.png?v=742d7d8d",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "episodes": [
+    {
+      "guid": "b1f0a470-d905-4b19-9ec7-76a96ec0e549",
+      "title": "Best Of 2026: Reckoning With Harris' Silence On Gaza w/ Ta-Nehisi Coates",
+      "podcast_title": "The Majority Report with Sam Seder",
+      "description": "BEST OF 2026!\n Ta-Nehisi Coates, author and journalist, joins the program for a conversation about his piece in Vanity Fair: \"Did Kamala Harris' Silence on Gaza Cost Her the White House?\" Ta-Nehisi's work:  https://ta-nehisicoates.com/ Ta-Nehisi's piece in Vanity Fair :  https://www.vanityfair.com/story/the-...\n In the Fun Half:\n Matt's Picks - Matt Lech chooses his favorite moments from the past year's Fun Halfs (Halves?)\n All that and more\n To connect and organize with your local ICE rapid response team visit ICERRT.com\n The Congress switchboard number is (202) 224-3121. You can use this number to connect with either the U.S. Senate or the House of Representatives.\n Follow us on TikTok here:https://www.tiktok.com/@majorityreportfm\n Check us out on Twitch here:https://www.twitch.tv/themajorityreport\n Find our Rumble stream here:https://rumble.com/user/majorityreport\n Check out our alt YouTube channel here:https://www.youtube.com/majorityreportlive\n Gift a Majority Report subscription here:https://fans.fm/majority/gift\n Subscribe to the AM Quickie newsletter here:https://am-quickie.ghost.io/\n Join the Majority Report Discord!https://majoritydiscord.com/\n Get all your MR merch at our store:https://shop.majorityreportradio.com/\n Get the free Majority Report App!: /app\n Go to https://JustCoffee.coop and use coupon code majority to get 10% off your purchase\n Check out today's sponsors:\n Today's Sponsors:\n  JUST COFFEE: Go to https://JustCoffee.coop and use coupon code MAJORITY for 10% off your purchase! DELETEME: Get 20% off your DeleteMe plan when you go to joindeleteme.com/MAJORITY and use promo code MAJORITY at checkout. LEESA: Go to Leesa.com for Cyber Monday Extended Sale for  25% off select mattresses PLUS get an extra $50 off with promo code MAJORITY SUNSET LAKE: Head to https://SunsetLakeCBD.com and use our code Left Is Best, all one word, for 20% off your order.  Follow the crew on X\n @SamSeder\n @EmmaVigeland\n @MattLech\n On Instagram:\n @MrBryanVokey\n Check out Matt's show, Left Reckoning, on YouTube, and subscribe on Patreon! https://www.patreon.com/leftreckoning\n Check out Matt Binder's YouTube channel:https://www.youtube.com/mattbinder\n Subscribe to Brandon's YouTube channel:https://ww.youtube.com/Th3Discourse\n Check out Ava Raiza's music here: https:/www.youtube.com/@avaraiza",
+      "feed_url": "https://majorityfm.libsyn.com/rss",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/275/claritaspod.com/measure/arttrk.com/p/PDTRC/traffic.libsyn.com/secure/majorityfm/12.28_xmas_mr.mp3?dest-id=45523",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/48/87/ce/4887ced0-d208-37b2-2271-ede2a7175965/mza_16415187834702178798.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/48/87/ce/4887ced0-d208-37b2-2271-ede2a7175965/mza_16415187834702178798.jpg/600x600bb.jpg",
+      "collection_id": 402306412,
+      "duration": 7411,
+      "pub_date": "2026-12-28T21:14:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/best-of-2026-reckoning-with-harris-silence-on-gaza-w/id402306412?i=1000809843406&uo=4",
+      "language": "en",
+      "itunes_id": 1000809843406,
+      "added_at": "2026-12-29T14:00:48.449110Z"
+    },
     {
       "guid": "15minutos-podcast-entre-o-mundo-e-eu",
       "title": "Resumo: Entre o mundo e eu (Ta-Nehisi Coates)",
@@ -358,5 +375,5 @@
       "added_at": "2026-08-07T20:05:28.441349Z"
     }
   ],
-  "revision": "d6d78558ff6940a439da83c71da7e73debd6c04387eed901a7a32d6b965873a8"
+  "revision": "cd058c13666323fd323540066b287bf66d589861984af40c757b3a55573bc395"
 }
