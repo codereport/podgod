@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:12:11.070Z",
+  "updatedAt": "2026-12-30T14:08:47.977Z",
   "personalities": [
     {
       "id": "andreas-kling",
@@ -115,23 +115,23 @@
       "name": "Blindboy (David Chambers)",
       "title": "Satirist and musician",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
-      "latest_episode_pub_date": "2026-12-23T00:01:00Z",
+      "latest_episode_pub_date": "2026-12-29T00:01:00Z",
       "episodes": [
+        {
+          "title": "Our end of year achievements do not define our worth. Just being You is enough",
+          "podcast_title": "The Blindboy Podcast",
+          "episode_url": "https://www.spreaker.com/episode/our-end-of-year-achievements-do-not-define-our-worth-just-being-you-is-enough--77303032",
+          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77303032/media.mp3",
+          "pub_date": "2026-12-29T00:01:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
+        },
         {
           "title": "Remembering Sinéad O'Connor",
           "podcast_title": "The Blindboy Podcast",
           "episode_url": "https://www.spreaker.com/episode/remembering-sinead-o-connor--77201845",
           "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77201845/media.mp3",
           "pub_date": "2026-12-23T00:01:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
-        },
-        {
-          "title": "How to tell Children that the baby Jesus is another word for the Sun",
-          "podcast_title": "The Blindboy Podcast",
-          "episode_url": "https://www.spreaker.com/episode/how-to-tell-children-that-the-baby-jesus-is-another-word-for-the-sun--77086501",
-          "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77086501/media.mp3",
-          "pub_date": "2026-12-16T00:27:10Z",
           "language": "en",
           "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg"
         }
@@ -817,14 +817,14 @@
       "name": "Lisa Su",
       "title": "AMD CEO",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
-      "latest_episode_pub_date": "2026-12-26T00:22:00Z",
+      "latest_episode_pub_date": "2026-12-30T03:09:00Z",
       "episodes": [
         {
           "title": "Lisa Su Address to MIT Class of 2026",
           "podcast_title": "Billionaire Talks",
           "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000807949106&uo=4",
           "audio_url": "https://traffic.megaphone.fm/ATAAA6657522234.mp3",
-          "pub_date": "2026-12-26T00:22:00Z",
+          "pub_date": "2026-12-30T03:09:00Z",
           "language": "en",
           "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/66/49/7366495c-be21-0995-8288-a4e6c5b59551/mza_4210197591951103779.jpg/600x600bb.jpg"
         },
@@ -1087,23 +1087,23 @@
       "name": "Sam Harris",
       "title": "Author, podcast host & neuroscientist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sam-harris.png?v=da8afe67",
-      "latest_episode_pub_date": "2026-12-22T17:00:00Z",
+      "latest_episode_pub_date": "2026-12-29T18:40:00Z",
       "episodes": [
+        {
+          "title": "#510 — Intelligence Beyond Our Own",
+          "podcast_title": "Making Sense with Sam Harris",
+          "episode_url": "https://wakingup.libsyn.com/510-intelligence-beyond-our-own",
+          "audio_url": "https://traffic.libsyn.com/secure/wakingup/510_MS_Neil_deGrasse_Tyson_paywall.mp3?dest-id=480596",
+          "pub_date": "2026-12-29T18:40:00Z",
+          "language": "en",
+          "podcast_artwork_url": "https://static.libsyn.com/p/assets/0/9/7/e/097e1e1107a7009a/MAKING_SENSE_MASTER.png"
+        },
         {
           "title": "#509 — Who Elected Silicon Valley?",
           "podcast_title": "Making Sense with Sam Harris",
           "episode_url": "https://wakingup.libsyn.com/509-who-elected-silicon-valley",
           "audio_url": "https://traffic.libsyn.com/secure/wakingup/509_MS_Jill_Lepore_paywall.mp3?dest-id=480596",
           "pub_date": "2026-12-22T17:00:00Z",
-          "language": "en",
-          "podcast_artwork_url": "https://static.libsyn.com/p/assets/0/9/7/e/097e1e1107a7009a/MAKING_SENSE_MASTER.png"
-        },
-        {
-          "title": "#508 — More From Sam: Israel After Netanyahu, \"Useful Idiots,\" The Year in Review, and More",
-          "podcast_title": "Making Sense with Sam Harris",
-          "episode_url": "https://wakingup.libsyn.com/508-israel-after-netanyahu-useful-idiots-the-year-in-review-and-more",
-          "audio_url": "https://traffic.libsyn.com/secure/wakingup/508_MS_MFS_12-16-26_paywall_v2.mp3?dest-id=480596",
-          "pub_date": "2026-12-18T18:10:00Z",
           "language": "en",
           "podcast_artwork_url": "https://static.libsyn.com/p/assets/0/9/7/e/097e1e1107a7009a/MAKING_SENSE_MASTER.png"
         }
