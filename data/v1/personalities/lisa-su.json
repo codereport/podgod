@@ -4,7 +4,7 @@
   "name": "Lisa Su",
   "title": "AMD CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "episodes": [
     {
       "guid": "ed7613cc-f820-11f1-b0ff-4b99eb1619c6",
@@ -17,7 +17,7 @@
       "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/73/66/49/7366495c-be21-0995-8288-a4e6c5b59551/mza_4210197591951103779.jpg/600x600bb.jpg",
       "collection_id": 6829489125,
       "duration": 1243,
-      "pub_date": "2026-12-26T00:22:00Z",
+      "pub_date": "2026-12-30T03:09:00Z",
       "episode_url": "https://podcasts.apple.com/us/podcast/lisa-su-address-to-mit-class-of-2026/id6829489125?i=1000807949106&uo=4",
       "language": "en",
       "itunes_id": 1000807949106,
@@ -619,5 +619,5 @@
       "language": "en"
     }
   ],
-  "revision": "ad5bb7e2a4fdbb169ae69eed736423ae961de6d566d5454847a9ed6d6b2f65a2"
+  "revision": "3985a1b8057089684cd072a5eca59b3ab44cc47e73059b8471c268fdb15904a1"
 }

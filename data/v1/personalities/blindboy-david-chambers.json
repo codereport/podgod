@@ -4,8 +4,24 @@
   "name": "Blindboy (David Chambers)",
   "title": "Satirist and musician",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "episodes": [
+    {
+      "guid": "6b343d2826b615e68247a4d7",
+      "title": "Our end of year achievements do not define our worth. Just being You is enough",
+      "podcast_title": "The Blindboy Podcast",
+      "description": "An exploration of birth cauls and intrinsic worth<br /><br />Become a supporter of this podcast: <a href=\"https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support?utm_source=rss&utm_medium=rss&utm_campaign=rss\">https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support</a>.",
+      "feed_url": "https://www.spreaker.com/show/6887034/episodes/feed",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77303032/media.mp3",
+      "artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/ea3027e2986ac225da3404230682a604.jpg",
+      "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg",
+      "duration": 3669,
+      "pub_date": "2026-12-29T00:01:00Z",
+      "episode_url": "https://www.spreaker.com/episode/our-end-of-year-achievements-do-not-define-our-worth-just-being-you-is-enough--77303032",
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-7722145",
+      "added_at": "2026-12-30T14:00:46.072283Z"
+    },
     {
       "guid": "6b2939164475138c7983d3a9",
       "title": "Remembering Sinéad O'Connor",
@@ -1589,22 +1605,6 @@
       "language": "en",
       "hosted_podcast_id": "podcastindex-7722145",
       "added_at": "2026-11-29T13:06:38.970043Z"
-    },
-    {
-      "guid": "678725924c4d17f5eb61269e",
-      "title": "How I humiliated myself in a Canteen full of Accountants",
-      "podcast_title": "The Blindboy Podcast",
-      "description": "The autistic experience of eccentric behaviour <br /><br />Become a supporter of this podcast: <a href=\"https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support?utm_source=rss&utm_medium=rss&utm_campaign=rss\">https://www.spreaker.com/podcast/the-blindboy-podcast--6887034/support</a>.",
-      "feed_url": "https://www.spreaker.com/show/6887034/episodes/feed",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/75416425/media.mp3",
-      "artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/6e846e2eaab3a20e3023a5e5bcf0f1ed.jpg",
-      "podcast_artwork_url": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/4bf0f1e6a94babd66fdcbd96b5cf82b1.jpg",
-      "duration": 4508,
-      "pub_date": "2025-01-15T03:03:46Z",
-      "episode_url": "https://www.spreaker.com/episode/how-i-humiliated-myself-in-a-canteen-full-of-accountants--75416425",
-      "language": "en",
-      "hosted_podcast_id": "podcastindex-7722145",
-      "added_at": "2026-11-29T13:06:38.970043Z"
     }
   ],
   "hosted_podcasts": [
@@ -1613,5 +1613,5 @@
       "title": "The Blindboy Podcast"
     }
   ],
-  "revision": "a09dafd34910e6cfe3402fa49c9f6ed85c2113aeb4f3034cff87bc2449f96e7a"
+  "revision": "bececad4e7bff5081a09037d33ae96d067fb10b35c8355484fe18cf1e7ef8e47"
 }

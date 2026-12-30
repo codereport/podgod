@@ -4,8 +4,24 @@
   "name": "Sam Harris",
   "title": "Author, podcast host & neuroscientist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/sam-harris.png?v=da8afe67",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "episodes": [
+    {
+      "guid": "d47f86e8-c675-4606-888f-12d4324015df",
+      "title": "#510 — Intelligence Beyond Our Own",
+      "podcast_title": "Making Sense with Sam Harris",
+      "description": "<p>Sam Harris speaks with Neil deGrasse Tyson about artificial intelligence and the search for intelligent life elsewhere in the universe. They discuss the risks of artificial superintelligence, the limits of AI in scientific discovery, the nature of creativity, the Fermi paradox, the likelihood of extraterrestrial civilizations, how aliens might perceive human intelligence, the Drake equation, the evidence for UFOs, depictions of aliens in science fiction, the prospect of colonizing Mars, the relationship between mortality and meaning, and other topics.</p> <p>If the Making Sense podcast logo in your player is BLACK, you can SUBSCRIBE to gain access to all full-length episodes at <a href=\"http://samharris.org/subscribe\" target=\"_blank\" rel= \"noopener\">samharris.org/subscribe</a>.</p>",
+      "feed_url": "https://rss.libsyn.com/shows/94577/destinations/480596.xml",
+      "audio_url": "https://traffic.libsyn.com/secure/wakingup/510_MS_Neil_deGrasse_Tyson_paywall.mp3?dest-id=480596",
+      "artwork_url": "https://static.libsyn.com/p/assets/7/2/7/8/72789e4ac2935a96e55e3c100dce7605/510-podcatcher-square.png",
+      "podcast_artwork_url": "https://static.libsyn.com/p/assets/0/9/7/e/097e1e1107a7009a/MAKING_SENSE_MASTER.png",
+      "duration": 872,
+      "pub_date": "2026-12-29T18:40:00Z",
+      "episode_url": "https://wakingup.libsyn.com/510-intelligence-beyond-our-own",
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-423291",
+      "added_at": "2026-12-30T14:00:46.072283Z"
+    },
     {
       "guid": "5c44bd32-df72-40d2-a259-08c7e3ffad98",
       "title": "#508 — More From Sam: Israel After Netanyahu, \"Useful Idiots,\" The Year in Review, and More",
@@ -545,5 +561,5 @@
       "title": "Making Sense with Sam Harris"
     }
   ],
-  "revision": "109b2e8bfc98aa8f0b738c286ab0ab1f97efde3076935bcfed2e64dae126b2df"
+  "revision": "1c72c643ea25113a5f27a2fe965c8d6527e1e75d92fa508e7d906afedf0deb9b"
 }

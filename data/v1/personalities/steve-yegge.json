@@ -4,8 +4,24 @@
   "name": "Steve Yegge",
   "title": "Software engineer and technical writer",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "episodes": [
+    {
+      "guid": "6f49c111-cc9b-4e84-8e55-da56a5ad11c7",
+      "title": "Yelling at Riverside Turkeys",
+      "podcast_title": "Yelling at Robots",
+      "description": "<p>Fourth time uploading's the charm, right Riverside?</p><p>Yet somehow I'm not bothered. These kinds of adversarial relationships are what make us stronger Will I finally master computer use on nix as a result. eff yes!</p><p>Until then, enjoy this horribly dated episode with holiday cheer!</p><p>00:00 - Intro</p><p>04:55 - Today on the show</p><p>09:10 - Jensen the Chip Pimp</p><p>15:29 - Stevey Yegge</p><p>22:08 - Manifestos!</p><p>34:16 - How do we maintain understanding?</p><p>46:33 - Outro</p><p><br /></p><ul><li>Steve Yegge's AI psychosis<ul><li><a href=\"https://yegge.ai/essays/the-shape-of-things-to-come/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">https://yegge.ai/essays/the-shape-of-things-to-come/</a></li><li><a href=\"https://yegge.ai/essays/model-welfare/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">https://yegge.ai/essays/model-welfare/</a></li><li><b><strong>Software Factories: Escape from Trash Mountain</strong></b><a href=\"https://www.youtube.com/watch?v=SRhXgeNluIk&pp=0gcJCTcIAYcqIYzv\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><b><strong>: </strong></b>https://www.youtube.com/watch?v=SRhXgeNluIk&pp=0gcJCTcIAYcqIYzv</a></li></ul></li><li>No Ai Slop Manifesto: <a href=\"https://www.slopmanifesto.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">https://www.slopmanifesto.com</a><ul><li>Sign it!<a href=\"https://gist.github.com/dexhorthy/4cc96f01be5b1208519e75dad250a948\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"> https://gist.github.com/dexhorthy/4cc96f01be5b1208519e75dad250a948</a></li></ul></li></ul>",
+      "feed_url": "https://api.riverside.fm/hosting/KCX6qbiI.rss",
+      "audio_url": "https://api.riverside.com/hosting-analytics/media/aee4e4e05bd31727592bc51c2797d059c162bb1ca7633f0ede3f1a81b367da30/eyJlcGlzb2RlSWQiOiI2ZjQ5YzExMS1jYzliLTRlODQtOGU1NS1kYTU2YTVhZDExYzciLCJwb2RjYXN0SWQiOiI2MmViMzIwOC0zYzE1LTQ0ODgtOTBjZS00MzM1NzY1ZjQzZmEiLCJhY2NvdW50SWQiOiI2OTg4YjNkZDA4N2I0NDQ5YzI3YzRkNTgiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIzMjM4ZjQ0MzJiOWUzNTczNjRlNDIyL2pyLXJleW5vbGRzcy1zdHVkaW8tMjAyNi0xMi0yOF9fMTAtMjQtNTMubXAzIn0=.mp3",
+      "artwork_url": "https://hosting-media.riverside.com/media/podcasts/62eb3208-3c15-4488-90ce-4335765f43fa/episodes/6f49c111-cc9b-4e84-8e55-da56a5ad11c7/images/664ffb86-cef0-4b89-9eea-4993c8dfd43d.png",
+      "podcast_artwork_url": "https://hosting-media.riverside.com/media/podcasts/62eb3208-3c15-4488-90ce-4335765f43fa/logos/bedbbd07-1223-47c4-9b68-ab95987b2928.png",
+      "duration": 2810,
+      "pub_date": "2026-12-28T10:24:51Z",
+      "episode_url": "",
+      "language": "en",
+      "podcastindex_id": 65289682466,
+      "added_at": "2026-12-30T14:00:46.072283Z"
+    },
     {
       "guid": "9249da00-212e-4870-92eb-a95761de2849",
       "title": "#20 - KI ist weder Mensch noch Software - Uwe Friedrichsen, CTO codecentric",
@@ -748,5 +764,5 @@
       "added_at": "2026-11-29T13:33:44.871984Z"
     }
   ],
-  "revision": "df77174dfd5c0ed3bf30e00d41a40ae5ae1948f6cb2d8b36532983708f649369"
+  "revision": "a9e2dc0b0955f41aea1adfcc30aba628322d2bf480a39af2a9e165c331cc9d71"
 }

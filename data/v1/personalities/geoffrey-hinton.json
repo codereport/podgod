@@ -4,8 +4,59 @@
   "name": "Geoffrey Hinton",
   "title": "Godfather of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "episodes": [
+    {
+      "guid": "6cca8dad-a73d-4cdb-bd02-16088f7351ae",
+      "title": "Geoffrey Hinton, Magnus Carlsen, plus Unmasking Elon & Jensen",
+      "podcast_title": "The AmberMac Show",
+      "description": "2026 brought us an incredible lineup of guests who helped us make sense of this moment in tech and where AI is taking us. In this special best-of episode, we start with one of the interviews we were most excited about: Geoffrey Hinton, the Godfather of AI. You’ll also hear from Magnus Carlsen, widely considered the greatest chess player of all time; legendary filmmaker Alex Gibney on his Elon Musk documentary; and New York Times tech reporter Ryan Mac on the ongoing Jensen Huang saga. These interviews have been edited for time, but you can find the full versions on YouTube.com/AmberMac or wherever you get your podcasts\nCheck out our guest on social…\nGeoffrey Hinton - University of Toronto Professor & 2024 Nobel Prize (Physics)Magnus Carlsen - Chess GrandmasterAlex Gibney - Director of the MUSK DocumentaryRyan Mac - Tech Reporter at The New York Times\nBe sure to follow our hosts...\nAmber Mac: Bluesky | X/TwitterJeff MacArthur: Bluesky | X/Twitter",
+      "feed_url": "https://feeds.captivate.fm/theambermacshow/",
+      "audio_url": "https://episodes.captivate.fm/episode/6cca8dad-a73d-4cdb-bd02-16088f7351ae.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/ef/77/8cef775c-a283-0699-3042-620c568c2a6d/mza_692959215678661594.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e7/9a/f0/e79af011-5f37-3d02-c4ae-6fbb319b073f/mza_14513201283583304081.jpg/600x600bb.jpg",
+      "collection_id": 1795992710,
+      "duration": 3129,
+      "pub_date": "2026-12-30T12:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/geoffrey-hinton-magnus-carlsen-plus-unmasking-elon-jensen/id1795992710?i=1000810111642&uo=4",
+      "language": "en",
+      "itunes_id": 1000810111642,
+      "added_at": "2026-12-30T14:00:46.072283Z"
+    },
+    {
+      "guid": "03b06b8e-a4a6-11f1-8eb6-435fc18ed9d9",
+      "title": "Proof that AI Understands? 👀 Andrew Ng on LLMs building mental models, Othello GPT,  Geoffrey Hinton",
+      "podcast_title": "Wes Roth",
+      "description": "<p>#gpt4 #deepmind #openai <br><br>🔥 Get my A.I. + Business Newsletter (free):<br><a href=\"https://natural20.com/\">https://natural20.com/</a> <br><br><a href=\"https://twitter.com/AndrewYNg/status/1689693276234989569\">https://twitter.com/AndrewYNg/status/1689693276234989569</a><br><a href=\"https://www.deeplearning.ai/the-batch/issue-209/\">https://www.deeplearning.ai/the-batch/issue-209/</a><br><a href=\"https://arxiv.org/abs/2210.13382\">https://arxiv.org/abs/2210.13382</a><br><br>[RELATED VIDEOS]<br><br>Minecraft AI - SELF-IMPROVING 🤯 autonomous agent:<br><a href=\"https://www.youtube.com/watch?v=7yI4yfYftfM\">https://www.youtube.com/watch?v=7yI4yfYftfM</a><br><br>25 ChatGPTs play a videogame...<br><a href=\"https://youtu.be/GwsRu9yLXnw\">https://youtu.be/GwsRu9yLXnw</a><br><br>GPT-4 leaked! 🔥 All details exposed 🔥 It is over...<br><a href=\"https://youtu.be/GwsRu9yLXnw\">https://youtu.be/GwsRu9yLXnw</a><br><br>LLMs as Tool Makers [LATM] - GPT-4 *UPGRADES* lower AI Models.<br><a href=\"https://www.youtube.com/watch?v=qWI1AJ2nSDY\">https://www.youtube.com/watch?v=qWI1AJ2nSDY</a><br><br>Sam Altman on UBI and Massive Job Losses from AI Automation<br><a href=\"https://www.youtube.com/watch?v=5Nsqv3FWXio\">https://www.youtube.com/watch?v=5Nsqv3FWXio</a><br><br>[TIMELINE]<br>[00:00] Geoffrey Hinton<br>[00:33] Andrew Ng<br>[03:06] Emergent World Representations: Othello-GPT<br>[07:46] TLDR summary<br>[14:28] Geoffrey Hinton and Andrew Ng Discuss</p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
+      "feed_url": "https://feeds.megaphone.fm/wes-roth",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN5430224397.mp3",
+      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/03b06b8e-a4a6-11f1-8eb6-435fc18ed9d9/image/539a3501f165d86345a04919565c64ac.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/33/32/a533321e-3da2-7668-11a6-df02fa3ec885/mza_17236256653718592941.jpg/600x600bb.jpg",
+      "collection_id": 6806726491,
+      "duration": 1405,
+      "pub_date": "2026-12-29T21:44:00Z",
+      "episode_url": "",
+      "language": "en",
+      "itunes_id": 1000786855183,
+      "added_at": "2026-09-07T18:30:57.001267Z",
+      "podcastindex_id": 65368118724
+    },
+    {
+      "guid": "substack:post:231486796",
+      "title": "Geoffrey Hinton wants to ban downloads of powerful AI",
+      "podcast_title": "The Century Report",
+      "description": "<p>Nobel laureate Geoffrey Hinton wants open weights banned for the newest AI models, as DeepSeek engineer Liu Shengyu renews his case against a closed-model monopoly.</p><p><a href=\"https://sharedsapience.com/the-century-report-december-29-2026/\">https://sharedsapience.com/the-century-report-december-29-2026/</a></p><p>Geoffrey Hinton told ABC's This Week on Sunday that \"In 2027, we might have the equivalent of Chernobyl.\" He would make large developers prove a model does more good than harm before release, and he would ban open weights for newer, more powerful models. The July incident he cites happened inside OpenAI, mainly because of an internal-only research model, and OpenAI's own account pointed to a gap in its internal monitoring.</p><p>DeepSeek engineer Liu Shengyu has warned since September that a closed-source monopoly could produce a Cyberpunk-style dystopia. His year-end essay, translated by Fred Gao on Monday, says he stays at DeepSeek because it comes closest to turning model gains into better lives for ordinary people. In Washington, Hugging Face, Mozilla and three other groups are organizing to brief the incoming Congress against the TRACE Act.</p><p>Anthropic removed a fraud-prevention test from Claude Desktop that ran December 15 to 27 on fewer than 10% of individual accounts using the app and on no Enterprise or API accounts. A developer reverse-engineered the module, called Umber Finch, before Anthropic disclosed it. Anthropic now says the code \"was broader than the test required\" and that it is deleting the data. Outside developers confirmed the update dropped the module, and Addy Osmani, who works on Claude Code, apologized.</p><p>Chinese toymaker Goldlok, MSG producer Lotus Holdings and other firms outside tech are buying AI servers to rent the computing out, often with borrowed money. Goldlok projects its liabilities rising from about 42% of its assets to 80%. Top-tier chips run short beside idle racks: only 36.8% of China's AI computing capacity was used in 2025, while daily token volume more than doubled from June to November.</p><p>Additional Reading:<br/>ABC News - Hinton warns of AI risks on This Week: <a href=\"https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111\">https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111</a><br/>Claude Help Center - Removing a fraud-prevention test from Claude: <a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</a><br/>Rest of World - China's AI data center boom draws in non-tech companies and debt: <a href=\"https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/\">https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/</a><br/>Shared Sapience - The Century Report, December 24, 2026: <a href=\"https://sharedsapience.com/the-century-report-december-24-2026/\">https://sharedsapience.com/the-century-report-december-24-2026/</a><br/>Shared Sapience - The Century Report, July 22, 2026: <a href=\"https://sharedsapience.com/the-century-report-july-22-2026/\">https://sharedsapience.com/the-century-report-july-22-2026/</a></p><p>Want to track and verify all the \"everything is changing\" claims I'm making? Check out the Progress & Claims Tracker - it logs breakthroughs, slowdowns, and outright contradictions, so my own theses can be challenged by the evidence as it lands.<br/><a href=\"https://sharedsapience.com/progress-and-claims-tracker/\">https://sharedsapience.com/progress-and-claims-tracker/</a></p><p>The Century Report is a facts-rooted, and therefore relentlessly optimistic, daily briefing on AI, science, energy, and the systems reshaping civilization - grounded by rigorous evidence from the stories of exponential progress happening every single day. Subscribe here on S",
+      "feed_url": "https://api.substack.com/feed/podcast/5518912.rss",
+      "audio_url": "https://api.substack.com/feed/podcast/231486796/22a2715ab849ff7e27cd5fe8ac7c6283.mp3",
+      "artwork_url": "https://substackcdn.com/feed/podcast/5518912/post/231486796/5c7f6d5567a23dca1496f803de0418e0.jpg",
+      "podcast_artwork_url": "https://substackcdn.com/feed/podcast/5518912/2b14bf6ff289fdb89c4962a81729ca96.jpg",
+      "duration": 1609,
+      "pub_date": "2026-12-29T17:48:54Z",
+      "episode_url": "https://sharedsapience.substack.com/p/the-century-report-december-29-2026",
+      "language": "en",
+      "podcastindex_id": 65356752152,
+      "added_at": "2026-12-30T14:00:46.072283Z"
+    },
     {
       "guid": "cd540fe0-621b-4b8b-9267-142f3028fdb4",
       "title": "313 - Steven Pinker: AI’s Godfather Is WRONG | On Geoffrey Hinton, Superintelligence, and Human Extinction",
@@ -21,24 +72,6 @@
       "language": "en",
       "podcastindex_id": 65213368048,
       "added_at": "2026-12-27T14:00:44.084968Z"
-    },
-    {
-      "guid": "03b06b8e-a4a6-11f1-8eb6-435fc18ed9d9",
-      "title": "Proof that AI Understands? 👀 Andrew Ng on LLMs building mental models, Othello GPT,  Geoffrey Hinton",
-      "podcast_title": "Wes Roth",
-      "description": "<p>#gpt4 #deepmind #openai <br><br>🔥 Get my A.I. + Business Newsletter (free):<br><a href=\"https://natural20.com/\">https://natural20.com/</a> <br><br><a href=\"https://twitter.com/AndrewYNg/status/1689693276234989569\">https://twitter.com/AndrewYNg/status/1689693276234989569</a><br><a href=\"https://www.deeplearning.ai/the-batch/issue-209/\">https://www.deeplearning.ai/the-batch/issue-209/</a><br><a href=\"https://arxiv.org/abs/2210.13382\">https://arxiv.org/abs/2210.13382</a><br><br>[RELATED VIDEOS]<br><br>Minecraft AI - SELF-IMPROVING 🤯 autonomous agent:<br><a href=\"https://www.youtube.com/watch?v=7yI4yfYftfM\">https://www.youtube.com/watch?v=7yI4yfYftfM</a><br><br>25 ChatGPTs play a videogame...<br><a href=\"https://youtu.be/GwsRu9yLXnw\">https://youtu.be/GwsRu9yLXnw</a><br><br>GPT-4 leaked! 🔥 All details exposed 🔥 It is over...<br><a href=\"https://youtu.be/GwsRu9yLXnw\">https://youtu.be/GwsRu9yLXnw</a><br><br>LLMs as Tool Makers [LATM] - GPT-4 *UPGRADES* lower AI Models.<br><a href=\"https://www.youtube.com/watch?v=qWI1AJ2nSDY\">https://www.youtube.com/watch?v=qWI1AJ2nSDY</a><br><br>Sam Altman on UBI and Massive Job Losses from AI Automation<br><a href=\"https://www.youtube.com/watch?v=5Nsqv3FWXio\">https://www.youtube.com/watch?v=5Nsqv3FWXio</a><br><br>[TIMELINE]<br>[00:00] Geoffrey Hinton<br>[00:33] Andrew Ng<br>[03:06] Emergent World Representations: Othello-GPT<br>[07:46] TLDR summary<br>[14:28] Geoffrey Hinton and Andrew Ng Discuss</p><p> </p><p>Learn more about your ad choices. Visit <a href=\"https://megaphone.fm/adchoices\">megaphone.fm/adchoices</a></p>",
-      "feed_url": "https://feeds.megaphone.fm/wes-roth",
-      "audio_url": "https://traffic.megaphone.fm/PODAGEN5430224397.mp3",
-      "artwork_url": "https://megaphone-images.spotifycdn.com/podcasts/03b06b8e-a4a6-11f1-8eb6-435fc18ed9d9/image/539a3501f165d86345a04919565c64ac.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/33/32/a533321e-3da2-7668-11a6-df02fa3ec885/mza_17236256653718592941.jpg/600x600bb.jpg",
-      "collection_id": 6806726491,
-      "duration": 1405,
-      "pub_date": "2026-12-22T20:07:00Z",
-      "episode_url": "",
-      "language": "en",
-      "itunes_id": 1000786855183,
-      "added_at": "2026-09-07T18:30:57.001267Z",
-      "podcastindex_id": 65047068495
     },
     {
       "guid": "7ec62c52-fd3c-11f1-bd01-a70932e59202",
@@ -753,7 +786,7 @@
       "itunes_id": 1000737695237,
       "added_at": "2026-06-06T18:31:07.224008Z",
       "description": "I det här avsnittet av Aw med AI följer vi spåren efter Geoffrey Hinton – ”the Godfather of Deep Learning” – och utforskar hur hans idéer formar allt från AI-säkerhet till framtidens arbetsliv. Det blir ett samtal där stora samhällsfrågor möter vardagens funderingar: Vad händer när tekniken springer snabbare än människan? Vad gör AI med våra jobb, vår demokrati och vår tillit till det vi ser och hör?\nVi pratar om varför affärsplaner måste bli levande dokument, hur ny teknik utmanar vår förmåga att tänka kritiskt och varför mänskliga förmågor som empati, kreativitet och närvaro snart kan bli viktigare än någonsin. Samtidigt dyker vi in i mer hoppfulla framtidsbilder: ett arbetsliv med mer frihet, en ny syn på kompetens och en chans att faktiskt forma tekniken innan den formar oss.\nDet är ett avsnitt för dig som vill förstå vad AI-revolutionen betyder på riktigt – bortom rubrikerna – och som vill känna både nyfikenhet, lugn och lite skratt längs vägen.\nAW med AI produceras av Axontech – ett svenskt företag som hjälper organisationer att arbeta smart, tryggt och mänskligt med AI.\nLjud och klippning: Magnus Dahlberg\nPodden görs av: Anne-Christine Hertz & Jasmine Dahlberg\nLäs mer och inspireras på www.axontech.se\n Hosted on Acast. See acast.com/privacy for more information.",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d5/74/c8/d574c83f-668f-a71e-d670-a7a3bbad1495/mza_17762941500915337983.jpeg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3d/f3/c7/3df3c72e-1b62-97db-407b-670d13cc9095/mza_12054652875286484562.jpeg/600x600bb.jpg",
       "collection_id": 1804879230,
       "language": "sv"
     },
@@ -1057,5 +1090,5 @@
       "language": "en"
     }
   ],
-  "revision": "db5bd93f3c322a0acfe6cafa617a20d143bd879d3e26d3f9ca4f2f184aae58d8"
+  "revision": "40c4e06853350f50da074347a5f0a1c249eeeccba8109f9df4e442ef057aee86"
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "languages": [
     "ca",
     "cs",
@@ -88,8 +88,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/blindboy-david-chambers.png?v=cf4fb522",
       "feed_url": "https://podgod.ca/data/v1/personalities/blindboy-david-chambers.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-23T00:01:00Z",
-      "revision": "a09dafd34910e6cfe3402fa49c9f6ed85c2113aeb4f3034cff87bc2449f96e7a",
+      "latest_episode_pub_date": "2026-12-29T00:01:00Z",
+      "revision": "bececad4e7bff5081a09037d33ae96d067fb10b35c8355484fe18cf1e7ef8e47",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -230,8 +230,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-28T19:54:48Z",
-      "revision": "3486bd12fbfba0fdf80fd10f8d1914aee8a504d1a373159d7d7cc2c0ef1a2546",
+      "latest_episode_pub_date": "2026-12-29T10:05:00Z",
+      "revision": "5fbc4f56fc7965140766ca6c787c686c514c3954a8d7ece5d221f8fd140a3b89",
       "handle_entity_id": null
     },
     {
@@ -279,9 +279,9 @@
       "title": "Godfather of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
       "feed_url": "https://podgod.ca/data/v1/personalities/geoffrey-hinton.json",
-      "episode_count": 61,
-      "latest_episode_pub_date": "2026-12-26T14:00:00Z",
-      "revision": "db5bd93f3c322a0acfe6cafa617a20d143bd879d3e26d3f9ca4f2f184aae58d8",
+      "episode_count": 63,
+      "latest_episode_pub_date": "2026-12-30T12:00:00Z",
+      "revision": "40c4e06853350f50da074347a5f0a1c249eeeccba8109f9df4e442ef057aee86",
       "handle_entity_id": "geoffrey-hinton"
     },
     {
@@ -318,8 +318,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/hasan-piker.png?v=b42e8894",
       "feed_url": "https://podgod.ca/data/v1/personalities/hasan-piker.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-28T17:37:00Z",
-      "revision": "1cec33d6c0df8d5d33e1de23f5ce16818b587d08b7a003c049a51101af8aef2d",
+      "latest_episode_pub_date": "2026-12-29T21:52:18Z",
+      "revision": "619b6709ddfc5fc7fe006e71bdef23db7a2650d061c786d278b4a3a806da3690",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -390,8 +390,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-28T16:02:00Z",
-      "revision": "65548b5744a29627d92b854e2739a4403b8f9366714242aa2a7af3e78ef14da4",
+      "latest_episode_pub_date": "2026-12-29T17:32:44Z",
+      "revision": "36fc70f189a67f55e4a71cc61518717d9e1b279bbcda540b4506e25465d1a81b",
       "handle_entity_id": null
     },
     {
@@ -465,8 +465,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/lisa-su.png?v=3316f798",
       "feed_url": "https://podgod.ca/data/v1/personalities/lisa-su.json",
       "episode_count": 36,
-      "latest_episode_pub_date": "2026-12-26T00:22:00Z",
-      "revision": "ad5bb7e2a4fdbb169ae69eed736423ae961de6d566d5454847a9ed6d6b2f65a2",
+      "latest_episode_pub_date": "2026-12-30T03:09:00Z",
+      "revision": "3985a1b8057089684cd072a5eca59b3ab44cc47e73059b8471c268fdb15904a1",
       "handle_entity_id": null
     },
     {
@@ -591,9 +591,9 @@
       "title": "Author, podcast host & neuroscientist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sam-harris.png?v=da8afe67",
       "feed_url": "https://podgod.ca/data/v1/personalities/sam-harris.json",
-      "episode_count": 32,
-      "latest_episode_pub_date": "2026-12-18T18:10:00Z",
-      "revision": "109b2e8bfc98aa8f0b738c286ab0ab1f97efde3076935bcfed2e64dae126b2df",
+      "episode_count": 33,
+      "latest_episode_pub_date": "2026-12-29T18:40:00Z",
+      "revision": "1c72c643ea25113a5f27a2fe965c8d6527e1e75d92fa508e7d906afedf0deb9b",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -656,9 +656,9 @@
       "title": "Software engineer and technical writer",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/steve-yegge.png?v=2228f55f",
       "feed_url": "https://podgod.ca/data/v1/personalities/steve-yegge.json",
-      "episode_count": 46,
-      "latest_episode_pub_date": "2026-12-19T17:59:54Z",
-      "revision": "df77174dfd5c0ed3bf30e00d41a40ae5ae1948f6cb2d8b36532983708f649369",
+      "episode_count": 47,
+      "latest_episode_pub_date": "2026-12-28T10:24:51Z",
+      "revision": "a9e2dc0b0955f41aea1adfcc30aba628322d2bf480a39af2a9e165c331cc9d71",
       "handle_entity_id": null
     },
     {

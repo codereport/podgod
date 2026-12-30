@@ -4,8 +4,25 @@
   "name": "Jensen Huang",
   "title": "NVIDIA CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "episodes": [
+    {
+      "guid": "mediehub-6b33ee33949c8ad8c4f6eb23",
+      "title": "Audun Wickstrand Iversen: Jensen Huangs fall, Tiger Woods-parallellen - og løsningen for demens",
+      "podcast_title": "Intervjuet",
+      "description": "DNB-forvalter Audun Wickstrand Iversen om Jensen Huangs fall og comeback, og parallellen til Tiger Woods.",
+      "feed_url": "https://podcast.mediehub.stream/feeds/ugsixXcbDW/feed.xml",
+      "audio_url": "https://podcast.mediehub.stream/episodes/hTG5Viks30/episode-qfq2vAKA.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/43/4a/44/434a4410-4398-fe5a-0d2c-bcaa723627bd/mza_12212329167160922905.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/81/27/698127e5-a070-8e26-84c8-9dd896b8a4fc/mza_3548016286629240755.jpg/600x600bb.jpg",
+      "collection_id": 6799926097,
+      "duration": 3097,
+      "pub_date": "2026-12-29T17:32:44Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/audun-wickstrand-iversen-jensen-huangs-fall-tiger-woods/id6799926097?i=1000809991365&uo=4",
+      "language": "da",
+      "itunes_id": 1000809991365,
+      "added_at": "2026-12-30T14:00:46.072283Z"
+    },
     {
       "guid": "795efeba-02d7-11f2-ba33-5fd6282e065b",
       "title": "Best of the Daily Blast: Angry Trump Erupts as Dem Senator Gets Jensen Huang to Admit Bombshell (December 6, 2026)",
@@ -1685,24 +1702,7 @@
       "language": "en",
       "itunes_id": 1000804883001,
       "added_at": "2026-12-01T14:00:47.925339Z"
-    },
-    {
-      "guid": "8cacd3fe-eccd-11f1-87b3-c389906f4a42",
-      "title": "Jensen Huang & Nvidia, China, Trump, Vance, Congress - Monday, November 30",
-      "podcast_title": "The Huddle",
-      "description": "Every morning veteran journalist Rachael Bade, democratic strategist Dan Turrentine and former Trump press secretary Sean Spicer bring you inside the political headlines and ahead of tomorrow’s.\n\n\n\nNvidia, China, Trump, Vance, Congress - 10:00\n\nGOP Congress’ Last Gasp - 32:05\n\nMAGA Post-Trump - 39:30\n\nDNC & 2028 - 47:15\n\nEurope Turning Right? - 52:05\n\nViewer Questions - 53:00\n\n\n\nHead to https://cozyearth.com and use my code HUDDLE for an exclusive 20% off on home and sleepwear!\n\n\n\nAdditional $5 off at https://auraframes.com/pdp/HUDDLE. Promo Code HUDDLE\n\n\n\nFor a limited time, try OneSkin with 15% off using code HUDDLE at ] oneskin.co/HUDDLE\n\n\n\nVisit TAKELEAN.com and enter THEHUDDLE for your discount\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/GEMINIMEDIA9431945563",
-      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/mgln.ai/e/796/prfx.byspotify.com/e/traffic.megaphone.fm/GEMINIMEDIA4804010731.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/db/e0/f7/dbe0f768-ca2d-f3be-e50d-81b421e3cc80/mza_11042192982562684047.jpeg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/db/11/43/db11436a-f699-a6cf-1fa7-eaeb70cc7b35/mza_398840347625766500.jpeg/600x600bb.jpg",
-      "collection_id": 1863765428,
-      "duration": 3740,
-      "pub_date": "2026-11-30T14:51:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/jensen-huang-nvidia-china-trump-vance-congress-monday/id1863765428?i=1000804872786&uo=4",
-      "language": "en",
-      "itunes_id": 1000804872786,
-      "added_at": "2026-12-01T14:00:47.925339Z"
     }
   ],
-  "revision": "65548b5744a29627d92b854e2739a4403b8f9366714242aa2a7af3e78ef14da4"
+  "revision": "36fc70f189a67f55e4a71cc61518717d9e1b279bbcda540b4506e25465d1a81b"
 }
