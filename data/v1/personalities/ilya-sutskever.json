@@ -4,8 +4,42 @@
   "name": "Ilya Sutskever",
   "title": "AI researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "episodes": [
+    {
+      "guid": "6e482c18-a8e6-11f1-814f-ab32b9b784dc",
+      "title": "Sam Altman fired | Ilya Sutskever staged a hostile takeover? Here are the details...",
+      "podcast_title": "Wes Roth",
+      "description": "Get on my daily AI newsletter 🔥https://natural20.beehiiv.com/subscribe[News, Research and Tutorials on AI]See more at:https://natural20.com/My AI Playlist:https://www.youtube.com/playlist?list=PLb1th0f6y4XROkUAwkYhcHb7OY9yoGGZH\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/wes-roth",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN5463479187.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/11/e8/85/11e8856e-c260-7dfa-117a-9774d190c5d8/mza_11265245446150491228.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/33/32/a533321e-3da2-7668-11a6-df02fa3ec885/mza_17236256653718592941.jpg/600x600bb.jpg",
+      "collection_id": 6806726491,
+      "duration": 720,
+      "pub_date": "2026-12-30T22:44:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/sam-altman-fired-ilya-sutskever-staged-a-hostile/id6806726491?i=1000790882436&uo=4",
+      "language": "en",
+      "itunes_id": 1000790882436,
+      "added_at": "2026-09-21T18:59:34.576823Z"
+    },
+    {
+      "guid": "89b9971a-a95f-11f1-bcd0-bf242f31bc66",
+      "title": "BREAKING: OpenAI Reveals the TRUTH About Elon Musk's Lawsuit | Sam Altman, Ilya Sutskever and more.",
+      "podcast_title": "Wes Roth",
+      "description": "Learn AI With Me:https://www.skool.com/natural20/aboutJoin my community and classroom to learn AI and get ready for the new world.#openai #ai #llm LINKS:https://openai.com/blog/openai-elon-muskhttp://slatestarcodex.com/2015/12/17/should-ai-be-open/BUSINESS, MEDIA & SPONSORSHIPS:Wes Roth Business @ Gmail . comwesrothbusiness@gmail.com\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/wes-roth",
+      "audio_url": "https://traffic.megaphone.fm/PODAGEN3679320722.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/dc/b3/26/dcb326bd-a7e4-e781-0052-14b5b02107d4/mza_14585283376893206590.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/33/32/a533321e-3da2-7668-11a6-df02fa3ec885/mza_17236256653718592941.jpg/600x600bb.jpg",
+      "collection_id": 6806726491,
+      "duration": 1666,
+      "pub_date": "2026-12-30T08:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/breaking-openai-reveals-the-truth-about-elon-musks/id6806726491?i=1000800837683&uo=4",
+      "language": "en",
+      "itunes_id": 1000800837683,
+      "added_at": "2026-11-17T14:00:42.293066Z"
+    },
     {
       "guid": "e3adbcd2-d3a4-11f1-b2b0-1b3654056500",
       "title": "Ilya Sutskever: The Genius Behind OpenAI",
@@ -73,40 +107,6 @@
       "language": "en",
       "itunes_id": 1000786825169,
       "added_at": "2026-09-09T17:27:04.878434Z"
-    },
-    {
-      "guid": "6e482c18-a8e6-11f1-814f-ab32b9b784dc",
-      "title": "Sam Altman fired | Ilya Sutskever staged a hostile takeover? Here are the details...",
-      "podcast_title": "Wes Roth",
-      "description": "Get on my daily AI newsletter 🔥https://natural20.beehiiv.com/subscribe[News, Research and Tutorials on AI]See more at:https://natural20.com/My AI Playlist:https://www.youtube.com/playlist?list=PLb1th0f6y4XROkUAwkYhcHb7OY9yoGGZH\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/wes-roth",
-      "audio_url": "https://traffic.megaphone.fm/PODAGEN5463479187.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/11/e8/85/11e8856e-c260-7dfa-117a-9774d190c5d8/mza_11265245446150491228.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/33/32/a533321e-3da2-7668-11a6-df02fa3ec885/mza_17236256653718592941.jpg/600x600bb.jpg",
-      "collection_id": 6806726491,
-      "duration": 720,
-      "pub_date": "2026-12-23T21:37:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/sam-altman-fired-ilya-sutskever-staged-a-hostile/id6806726491?i=1000790882436&uo=4",
-      "language": "en",
-      "itunes_id": 1000790882436,
-      "added_at": "2026-09-21T18:59:34.576823Z"
-    },
-    {
-      "guid": "89b9971a-a95f-11f1-bcd0-bf242f31bc66",
-      "title": "BREAKING: OpenAI Reveals the TRUTH About Elon Musk's Lawsuit | Sam Altman, Ilya Sutskever and more.",
-      "podcast_title": "Wes Roth",
-      "description": "Learn AI With Me:https://www.skool.com/natural20/aboutJoin my community and classroom to learn AI and get ready for the new world.#openai #ai #llm LINKS:https://openai.com/blog/openai-elon-muskhttp://slatestarcodex.com/2015/12/17/should-ai-be-open/BUSINESS, MEDIA & SPONSORSHIPS:Wes Roth Business @ Gmail . comwesrothbusiness@gmail.com\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
-      "feed_url": "https://feeds.megaphone.fm/wes-roth",
-      "audio_url": "https://traffic.megaphone.fm/PODAGEN3679320722.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/dc/b3/26/dcb326bd-a7e4-e781-0052-14b5b02107d4/mza_14585283376893206590.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a5/33/32/a533321e-3da2-7668-11a6-df02fa3ec885/mza_17236256653718592941.jpg/600x600bb.jpg",
-      "collection_id": 6806726491,
-      "duration": 1666,
-      "pub_date": "2026-12-21T08:00:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/breaking-openai-reveals-the-truth-about-elon-musks/id6806726491?i=1000800837683&uo=4",
-      "language": "en",
-      "itunes_id": 1000800837683,
-      "added_at": "2026-11-17T14:00:42.293066Z"
     },
     {
       "guid": "890cb004-fcc0-11f1-b660-57fe57756ad7",
@@ -755,5 +755,5 @@
       "language": "en"
     }
   ],
-  "revision": "829fcb42fdf93077eea5d7b59e8281ebe09d9021cbf59918c6376192f59cf9dc"
+  "revision": "72699ce6b2e4a27541d75f2492c6a3bf6fbb21fce550e35053a8831b6c6a9863"
 }

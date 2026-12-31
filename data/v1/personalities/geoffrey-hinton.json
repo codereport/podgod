@@ -4,24 +4,25 @@
   "name": "Geoffrey Hinton",
   "title": "Godfather of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/geoffrey-hinton.png?v=3e7357f6",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "episodes": [
     {
       "guid": "6cca8dad-a73d-4cdb-bd02-16088f7351ae",
       "title": "Geoffrey Hinton, Magnus Carlsen, plus Unmasking Elon & Jensen",
       "podcast_title": "The AmberMac Show",
-      "description": "2026 brought us an incredible lineup of guests who helped us make sense of this moment in tech and where AI is taking us. In this special best-of episode, we start with one of the interviews we were most excited about: Geoffrey Hinton, the Godfather of AI. You’ll also hear from Magnus Carlsen, widely considered the greatest chess player of all time; legendary filmmaker Alex Gibney on his Elon Musk documentary; and New York Times tech reporter Ryan Mac on the ongoing Jensen Huang saga. These interviews have been edited for time, but you can find the full versions on YouTube.com/AmberMac or wherever you get your podcasts\nCheck out our guest on social…\nGeoffrey Hinton - University of Toronto Professor & 2024 Nobel Prize (Physics)Magnus Carlsen - Chess GrandmasterAlex Gibney - Director of the MUSK DocumentaryRyan Mac - Tech Reporter at The New York Times\nBe sure to follow our hosts...\nAmber Mac: Bluesky | X/TwitterJeff MacArthur: Bluesky | X/Twitter",
+      "description": "<p>2026 brought us an incredible lineup of guests who helped us make sense of this moment in tech and where AI is taking us. In this special best-of episode, we start with one of the interviews we were most excited about: Geoffrey Hinton, the Godfather of AI. You’ll also hear from Magnus Carlsen, widely considered the greatest chess player of all time; legendary filmmaker Alex Gibney on his Elon Musk documentary; and New York Times tech reporter Ryan Mac on the ongoing Jensen Huang saga. These interviews have been edited for time, but you can find the full versions on <a href=\"http://YouTube.com/AmberMac\" rel=\"noopener noreferrer\" target=\"_blank\">YouTube.com/AmberMac</a> or wherever you get your podcasts</p><p>Check out our guest on social…</p><ul><li>Geoffrey Hinton - University of Toronto Professor & 2024 Nobel Prize (Physics)</li><li>Magnus Carlsen - Chess Grandmaster</li><li>Alex Gibney - Director of the MUSK Documentary</li><li>Ryan Mac - Tech Reporter at The New York Times</li></ul><br/><p>Be sure to follow our hosts...</p><ul><li><strong>Amber Mac</strong>: <a href=\"https://bsky.app/profile/ambermac.bsky.social\" rel=\"noopener noreferrer\" target=\"_blank\">Bluesky</a> | <a href=\"https://x.com/ambermac\" rel=\"noopener noreferrer\" target=\"_blank\">X/Twitter</a></li><li><strong>Jeff MacArthur</strong>: <a href=\"https://bsky.app/profile/jeffmacarthur.bsky.social\" rel=\"noopener noreferrer\" target=\"_blank\">Bluesky</a> | <a href=\"https://x.com/jeffmacarthur\" rel=\"noopener noreferrer\" target=\"_blank\">X/Twitter</a></li></ul><br/>",
       "feed_url": "https://feeds.captivate.fm/theambermacshow/",
       "audio_url": "https://episodes.captivate.fm/episode/6cca8dad-a73d-4cdb-bd02-16088f7351ae.mp3",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/ef/77/8cef775c-a283-0699-3042-620c568c2a6d/mza_692959215678661594.jpg/600x600bb.jpg",
+      "artwork_url": "https://artwork.captivate.fm/16ebb6a7-04d6-4a3a-ab5a-bfaa52a200b4/AMS-EP-98-Episode-Cover.jpg",
       "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e7/9a/f0/e79af011-5f37-3d02-c4ae-6fbb319b073f/mza_14513201283583304081.jpg/600x600bb.jpg",
       "collection_id": 1795992710,
       "duration": 3129,
       "pub_date": "2026-12-30T12:00:00Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/geoffrey-hinton-magnus-carlsen-plus-unmasking-elon-jensen/id1795992710?i=1000810111642&uo=4",
+      "episode_url": "https://www.ambermac.com/ams/098-geoffrey-hinton-magnus-carlsen-unmasking-elon-jensen",
       "language": "en",
       "itunes_id": 1000810111642,
-      "added_at": "2026-12-30T14:00:46.072283Z"
+      "added_at": "2026-12-30T14:00:46.072283Z",
+      "podcastindex_id": 65384560692
     },
     {
       "guid": "03b06b8e-a4a6-11f1-8eb6-435fc18ed9d9",
@@ -1090,5 +1091,5 @@
       "language": "en"
     }
   ],
-  "revision": "40c4e06853350f50da074347a5f0a1c249eeeccba8109f9df4e442ef057aee86"
+  "revision": "a6dab1fe7eed768f0dbc70f8772eb03d3d55571a042b48301f3e6a342c51f72c"
 }

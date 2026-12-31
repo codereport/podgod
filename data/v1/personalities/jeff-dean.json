@@ -4,8 +4,25 @@
   "name": "Jeff Dean",
   "title": "Google senior fellow and researcher",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/jeff-dean.png?v=35e65948",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "episodes": [
+    {
+      "guid": "30afe99c-e8db-11f1-809d-ff0ac0ab3109",
+      "title": "(BNS) Startup Bios: Jeff Dean's Discovery Loop + Supertake",
+      "podcast_title": "Tech Brew Ride Home",
+      "description": "Two episodes of Startup Bios, my podcast about the newest startups coming out of stealth and raising new rounds.\n\nDiscovery Loop: Jeff Dean, Google's former chief scientist, and three other big names from Google's AI world just closed a $1.2 billion seed round, co-led by Radical Ventures and Khosla Ventures, to build AI systems that design, run and learn from experiments on their own.\n\nSupertake: Incubated inside Union Square Ventures by Anchor co-founder Mike Mignano, it just raised a $20 million seed led by Adjacent to let you type an opinion about the world in plain English and have AI agents turn it into a real portfolio.\n\nSearch \"Startup Bios\" in your podcast app and subscribe, or go to https://startupbios.tech\nLearn more about your ad choices. Visit megaphone.fm/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/ridehome",
+      "audio_url": "https://tracking.swap.fm/track/bHsDpvy53mYwJpnc1UL5/traffic.megaphone.fm/MOBI7222989743.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fe/7e/3b/fe7e3bc0-bdde-6fb6-f811-55e4d06e8085/mza_333854194254290518.jpeg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fe/7e/3b/fe7e3bc0-bdde-6fb6-f811-55e4d06e8085/mza_333854194254290518.jpeg/600x600bb.jpg",
+      "collection_id": 1355212895,
+      "duration": 1712,
+      "pub_date": "2026-12-30T13:55:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/bns-startup-bios-jeff-deans-discovery-loop-supertake/id1355212895?i=1000810123622&uo=4",
+      "language": "en",
+      "itunes_id": 1000810123622,
+      "added_at": "2026-12-31T14:00:41.115841Z"
+    },
     {
       "guid": "cb45c9a7-bfc5-42dc-b288-ab826797abe0",
       "title": "Jeff Dean: la LEYENDA que Google no pudo retener",
@@ -534,5 +551,5 @@
       "added_at": "2026-08-14T17:11:57.250464Z"
     }
   ],
-  "revision": "2670dd3342c1e893b85683a80fadb6925ba6fb9cc141757ab6bd94bb7bcdde51"
+  "revision": "8f4a4718c2c571339a297a79783236180082fe22622cb484b605d671bb934701"
 }

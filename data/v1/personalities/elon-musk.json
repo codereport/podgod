@@ -4,8 +4,25 @@
   "name": "Elon Musk",
   "title": "Tesla & SpaceX CEO",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "episodes": [
+    {
+      "guid": "2477e339-1a77-4c02-bcc7-b52200f9b867",
+      "title": "From TechStuff | Elon Musk’s 18th Century Twin",
+      "podcast_title": "Business History",
+      "description": "We’re taking a break today to share an episode of TechStuff.\n What happens when a corporation becomes more powerful than a nation? Historian William Dalrymple recounts the centuries-long history of the infamous East India Company.\n In this episode, host Oz Woloshyn and William Dalrymple discuss how the company exerted control over both India and Britain, and how today’s Big Tech companies mimic its scope and power. William Dalrymple introduces us to Elon Musk’s 18th-century twin...And we look at how the East India Company was finally brought to heel, and whether anyone could do it again.\n If you like this episode, check out TechStuff, available wherever you get your podcasts.\nSee omnystudio.com/listener for privacy information.",
+      "feed_url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/7f3d9150-a284-4eb5-afdd-b36b012c131c/d0eda9ea-f1f7-4dbc-aeac-b36b012c1726/podcast.rss",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/pdrl.fm/d5d38c/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/7f3d9150-a284-4eb5-afdd-b36b012c131c/2477e339-1a77-4c02-bcc7-b52200f9b867/audio.mp3?utm_source=Podcast&in_playlist=d0eda9ea-f1f7-4dbc-aeac-b36b012c1726",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/37/62/47/376247d4-324e-dcf4-d571-dbefc96f38f0/mza_9985238605328089574.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8b/0c/0b/8b0c0bb3-5b57-366b-3677-625dd3c93bd1/mza_1914514773498119432.jpg/600x600bb.jpg",
+      "collection_id": 1844409167,
+      "duration": 1810,
+      "pub_date": "2026-12-30T08:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/from-techstuff-elon-musks-18th-century-twin/id1844409167?i=1000810083290&uo=4",
+      "language": "en",
+      "itunes_id": 1000810083290,
+      "added_at": "2026-12-31T14:00:41.115841Z"
+    },
     {
       "guid": "6f43ff30-e53e-4651-819e-dbfe6c8f8c4e",
       "title": "The One Morning Habit Top Performers Share: William Vanderbloemen on Getting Up Before Anyone Needs You, the Diagnosis That Tested His Routine, and Elon Musk's First Hour",
@@ -1684,24 +1701,7 @@
       "language": "en",
       "itunes_id": 1000798662094,
       "added_at": "2026-10-29T19:21:27.841853Z"
-    },
-    {
-      "guid": "0c306cbb-1514-47af-8c32-95caf2921630",
-      "title": "Elon Musk’s record spending on the midterms, and the impact it could have now and after Election Day.",
-      "podcast_title": "Money, Power, Politics with Stephanie Ruhle",
-      "description": "Wednesday, October 28th, 9am: With less than a week until Election Day, President Trump and others are already sowing doubt about the outcome of the election, and how Democrats are preparing to fight back. Then, a closer look at the massive amount of money poured into the midterms by Elon Musk, and the impact it could have after Election Day. Plus, Stephanie sits down with faith leaders to discuss what the MAGA movement may be getting wrong about Christianity. Dave Weigel, Luke Broadwater, Mychael Schnell, Teddy Schleifer, Noga Tarnopolsky, Rev. John Pavlovitz, Rev. Joel R. Simpson and Rev. Brandan Robertson join Money Power Politics this morning.\n\nSign up for MS NOW Premium on Apple Podcasts to listen to this show and other MS podcasts without ads.\n\n\n Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
-      "feed_url": "https://feeds.simplecast.com/tTpWCy3j",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2acd98cd-edf3-4249-b2f0-49ab365ac52a/episodes/55f2cf62-d07c-4294-9766-fe2c10a55c9c/audio/128/default.mp3?aid=rss_feed&awCollectionId=2acd98cd-edf3-4249-b2f0-49ab365ac52a&awEpisodeId=55f2cf62-d07c-4294-9766-fe2c10a55c9c&feed=tTpWCy3j",
-      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/1a/59/801a591f-9a3d-d85a-0fee-1fce5a8d1cc1/mza_12823101101279385920.jpg/600x600bb.jpg",
-      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/1a/59/801a591f-9a3d-d85a-0fee-1fce5a8d1cc1/mza_12823101101279385920.jpg/600x600bb.jpg",
-      "collection_id": 1896895803,
-      "duration": 2458,
-      "pub_date": "2026-10-29T02:27:30Z",
-      "episode_url": "https://podcasts.apple.com/us/podcast/elon-musks-record-spending-on-the-midterms-and-the/id1896895803?i=1000798629843&uo=4",
-      "language": "en",
-      "itunes_id": 1000798629843,
-      "added_at": "2026-10-29T19:21:27.841853Z"
     }
   ],
-  "revision": "5fbc4f56fc7965140766ca6c787c686c514c3954a8d7ece5d221f8fd140a3b89"
+  "revision": "751faaba8c0459f00063c6cbc9311d5ed5d3ece9b57d5d1646f2613d05b1175f"
 }

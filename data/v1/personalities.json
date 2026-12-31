@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "languages": [
     "ca",
     "cs",
@@ -107,9 +107,9 @@
       "title": "Creator of Claude Code",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
-      "episode_count": 65,
-      "latest_episode_pub_date": "2026-12-28T08:05:00Z",
-      "revision": "d40abc9217e36ff1be18b2bd63375603fc9cd803ffee02cff5cdcc5211129808",
+      "episode_count": 69,
+      "latest_episode_pub_date": "2026-12-31T01:25:00Z",
+      "revision": "b111bf18d45c92ff39a2cb9ddb326235875f0326940111f01b9320ce10cfb06f",
       "handle_entity_id": null
     },
     {
@@ -230,8 +230,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-29T10:05:00Z",
-      "revision": "5fbc4f56fc7965140766ca6c787c686c514c3954a8d7ece5d221f8fd140a3b89",
+      "latest_episode_pub_date": "2026-12-30T08:00:00Z",
+      "revision": "751faaba8c0459f00063c6cbc9311d5ed5d3ece9b57d5d1646f2613d05b1175f",
       "handle_entity_id": null
     },
     {
@@ -281,7 +281,7 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/geoffrey-hinton.json",
       "episode_count": 63,
       "latest_episode_pub_date": "2026-12-30T12:00:00Z",
-      "revision": "40c4e06853350f50da074347a5f0a1c249eeeccba8109f9df4e442ef057aee86",
+      "revision": "a6dab1fe7eed768f0dbc70f8772eb03d3d55571a042b48301f3e6a342c51f72c",
       "handle_entity_id": "geoffrey-hinton"
     },
     {
@@ -351,8 +351,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ilya-sutskever.png?v=e0ede5d1",
       "feed_url": "https://podgod.ca/data/v1/personalities/ilya-sutskever.json",
       "episode_count": 44,
-      "latest_episode_pub_date": "2026-12-27T12:30:00Z",
-      "revision": "829fcb42fdf93077eea5d7b59e8281ebe09d9021cbf59918c6376192f59cf9dc",
+      "latest_episode_pub_date": "2026-12-30T22:44:00Z",
+      "revision": "72699ce6b2e4a27541d75f2492c6a3bf6fbb21fce550e35053a8831b6c6a9863",
       "handle_entity_id": null
     },
     {
@@ -374,9 +374,9 @@
       "title": "Google senior fellow and researcher",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jeff-dean.png?v=35e65948",
       "feed_url": "https://podgod.ca/data/v1/personalities/jeff-dean.json",
-      "episode_count": 31,
-      "latest_episode_pub_date": "2026-12-18T07:55:18Z",
-      "revision": "2670dd3342c1e893b85683a80fadb6925ba6fb9cc141757ab6bd94bb7bcdde51",
+      "episode_count": 32,
+      "latest_episode_pub_date": "2026-12-30T13:55:00Z",
+      "revision": "8f4a4718c2c571339a297a79783236180082fe22622cb484b605d671bb934701",
       "handle_entity_id": null
     },
     {
@@ -516,9 +516,9 @@
       "title": "Founder of Anduril & Oculus",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/palmer-luckey.png?v=6e2ac843",
       "feed_url": "https://podgod.ca/data/v1/personalities/palmer-luckey.json",
-      "episode_count": 67,
-      "latest_episode_pub_date": "2026-12-29T00:55:00Z",
-      "revision": "78abca8517e3e53e8c4e9d9667b6882e4b44dae28e760ec249607806f76f53d4",
+      "episode_count": 70,
+      "latest_episode_pub_date": "2026-12-30T21:49:43Z",
+      "revision": "8e5bac0ea4b72af150a738b1279c0672061e63c3dc83b411e4f5445b359bc495",
       "handle_entity_id": null
     },
     {
@@ -593,7 +593,7 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/sam-harris.json",
       "episode_count": 33,
       "latest_episode_pub_date": "2026-12-29T18:40:00Z",
-      "revision": "1c72c643ea25113a5f27a2fe965c8d6527e1e75d92fa508e7d906afedf0deb9b",
+      "revision": "8accbaf697b7d80dc0181e01aeb9a53f42333a888bef0369d0f1936617cf4856",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -638,8 +638,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/stavros-halkias.png?v=d54a01d9",
       "feed_url": "https://podgod.ca/data/v1/personalities/stavros-halkias.json",
       "episode_count": 250,
-      "latest_episode_pub_date": "2026-12-28T11:00:00Z",
-      "revision": "c0f3479cfe05e5114930d5d23d01c9e2ee00fd3745a004c8d830ef3ca735b32f",
+      "latest_episode_pub_date": "2026-12-31T11:00:00Z",
+      "revision": "ce388eef66ef4b3c9e949305087008a40503a0da376481b5a4856c9c9675bda8",
       "handle_entity_id": null,
       "nickname": "Stavvy",
       "hosted_podcasts": [

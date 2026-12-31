@@ -4,7 +4,7 @@
   "name": "Sam Harris",
   "title": "Author, podcast host & neuroscientist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/sam-harris.png?v=da8afe67",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "episodes": [
     {
       "guid": "d47f86e8-c675-4606-888f-12d4324015df",
@@ -20,7 +20,7 @@
       "episode_url": "https://wakingup.libsyn.com/510-intelligence-beyond-our-own",
       "language": "en",
       "hosted_podcast_id": "podcastindex-423291",
-      "added_at": "2026-12-30T14:00:46.072283Z"
+      "added_at": "2026-12-31T14:00:41.115841Z"
     },
     {
       "guid": "5c44bd32-df72-40d2-a259-08c7e3ffad98",
@@ -561,5 +561,5 @@
       "title": "Making Sense with Sam Harris"
     }
   ],
-  "revision": "1c72c643ea25113a5f27a2fe965c8d6527e1e75d92fa508e7d906afedf0deb9b"
+  "revision": "8accbaf697b7d80dc0181e01aeb9a53f42333a888bef0369d0f1936617cf4856"
 }
