@@ -4,8 +4,25 @@
   "name": "Ta-Nehisi Coates",
   "title": "Author and journalist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/ta-nehisi-coates.png?v=742d7d8d",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "episodes": [
+    {
+      "guid": "62ef6a86-fc68-11f1-a741-47f201df911d",
+      "title": "The Great Essays Course 10: Ta-Nehisi Coates, ‘The Case for Reparations’",
+      "podcast_title": "Past Present Future",
+      "description": "For the final episode from our repeated series on the great essays, David talks about Ta-Nehisi Coates’s ‘The Case for Reparations’, published in the Atlantic in 2014. Black American life has been marked by injustice from the beginning: this essay explores what can – and what can’t – be done to remedy it, from slavery to the housing market, from Mississippi to Chicago. Plus, what has this story got to do with the origins of the state of Israel?\n\nExplore the free online course that accompanies this series, with quizzes, further reading and topics for discussion and perhaps essay-writing of your own https://www.ppfideas.com/courses/great-political-essays\n\nYou can find out everything else you need to know about this podcast – who we are, what we do, plus our two other free online courses and full lists of all episodes including PPF+ bonus episodes – on our website https://www.ppfideas.com\n\nNext Time: Politics on Trial – The Special Court\nLearn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "feed_url": "https://feeds.megaphone.fm/ARML2708405200",
+      "audio_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/NSR3951305247.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5c/0a/2c/5c0a2ce4-4556-d050-e7eb-b514742d3e55/mza_11780572256070138816.jpeg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5c/0a/2c/5c0a2ce4-4556-d050-e7eb-b514742d3e55/mza_11780572256070138816.jpeg/600x600bb.jpg",
+      "collection_id": 1682047968,
+      "duration": 3388,
+      "pub_date": "2027-01-01T06:00:00Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/the-great-essays-course-10-ta-nehisi-coates-the-case/id1682047968?i=1000810389119&uo=4",
+      "language": "en",
+      "itunes_id": 1000810389119,
+      "added_at": "2027-01-01T14:00:39.102191Z"
+    },
     {
       "guid": "b1f0a470-d905-4b19-9ec7-76a96ec0e549",
       "title": "Best Of 2026: Reckoning With Harris' Silence On Gaza w/ Ta-Nehisi Coates",
@@ -375,5 +392,5 @@
       "added_at": "2026-08-07T20:05:28.441349Z"
     }
   ],
-  "revision": "cd058c13666323fd323540066b287bf66d589861984af40c757b3a55573bc395"
+  "revision": "d7bc8de4a89e7d5036705fefcbde7993888f24e7ea4c4674c1bea185bf48ce22"
 }

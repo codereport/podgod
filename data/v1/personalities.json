@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "languages": [
     "ca",
     "cs",
@@ -109,7 +109,7 @@
       "feed_url": "https://podgod.ca/data/v1/personalities/boris-cherny.json",
       "episode_count": 69,
       "latest_episode_pub_date": "2026-12-31T01:25:00Z",
-      "revision": "b111bf18d45c92ff39a2cb9ddb326235875f0326940111f01b9320ce10cfb06f",
+      "revision": "16efed61d16a86d34b3d02d3350bf3adf74e0db4df060e360651fab6f89c7902",
       "handle_entity_id": null
     },
     {
@@ -230,8 +230,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/elon-musk.png?v=c2b8389e",
       "feed_url": "https://podgod.ca/data/v1/personalities/elon-musk.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-30T08:00:00Z",
-      "revision": "751faaba8c0459f00063c6cbc9311d5ed5d3ece9b57d5d1646f2613d05b1175f",
+      "latest_episode_pub_date": "2026-12-31T15:27:06Z",
+      "revision": "eb046388370595227f31b085fc8d07f139a8232b058a041c401802d054ea478c",
       "handle_entity_id": null
     },
     {
@@ -264,9 +264,9 @@
       "title": "Godmother of AI",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/fei-fei-li.png?v=cff843d0",
       "feed_url": "https://podgod.ca/data/v1/personalities/fei-fei-li.json",
-      "episode_count": 38,
-      "latest_episode_pub_date": "2026-12-20T21:50:55Z",
-      "revision": "e83d4b3ecaef9d9e30b9aec3785c3ff690793b99656272cb98ea2967224bdb88",
+      "episode_count": 39,
+      "latest_episode_pub_date": "2027-01-01T12:30:13Z",
+      "revision": "2f0740cd6c2ab98453e9bfa0e51c338ebee23ca1fce9f44e81a2937e50534c19",
       "handle_entity_id": null
     },
     {
@@ -390,8 +390,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/jensen-huang.png?v=f147ac9a",
       "feed_url": "https://podgod.ca/data/v1/personalities/jensen-huang.json",
       "episode_count": 100,
-      "latest_episode_pub_date": "2026-12-29T17:32:44Z",
-      "revision": "36fc70f189a67f55e4a71cc61518717d9e1b279bbcda540b4506e25465d1a81b",
+      "latest_episode_pub_date": "2026-12-31T14:00:00Z",
+      "revision": "af9506b40c1138f727ad24ab4294bbe7756eb4b0348d9481d64bd4c89f4448a3",
       "handle_entity_id": null
     },
     {
@@ -591,9 +591,9 @@
       "title": "Author, podcast host & neuroscientist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/sam-harris.png?v=da8afe67",
       "feed_url": "https://podgod.ca/data/v1/personalities/sam-harris.json",
-      "episode_count": 33,
-      "latest_episode_pub_date": "2026-12-29T18:40:00Z",
-      "revision": "8accbaf697b7d80dc0181e01aeb9a53f42333a888bef0369d0f1936617cf4856",
+      "episode_count": 32,
+      "latest_episode_pub_date": "2026-12-18T18:10:00Z",
+      "revision": "109b2e8bfc98aa8f0b738c286ab0ab1f97efde3076935bcfed2e64dae126b2df",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {
@@ -623,9 +623,9 @@
       "title": "Software engineer and data journalist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
       "feed_url": "https://podgod.ca/data/v1/personalities/simon-willison.json",
-      "episode_count": 45,
-      "latest_episode_pub_date": "2026-12-18T12:00:00Z",
-      "revision": "fe9d0faa877717989b3beb2827b15c077b0975bb5aa101d24948c8ed411d81a4",
+      "episode_count": 46,
+      "latest_episode_pub_date": "2026-12-31T07:11:18Z",
+      "revision": "23589b295d017f487c34ce00f40f852fa83ef5ee81f619a797eaf6f929c5eeac",
       "handle_entity_id": null
     },
     {
@@ -680,9 +680,9 @@
       "title": "Author and journalist",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/ta-nehisi-coates.png?v=742d7d8d",
       "feed_url": "https://podgod.ca/data/v1/personalities/ta-nehisi-coates.json",
-      "episode_count": 22,
-      "latest_episode_pub_date": "2026-12-28T21:14:00Z",
-      "revision": "cd058c13666323fd323540066b287bf66d589861984af40c757b3a55573bc395",
+      "episode_count": 23,
+      "latest_episode_pub_date": "2027-01-01T06:00:00Z",
+      "revision": "d7bc8de4a89e7d5036705fefcbde7993888f24e7ea4c4674c1bea185bf48ce22",
       "handle_entity_id": null
     },
     {
@@ -693,8 +693,8 @@
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/yann-lecun.png?v=92327652",
       "feed_url": "https://podgod.ca/data/v1/personalities/yann-lecun.json",
       "episode_count": 76,
-      "latest_episode_pub_date": "2026-12-27T10:05:00Z",
-      "revision": "12b84cd83d2d299856109684de480a533570d33a5731b9aa91af932a4597b113",
+      "latest_episode_pub_date": "2027-01-01T04:19:00Z",
+      "revision": "69105156a76ee0d0c65589acd2648ab425a48ae581ea76bb029ecdb08b45ddb1",
       "handle_entity_id": null,
       "hosted_podcasts": [
         {

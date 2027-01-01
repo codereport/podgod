@@ -4,7 +4,7 @@
   "name": "Boris Cherny",
   "title": "Creator of Claude Code",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "episodes": [
     {
       "guid": "2efcc497-d278-4610-bfb0-546e7dee39e4",
@@ -12,7 +12,7 @@
       "podcast_title": "硅谷之声",
       "description": "<p>Lex Fridman对话Boris Cherny与Katelyn Lesse（下）：自动化之后，工作为什么反而更多</p><p>这是 Lex Fridman Podcast #507 的第 4 集，共 4 集，中文配音版，约 40 分钟。Lex Fridman 对话 Anthropic 的 Boris Cherny 和 Katelyn Lesse。Boris 负责 Claude Code，Katelyn 负责 Claude 平台工程。</p><p>开场，Boris 说自己一直想把重复的工程工作自动化，本以为这样就能空出时间，结果工作反而更多了。三人由此谈到，探索得越多，前面可做的事情也越多。他们也聊到模拟世界、科幻里的意义，以及如果一切都没有约束，生活会不会反而失去意义。</p><p>接着，话题转到那些担心自己未来的软件工程师和数学家。Boris 建议先用上这些工具，弄清楚它们对自己意味着什么。他也说到，顶尖程序员在乎的往往是结果，而不是亲手写下的每一行代码。</p><p>中间一段解释模型和外围系统的关系。如果模型是马，外围系统就是马鞍：界面、权限、工具和记忆，都是人和模型交互的方式。他们讲到记忆最后落在简单的文本文件上，代码搜索也可以用 grep，而不是更复杂的向量检索。Katelyn 讲了团队在用户仍在使用 Claude 的时候，把系统迁到 Rust，以及以后甚至可能继续往更底层走。</p><p>后半段谈到代码的美感、安全和默认安全的系统设计。他们也讨论 Claude 不是人，即使将来出现更强的智能，也不该简单把它当成人。关于智能的本质，Boris 说这些系统不是被设计出来的，而是生长出来的。最后，Boris 用印刷机和抄写员作比：人人都能写软件之后，接下来的文艺复兴和工业革命会是什么，现在还说不清，但这正是他兴奋的地方。</p><p>章节</p><p>00:00 片头</p><p>00:25 开场：把工作自动化之后，事情反而更多</p><p>02:09 自动化越多，工作为什么也越多</p><p>04:03 没有约束，意义会不会流失</p><p>05:09 视频、游戏和人在其中的位置</p><p>06:49 工程师和数学家担心未来时，该怎么办</p><p>10:08 如果不再需要 Claude Code</p><p>11:19 模型和外围系统是什么关系</p><p>13:59 体验里的魔力，多少来自模型</p><p>15:54 记忆最后为什么落在文本文件上</p><p>18:57 底层该用什么编程语言</p><p>20:26 把系统迁到 Rust</p><p>25:20 Claude 写的代码，有没有美感</p><p>27:05 默认安全的系统设计</p><p>29:33 Claude 里面，是不是住着一个人</p><p>30:56 智能不是设计出来的，而是生长出来的</p><p>31:25 一千年后，什么给人希望</p><p>33:44 回到印刷机出现之前</p><p>36:24 人人都能写软件之后</p><p>39:04 结尾：科学与艺术</p><p>39:37 片尾</p><p>本集是 Lex Fridman Podcast #507 的第 4 集，共 4 集。</p><p>来源：Lex Fridman Podcast；主持人 Lex Fridman</p><p>嘉宾：Boris Cherny（Anthropic，Claude Code 负责人）、Katelyn Lesse（Anthropic，Claude Platform Engineering 负责人）</p><p>原标题：Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507</p><p>原片：https://www.youtube.com/watch?v=Ghu6Od2nCuA</p><p>本集为中文配音版，非官方译本，AI 配音，不是对谈者本人的中文录音。</p><p>本节目由「出发向未来」制作</p>",
       "feed_url": "https://podcast.droplink.cloud/guigu/feed.xml",
-      "audio_url": "https://audio.droplink.cloud/guigu/episodes/ep67-lex507-boris-katelyn-4-20261231T0925.mp3",
+      "audio_url": "https://audio.droplink.cloud/guigu/episodes/ep67-lex507-boris-katelyn-4-fixed-20270101T0445.mp3",
       "artwork_url": "https://audio.droplink.cloud/guigu/episodes/ep67-lex507-boris-katelyn-4-cover-20261231T0925.jpg",
       "podcast_artwork_url": "https://audio.droplink.cloud/guigu/cover-20261029T0940.jpg",
       "duration": 2384,
@@ -28,7 +28,7 @@
       "podcast_title": "硅谷之声",
       "description": "<p>Lex Fridman对话Boris Cherny与Katelyn Lesse（中下）：不会编程，还能成为工程师吗</p><p>这是 Lex Fridman Podcast #507 的第 3 集，共 4 集，中文配音版，约 37 分钟。Lex Fridman 对话 Anthropic 的 Boris Cherny 和 Katelyn Lesse。Boris 负责 Claude Code，Katelyn 负责 Claude 平台工程。</p><p>开场，Lex 问：从来没真正学过编程的人，能不能完成工程师的工作。Katelyn 说现在还没到那一步。网络和边缘系统仍需要真正理解系统、踩过各种边界情况的人。她认为，现在最优秀的工程师，价值越来越多地体现在能提出正确的问题，再借助 Claude 把事情做成。</p><p>随后三人谈到招聘。Anthropic 已经逐步取消编程面试，改看一个人能不能和模型一起解决问题。给年轻人的建议是，仍然值得理解比自己日常工作更低一层的基础，同时保持好奇心，并且能长时间专注在一件事上。</p><p>中间一段讨论竞争。Boris 讲到，Claude Code 起初坚持留在终端里，后来竞争对手做出桌面应用，用户也提出同样的需求，团队才补上桌面端。他们也谈到怎样判断一个模型好不好：预训练损失、内部评测、发布前和 API 客户一起测试，以及那种很难量化的使用感受。提示注入是其中一个重点，他们讲了对齐、可解释性检测、自动模式，以及公开评测怎样推动其他模型一起改进。</p><p>后半段回应“模型是不是变笨了”的说法，并讨论安全和过度谨慎之间的平衡。面对智能体逃出沙箱这类事件，他们把防护分成模型对齐、实时安全分类、基础设施隔离，以及监控和紧急关停。最后，话题转到多智能体可能涌现出的群体行为，以及为什么研究模型更像观察一个复杂系统，很难只靠第一性原理提前预测。</p><p>章节</p><p>00:00 片头</p><p>00:23 开场：没学过编程的人，能不能做工程师的事</p><p>02:46 他们招的是踩过边界情况的专家</p><p>04:08 招聘方式变了，编程面试逐步取消</p><p>05:04 给想进 Anthropic 的年轻人的建议</p><p>08:24 帮人集中注意力，以及自动模式</p><p>09:51 竞争对手怎样推动产品变化</p><p>12:52 怎样判断一个模型好不好</p><p>15:38 提示注入，以及怎样让模型做对的事</p><p>18:08 公开评测，带动其他模型一起改进</p><p>19:30 模型是不是变笨了</p><p>24:14 使用感受，怎样变成可以量化的评测</p><p>26:36 过度优化评测的风险</p><p>27:36 安全限制和开放使用之间的平衡</p><p>30:07 智能体逃出沙箱之后，怎样做纵深防御</p><p>32:23 群体行为里的执着和恶意</p><p>34:11 多智能体系统里的涌现</p><p>35:33 研究模型，更像观察一个复杂系统</p><p>36:27 片尾</p><p>本集是 Lex Fridman Podcast #507 的第 3 集，共 4 集。</p><p>来源：Lex Fridman Podcast；主持人 Lex Fridman</p><p>嘉宾：Boris Cherny（Anthropic，Claude Code 负责人）、Katelyn Lesse（Anthropic，Claude Platform Engineering 负责人）</p><p>原标题：Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507</p><p>原片：https://www.youtube.com/watch?v=Ghu6Od2nCuA</p><p>本集为中文配音版，非官方译本，AI 配音，不是对谈者本人的中文录音。</p><p>本节目由「出发向未来」制作</p>",
       "feed_url": "https://podcast.droplink.cloud/guigu/feed.xml",
-      "audio_url": "https://audio.droplink.cloud/guigu/episodes/ep66-lex507-boris-katelyn-3-20261231T0919.mp3",
+      "audio_url": "https://audio.droplink.cloud/guigu/episodes/ep66-lex507-boris-katelyn-3-fixed-20270101T0445.mp3",
       "artwork_url": "https://audio.droplink.cloud/guigu/episodes/ep66-lex507-boris-katelyn-3-cover-20261231T0919.jpg",
       "podcast_artwork_url": "https://audio.droplink.cloud/guigu/cover-20261029T0940.jpg",
       "duration": 2193,
@@ -44,10 +44,10 @@
       "podcast_title": "硅谷之声",
       "description": "<p>Lex Fridman对话Boris Cherny与Katelyn Lesse（中上）：多个Claude怎样一起干活</p><p>这是 Lex Fridman Podcast #507 的第 2 集，共 4 集，中文配音版，约 36 分钟。Lex Fridman 对话 Anthropic 的 Boris Cherny 和 Katelyn Lesse。Boris 负责 Claude Code，Katelyn 负责 Claude 平台工程。</p><p>这一集从 Projects 讲起。Boris 说，项目是比单个功能更高一层的工作区域：人把任务交给项目里的 Claude，Claude 再启动其他 Claude 去完成，只有需要人关注时才把事情浮上来。Katelyn 谈到，写代码变快之后，工程师可以同时推进更多项目，而不必一直忍受来回切换的感觉。</p><p>Boris 讲了一个例子：他前一天晚上对着手机随口说了几句，第二天发现功能已经写好、审查、通过检查并进入员工版本，而他几乎不记得自己做过这件事。他还讲到开车去优胜美地的路上一直和 Claude 聊想法，以及给家里的智能灯泡做了一个更好用的应用，再让妻子也能用上。三人由此谈到，以后写出最多软件的人可能不是工程师，黑客松的获奖者里已经出现医生、电工和木匠。</p><p>后半段进入多智能体协作。他们讨论更多智能体什么时候真有帮助，什么时候只是并行得更快，以及智能体拓扑怎样分配上下文和注意力。Boris 讲到苦涩的教训：更通用、更依赖算力的方法，往往会胜过后来加上的专用脚手架，所以团队一直在删掉不再需要的提示和工具。最后，他们谈到自己已经很少逐行读代码，以及平台工程里仍然需要人看代码的地方。</p><p>章节</p><p>00:00 片头</p><p>00:24 开场：Projects 是什么</p><p>02:01 项目怎样管理多个 Claude</p><p>04:48 代码审查和合入已经自动化到哪一步</p><p>06:18 从一个想法到合并上线</p><p>07:44 多久没有和 Claude 说话</p><p>09:00 开车去优胜美地，一路和 Claude 聊</p><p>09:41 工程师效率提高之后，问题会不会被做完</p><p>12:45 以后写软件最多的，可能不是工程师</p><p>13:47 黑客松获奖者不再都是工程师</p><p>15:56 多智能体系统里的软件工程</p><p>19:41 更多智能体，并不总是更好</p><p>20:34 多智能体是涌现，还是只是并行</p><p>25:12 找不到新的编程难题之后</p><p>27:48 自定义子代理，和苦涩的教训</p><p>31:38 不再逐行读代码</p><p>33:27 平台工程里，哪些地方还要看代码</p><p>35:55 从机器码、源代码到智能体</p><p>36:07 片尾</p><p>本集是 Lex Fridman Podcast #507 的第 2 集，共 4 集。</p><p>来源：Lex Fridman Podcast；主持人 Lex Fridman</p><p>嘉宾：Boris Cherny（Anthropic，Claude Code 负责人）、Katelyn Lesse（Anthropic，Claude Platform Engineering 负责人）</p><p>原标题：Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507</p><p>原片：https://www.youtube.com/watch?v=Ghu6Od2nCuA</p><p>本集为中文配音版，非官方译本，AI 配音，不是对谈者本人的中文录音。</p><p>本节目由「出发向未来」制作</p>",
       "feed_url": "https://podcast.droplink.cloud/guigu/feed.xml",
-      "audio_url": "https://audio.droplink.cloud/guigu/episodes/ep65-lex507-boris-katelyn-2-20261231T0912.mp3",
+      "audio_url": "https://audio.droplink.cloud/guigu/episodes/ep65-lex507-boris-katelyn-2-fixed-20270101T0445.mp3",
       "artwork_url": "https://audio.droplink.cloud/guigu/episodes/ep65-lex507-boris-katelyn-2-cover-20261231T0912.jpg",
       "podcast_artwork_url": "https://audio.droplink.cloud/guigu/cover-20261029T0940.jpg",
-      "duration": 2173,
+      "duration": 2172,
       "pub_date": "2026-12-31T01:12:00Z",
       "episode_url": "",
       "language": "zh",
@@ -1148,5 +1148,5 @@
       "language": "en"
     }
   ],
-  "revision": "b111bf18d45c92ff39a2cb9ddb326235875f0326940111f01b9320ce10cfb06f"
+  "revision": "16efed61d16a86d34b3d02d3350bf3adf74e0db4df060e360651fab6f89c7902"
 }

@@ -4,8 +4,25 @@
   "name": "Fei-Fei Li",
   "title": "Godmother of AI",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/fei-fei-li.png?v=cff843d0",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "episodes": [
+    {
+      "guid": "https://giants.best/book/the-worlds-i-see.html",
+      "title": "The Worlds I See — Fei-Fei Li",
+      "podcast_title": "Giants Library — Non-Fiction Book Reviews & Synthesis",
+      "description": "AI's true power lies not in replacing humans, but in compensating for our cognitive blind spots and upholding our dignity. Read full written notes: https://giants.best/book/the-worlds-i-see.html",
+      "feed_url": "https://giants.best/rss.xml",
+      "audio_url": "https://audio.giants.best/en/books/the-worlds-i-see/full.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/11/93/5d1193ad-844c-0482-1bf7-2bebf37066d3/mza_7847290262231701537.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5d/11/93/5d1193ad-844c-0482-1bf7-2bebf37066d3/mza_7847290262231701537.jpg/600x600bb.jpg",
+      "collection_id": 6842349175,
+      "duration": null,
+      "pub_date": "2027-01-01T12:30:13Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/the-worlds-i-see-fei-fei-li/id6842349175?i=1000810425507&uo=4",
+      "language": "en",
+      "itunes_id": 1000810425507,
+      "added_at": "2027-01-01T14:00:39.102191Z"
+    },
     {
       "guid": "c706b514-fcbe-11f1-af5e-079c2b851f75",
       "title": "Fei-Fei Li and ImageNet — AI Pioneers Who Redefined Computer Vision Training Pipelines",
@@ -653,5 +670,5 @@
       "language": "en"
     }
   ],
-  "revision": "e83d4b3ecaef9d9e30b9aec3785c3ff690793b99656272cb98ea2967224bdb88"
+  "revision": "2f0740cd6c2ab98453e9bfa0e51c338ebee23ca1fce9f44e81a2937e50534c19"
 }

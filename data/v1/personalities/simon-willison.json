@@ -4,8 +4,25 @@
   "name": "Simon Willison",
   "title": "Software engineer and data journalist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/simon-willison.png?v=d1659609",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "episodes": [
+    {
+      "guid": "https://www.ivoox.com/186120528",
+      "title": "Simon Willison - Programar está resuelto ¿y ahora qué?",
+      "podcast_title": "República Web",
+      "description": "Simon Willison lleva 27 años escribiendo software y asegura que, en los últimos seis meses, el 98 % de su código lo han escrito los agentes por él. Pero su titular favorito es una trampa: no cree que programar haya desaparecido. Cree que se ha abaratado producir código dentro de un bucle verificable y que el valor se ha desplazado a definir objetivos, poner pruebas, asegurar sistemas y conseguir usuarios.\n\nA partir de su conversación con Lenny, el episodio explica por qué los agentes funcionan cuando la meta es comprobable, por qué el oficio se parece cada vez más a dirigir un equipo y por qué aparecen la manía de la IAy  el deep blue: todo lo fácil lo hace otro y solo quedan decisiones cargadas de consecuencias.\n\nFuente Entrevista de Lenny's Podcast «Coding is solved: Now what do we do?», con Simon WillisoN grabada el 16 de noviembre de 2026 - https://www.youtube.com/watch?v=izuAcwXLDso",
+      "feed_url": "https://feeds.ivoox.com/feed_fg_f1288530_filtro_1.xml",
+      "audio_url": "https://www.ivoox.com/simon-willison-programar-esta-resuelto-y-ahora_mf_186120528_feed_1.mp3",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/89/e5/cf/89e5cf2f-c37f-7b41-e4ab-d647cdab81f8/mza_17218327398192914504.jpg/600x600bb.jpg",
+      "podcast_artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/12/d5/a7/12d5a761-ca79-6897-42c5-4da98807e49c/mza_36320140645470771.jpeg/600x600bb.jpg",
+      "collection_id": 1124975855,
+      "duration": 1001,
+      "pub_date": "2026-12-31T07:11:18Z",
+      "episode_url": "https://podcasts.apple.com/us/podcast/simon-willison-programar-est%C3%A1-resuelto-y-ahora-qu%C3%A9/id1124975855?i=1000810254762&uo=4",
+      "language": "es",
+      "itunes_id": 1000810254762,
+      "added_at": "2027-01-01T14:00:39.102191Z"
+    },
     {
       "guid": "1a861aa8-9ef2-4a28-8f29-dbf79793ff1b",
       "title": "Simon Willison: Evolving Skills for AI-Assisted Python Development",
@@ -733,5 +750,5 @@
       "added_at": "2026-12-01T13:01:09.259657Z"
     }
   ],
-  "revision": "fe9d0faa877717989b3beb2827b15c077b0975bb5aa101d24948c8ed411d81a4"
+  "revision": "23589b295d017f487c34ce00f40f852fa83ef5ee81f619a797eaf6f929c5eeac"
 }
