@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:04:40.355Z",
+  "updatedAt": "2027-01-01T14:04:03.292Z",
   "personalities": [
     {
       "id": "andreas-kling",
@@ -142,7 +142,7 @@
       "name": "Boris Cherny",
       "title": "Creator of Claude Code",
       "artwork_url": "https://podgod.ca/data/v1/personalities/art/boris-cherny.png?v=5fe7933e",
-      "latest_episode_pub_date": "2026-12-31T01:05:00Z",
+      "latest_episode_pub_date": "2026-12-31T01:12:00Z",
       "episodes": [
         {
           "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
