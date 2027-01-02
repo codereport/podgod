@@ -4,8 +4,24 @@
   "name": "Sam Harris",
   "title": "Author, podcast host & neuroscientist",
   "artwork_url": "https://podgod.ca/data/v1/personalities/art/sam-harris.png?v=da8afe67",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "episodes": [
+    {
+      "guid": "ea0e3e5c-cc56-4cfc-a7de-3a3a3a50550f",
+      "title": "#511 — Doomsday Prepping for Your Mind",
+      "podcast_title": "Making Sense with Sam Harris",
+      "description": "<p dir=\"ltr\">As AI, politics, and a fractured information landscape make the future feel increasingly uncertain, Sam explains why the quality of your attention still determines the quality of your life, and why 2027 is the year to become a \"doomsday prepper for your mind.\" Begin a mindfulness practice with the <a href= \"https://www.wakingup.com/makingsense\" target=\"_blank\" rel= \"noopener\">Waking Up</a> app, and start preparing for the challenges you're guaranteed to face.</p> <p dir=\"ltr\">If the Making Sense podcast logo in your player is BLACK, you can SUBSCRIBE to gain access to all full-length episodes at <a href=\"http://samharris.org/subscribe\" target=\"_blank\" rel= \"noopener\">samharris.org/subscribe</a>.</p> <p> </p>",
+      "feed_url": "https://rss.libsyn.com/shows/94577/destinations/480596.xml",
+      "audio_url": "https://traffic.libsyn.com/secure/wakingup/512_MS_New_Years_Message_2027_PSA.mp3?dest-id=480596",
+      "artwork_url": "https://static.libsyn.com/p/assets/2/b/b/b/2bbb1402d89422c1e55e3c100dce7605/511-podcatcher-square.png",
+      "podcast_artwork_url": "https://static.libsyn.com/p/assets/0/9/7/e/097e1e1107a7009a/MAKING_SENSE_MASTER.png",
+      "duration": 1051,
+      "pub_date": "2027-01-01T17:30:00Z",
+      "episode_url": "https://wakingup.libsyn.com/511-doomsday-prepping-for-your-mind",
+      "language": "en",
+      "hosted_podcast_id": "podcastindex-423291",
+      "added_at": "2027-01-02T14:00:39.055444Z"
+    },
     {
       "guid": "5c44bd32-df72-40d2-a259-08c7e3ffad98",
       "title": "#508 — More From Sam: Israel After Netanyahu, \"Useful Idiots,\" The Year in Review, and More",
@@ -545,5 +561,5 @@
       "title": "Making Sense with Sam Harris"
     }
   ],
-  "revision": "109b2e8bfc98aa8f0b738c286ab0ab1f97efde3076935bcfed2e64dae126b2df"
+  "revision": "ff3728e2131baab035f37bf6896a79f03246ddd225b0d7232f512fbcd7be76fa"
 }
